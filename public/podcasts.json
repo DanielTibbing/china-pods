@@ -16,6 +16,20 @@
     ],
     "episodes": [
       {
+        "id": "sinica-ep-https---www-sinicapodcast-com-p-not-exercising-is-exhausting",
+        "podcastId": "sinica",
+        "podcastTitle": "The Sinica Podcast",
+        "title": "Not Exercising Is Exhausting Too: The Unrecorded Costs of German and European Policy Toward China ",
+        "description": "The economic consequences of policy decisions in dealing with China and the value of unused opportunities for action",
+        "publishDate": "2026-11-29",
+        "duration": 1800,
+        "audioUrl": "https://substack-post-media.s3.amazonaws.com/public/images/8890b26f-6ab8-48b7-9ba8-3b877c10c91b_2000x2000.png",
+        "topics": [
+          "Economic Reform",
+          "Tech & Business"
+        ]
+      },
+      {
         "id": "sinica-ep-https---www-sinicapodcast-com-p-transcript-dont-try-to-out-h",
         "podcastId": "sinica",
         "podcastTitle": "The Sinica Podcast",
