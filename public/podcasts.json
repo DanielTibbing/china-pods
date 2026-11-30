@@ -30,6 +30,19 @@
         ]
       },
       {
+        "id": "sinica-ep-https---www-sinicapodcast-com-p-a-matter-of-life-or-death-ph",
+        "podcastId": "sinica",
+        "podcastTitle": "The Sinica Podcast",
+        "title": "\"A matter of life or death\" — Phrase of the Week",
+        "description": "Tencent's founder has bad news for staff",
+        "publishDate": "2026-11-29",
+        "duration": 1800,
+        "audioUrl": "https://substackcdn.com/image/fetch/$s_!wTIQ!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc8f35e70-1a09-4461-8554-36cff54e0595_2000x1200.jpeg",
+        "topics": [
+          "Culture & Society"
+        ]
+      },
+      {
         "id": "sinica-ep-https---www-sinicapodcast-com-p-transcript-dont-try-to-out-h",
         "podcastId": "sinica",
         "podcastTitle": "The Sinica Podcast",
@@ -46069,6 +46082,23 @@
       "Culture & Society"
     ],
     "episodes": [
+      {
+        "id": "sr-kina-ep-rss-sr-se-pod-eid-2902177",
+        "podcastId": "sr-kina",
+        "podcastTitle": "Radiokorrespondenterna Kina",
+        "title": "USA:s dråpslag mot Kinas datacenter",
+        "description": "Det hettar till i AI-kampen mellan Kina och USA. Lyssna på alla avsnitt i Sveriges Radios app. USA inför exportrestriktioner på avancerade AI-chip och stänger dörren för kinesiska techbolag som hyr in sig i datacenter i Sydostasien. Draget är ett ...",
+        "publishDate": "2026-11-30",
+        "duration": 1620,
+        "audioUrl": "https://static-cdn.sr.se/laddahem/podradio/2026/11/program_rk_kina_vecka_49_podd_och_fm_k_20261127_1449101295.mp3",
+        "topics": [
+          "Semiconductors & AI",
+          "Dynastic History",
+          "Feminism & Arts",
+          "Tech & Business",
+          "Culture & Society"
+        ]
+      },
       {
         "id": "sr-kina-ep-rss-sr-se-pod-eid-2900327",
         "podcastId": "sr-kina",
@@ -114752,6 +114782,143 @@
       "Culture & Society"
     ],
     "episodes": [
+      {
+        "id": "china-in-depth-ep-1129ca",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "Sylvain Charlebois: Ottawa Must Come Clean on Chinese Dairy Subsidies",
+        "description": "",
+        "publishDate": "2026-11-29",
+        "duration": 201,
+        "audioUrl": "https://vod.brightchat.com/assets/2026/1128/5665ec76-ebc8-4dae-87be-0eecc1d3902a/audio.mp3?length=2436661&duration=201",
+        "topics": [
+          "Semiconductors & AI"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-1129ai",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "Private Data Sent Through US AI Services Accessed in China, Researchers Find",
+        "description": "",
+        "publishDate": "2026-11-29",
+        "duration": 373,
+        "audioUrl": "https://vod.brightchat.com/assets/2026/1129/6094ef8d-598c-4ee5-970b-bc7f64a6c610/audio.mp3?length=4505077&duration=373",
+        "topics": [
+          "Semiconductors & AI"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-1129atl",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "How Xi Jinping’s Hidden Machinery Polices Thought Worldwide | Laura Harth",
+        "description": "",
+        "publishDate": "2026-11-29",
+        "duration": 3110,
+        "audioUrl": "https://podcasts.captivate.fm/media/4bca4ab7-df4e-4d55-8a47-642094ce8cad/261128-Laura-Harth-Podcast.mp3",
+        "topics": [
+          "Feminism & Arts",
+          "Geopolitics & Politics",
+          "Culture & Society"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-ljg106",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "Chapter 106 Jigong Solved the Complicated Court Case and Cured the Chaste Young Widow",
+        "description": "",
+        "publishDate": "2026-11-29",
+        "duration": 2622,
+        "audioUrl": "https://d11uxv8pa79pab.cloudfront.net/ljg106.mp3",
+        "topics": [
+          "Culture & Society"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-https---mp3mp4pdf-net-mgz-stcs002-mp3",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "Strange Tales from a Chinese Studio-Story 2: A Man with Talking Pupiles",
+        "description": "",
+        "publishDate": "2026-11-28",
+        "duration": 1039,
+        "audioUrl": "https://mp3mp4pdf.net/mgz/stcs002.mp3",
+        "topics": [
+          "Culture & Society"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-cjb002",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "The Cases of Judge Bao-VOLUME ONE 2. Guanyin Sends a Dream",
+        "description": "",
+        "publishDate": "2026-11-28",
+        "duration": 2353,
+        "audioUrl": "https://d11uxv8pa79pab.cloudfront.net/cjb002.mp3",
+        "topics": [
+          "Culture & Society"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-1127y11",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "Former Leader of China’s Secretive Police Agency Sentenced to 11 Years",
+        "description": "",
+        "publishDate": "2026-11-27",
+        "duration": 330,
+        "audioUrl": "https://vod.brightchat.com/assets/2026/1126/b2f50d8a-1cc1-4ea7-a214-1b7db0e62317/audio.mp3?length=3978901&duration=330",
+        "topics": [
+          "Culture & Society"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-1127tw",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "Taiwan’s Local Elections: 5 Things to Know About the China Factor",
+        "description": "",
+        "publishDate": "2026-11-27",
+        "duration": 534,
+        "audioUrl": "https://vod.brightchat.com/assets/2026/1127/90087796-6229-4851-9d91-3d78ac65ddf6/audio.mp3?length=6433237&duration=534",
+        "topics": [
+          "US-China Relations",
+          "Semiconductors & AI"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-1127sh",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "Shanghai Party Chief’s Detention Exposes Power Struggles Ahead of China’s 2027 Leadership Reshuffle",
+        "description": "",
+        "publishDate": "2026-11-27",
+        "duration": 320,
+        "audioUrl": "https://vod.brightchat.com/assets/2026/1127/470aa166-035d-42bf-b374-3fc7c4919944/audio.mp3?length=3859957&duration=320",
+        "topics": [
+          "Semiconductors & AI",
+          "Dynastic History",
+          "Daily Life",
+          "Feminism & Arts",
+          "Culture & Society"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-ljg105",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "Chapter 105 Jigong, Seeing Through All Appearances, Genuine or Fake,Solves the Case That Framed up Lei Ming and Chen Liang",
+        "description": "",
+        "publishDate": "2026-11-27",
+        "duration": 2147,
+        "audioUrl": "https://d11uxv8pa79pab.cloudfront.net/ljg105.mp3",
+        "topics": [
+          "Dynastic History"
+        ]
+      },
       {
         "id": "china-in-depth-ep-1126chp",
         "podcastId": "china-in-depth",
