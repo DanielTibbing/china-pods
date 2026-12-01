@@ -16,6 +16,19 @@
     ],
     "episodes": [
       {
+        "id": "sinica-ep-https---www-sinicapodcast-com-p-trivium-china-weekly-recap-t",
+        "podcastId": "sinica",
+        "podcastTitle": "The Sinica Podcast",
+        "title": "Trivium China Weekly Recap | Turmoil at the Top ",
+        "description": "Turmoil at the top | The weekly recap",
+        "publishDate": "2026-11-30",
+        "duration": 1800,
+        "audioUrl": "https://substack-post-media.s3.amazonaws.com/public/images/ae62e3c0-0013-4625-a220-6d52eb4406c8_400x400.png",
+        "topics": [
+          "Geopolitics & Politics"
+        ]
+      },
+      {
         "id": "sinica-ep-https---www-sinicapodcast-com-p-not-exercising-is-exhausting",
         "podcastId": "sinica",
         "podcastTitle": "The Sinica Podcast",
@@ -1077,20 +1090,6 @@
         "topics": [
           "Economic Reform",
           "Tech & Business"
-        ]
-      },
-      {
-        "id": "sinica-ep-https---www-sinicapodcast-com-p-trivium-china-weekly-recap-t",
-        "podcastId": "sinica",
-        "podcastTitle": "The Sinica Podcast",
-        "title": "Trivium China Weekly Recap | The Cavalry Isn't Coming",
-        "description": "If you&#8217;re expecting policymakers to come to the rescue of China&#8217;s flagging economy, we have some bad news.",
-        "publishDate": "2026-08-06",
-        "duration": 1800,
-        "audioUrl": "https://substack-post-media.s3.amazonaws.com/public/images/9b22c86e-8e32-40bd-b1f2-a9576f6ec573_400x400.png",
-        "topics": [
-          "Dynastic History",
-          "Economic Reform"
         ]
       },
       {
@@ -32196,6 +32195,25 @@
     ],
     "episodes": [
       {
+        "id": "china-global-south-ep-79f6daf7-bfc5-4652-a1dc-503c4e432130",
+        "podcastId": "china-global-south",
+        "podcastTitle": "The China-Global South Podcast",
+        "title": "China's AI Growth Doesn't Mean It Will Dominate Asia's AI Markets",
+        "description": "Chinese AI models are gaining ground across Asia, driven by their affordability, accessibility and adaptability. Open-weight models from companies such as Alibaba, DeepSeek and Moonshot AI are attracting startups, businesses and governments seekin...",
+        "publishDate": "2026-12-01",
+        "duration": 1804,
+        "audioUrl": "https://traffic.libsyn.com/secure/ea0f0fdd-2944-4ff3-8a00-704e8c67d58b/CGSP_-_Karthik_Nachiappan.mp3?dest-id=4287628",
+        "topics": [
+          "US-China Relations",
+          "Semiconductors & AI",
+          "Feminism & Arts",
+          "Economic Reform",
+          "Geopolitics & Politics",
+          "Tech & Business",
+          "Culture & Society"
+        ]
+      },
+      {
         "id": "china-global-south-ep-05409689-2cf0-4390-8c21-86cf45a70e8d",
         "podcastId": "china-global-south",
         "podcastTitle": "The China-Global South Podcast",
@@ -59714,6 +59732,19 @@
     ],
     "episodes": [
       {
+        "id": "china-flexpat-ep-buzzsprout-20200300",
+        "podcastId": "china-flexpat",
+        "podcastTitle": "China Flexpat",
+        "title": "S5E09-China&#39;s First KWPN Horse Passports/Rico Stable/Big Boss Pollia",
+        "description": "Contact us for more info: contact@wonder-horse.comSupport the show",
+        "publishDate": "2026-11-30",
+        "duration": 620,
+        "audioUrl": "https://www.buzzsprout.com/479218/episodes/20200300-s5e09-china-s-first-kwpn-horse-passports-rico-stable-big-boss-pollia.mp3",
+        "topics": [
+          "Culture & Society"
+        ]
+      },
+      {
         "id": "china-flexpat-ep-buzzsprout-20167106",
         "podcastId": "china-flexpat",
         "podcastTitle": "China Flexpat",
@@ -82316,6 +82347,22 @@
     ],
     "episodes": [
       {
+        "id": "china-books-podcast-ep-buzzsprout-20206231",
+        "podcastId": "china-books-podcast",
+        "podcastTitle": "China Books Podcast",
+        "title": "Ep. 39: Jung Chang On Life After China",
+        "description": "The bestselling author of \"Wild Swans\" talks about her new memoir, life since leaving China, and her family story, in a live recording of our event at Asia Society.The China Books Podcast is a companion of China Books Review, a project of Asia Soc...",
+        "publishDate": "2026-12-01",
+        "duration": 2841,
+        "audioUrl": "https://www.buzzsprout.com/2252666/episodes/20206231-ep-39-jung-chang-on-life-after-china.mp3",
+        "topics": [
+          "US-China Relations",
+          "Dynastic History",
+          "Daily Life",
+          "Culture & Society"
+        ]
+      },
+      {
         "id": "china-books-podcast-ep-buzzsprout-20062005",
         "podcastId": "china-books-podcast",
         "podcastTitle": "China Books Podcast",
@@ -104132,6 +104179,67 @@
     ],
     "episodes": [
       {
+        "id": "roundtable-china-ep-1-2766567",
+        "podcastId": "roundtable-china",
+        "podcastTitle": "Roundtable China",
+        "title": "Hybrid Heart to Heart: caffeine is everywhere!",
+        "description": "Caffeine doesn't limit itself to coffee, tea, and energy drinks. It lurks in plenty of unexpected places, from snacks to supplements, and the odds are good that you're taking in more of it than you realize. Should cafés and shops be required to di...",
+        "publishDate": "2026-12-01",
+        "duration": 1040,
+        "audioUrl": "https://dts.podtrac.com/redirect.mp3/radio-res.cgtn.com/ueditor/audio/2612/1096110652677.mp3",
+        "topics": [
+          "Dynastic History",
+          "Feminism & Arts",
+          "Culture & Society"
+        ]
+      },
+      {
+        "id": "roundtable-china-ep-1-2766564",
+        "podcastId": "roundtable-china",
+        "podcastTitle": "Roundtable China",
+        "title": "China's music scene gets rewired",
+        "description": "Music has escaped the headphones. It lives in feeds, livestreams, and even AI-generated tracks. In China, short videos and livestreams power the business while traditional streaming loses ground. As AI makes song creation easier, tough questions a...",
+        "publishDate": "2026-12-01",
+        "duration": 2041,
+        "audioUrl": "https://dts.podtrac.com/redirect.mp3/radio-res.cgtn.com/ueditor/audio/2612/1096110424739.mp3",
+        "topics": [
+          "Semiconductors & AI",
+          "Dynastic History",
+          "Feminism & Arts",
+          "Economic Reform",
+          "Tech & Business"
+        ]
+      },
+      {
+        "id": "roundtable-china-ep-1-2766555",
+        "podcastId": "roundtable-china",
+        "podcastTitle": "Roundtable China",
+        "title": "The Soapbox: the leftovers exam question",
+        "description": "A child's honest answer on a test was marked wrong, and the internet can't stop arguing about it. Was it a lesson in values or a lesson in telling adults what they want to hear? We unpack the debate and ask what education is really meant to do. On...",
+        "publishDate": "2026-11-30",
+        "duration": 983,
+        "audioUrl": "https://dts.podtrac.com/redirect.mp3/radio-res.cgtn.com/ueditor/audio/2611/1096033262353.mp3",
+        "topics": [
+          "Dynastic History",
+          "Culture & Society"
+        ]
+      },
+      {
+        "id": "roundtable-china-ep-1-2766552",
+        "podcastId": "roundtable-china",
+        "podcastTitle": "Roundtable China",
+        "title": "The AI detectors that can't detect AI",
+        "description": "Chinese universities are handing students AI tools as freely as library books while quietly running AI-detection checks on graduation theses. But what happens when the detectors get it wrong? How should schools and students embrace AI without sacr...",
+        "publishDate": "2026-11-30",
+        "duration": 2164,
+        "audioUrl": "https://dts.podtrac.com/redirect.mp3/radio-res.cgtn.com/ueditor/audio/2611/1096033061492.mp3",
+        "topics": [
+          "Semiconductors & AI",
+          "Dynastic History",
+          "Culture & Society"
+        ]
+      },
+      {
         "id": "roundtable-china-ep-1-2766525",
         "podcastId": "roundtable-china",
         "podcastTitle": "Roundtable China",
@@ -114782,6 +114890,74 @@
       "Culture & Society"
     ],
     "episodes": [
+      {
+        "id": "china-in-depth-ep-1130chn",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "Chen Jining Investigation Could Deepen Investor Concerns Over China’s Political Risks: Analysts",
+        "description": "",
+        "publishDate": "2026-11-30",
+        "duration": 360,
+        "audioUrl": "https://vod.brightchat.com/assets/2026/1130/c2a07adb-c6cd-41ed-9620-570f05124a60/audio.mp3?length=4348981&duration=360",
+        "topics": [
+          "Culture & Society"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-1130spn",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "Spain’s Right Savors Victory as Sánchez Quits as Socialist Leader",
+        "description": "",
+        "publishDate": "2026-11-30",
+        "duration": 565,
+        "audioUrl": "https://vod.brightchat.com/assets/2026/1130/478e7f79-4202-485f-88ae-2d145c84b8e5/audio.mp3?length=6804757&duration=565",
+        "topics": [
+          "Semiconductors & AI",
+          "Culture & Society"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-1130nk",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "Kim Jong Un to Visit China at Xi Jinping’s Invitation: State Media",
+        "description": "",
+        "publishDate": "2026-11-30",
+        "duration": 213,
+        "audioUrl": "https://vod.brightchat.com/assets/2026/1130/9f64bb5c-2f28-4eac-8c07-e26fd8d73c56/audio.mp3?length=2583541&duration=213",
+        "topics": [
+          "Geopolitics & Politics"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-1130cw",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "The Yin and Yang of Rare Earths and Chips",
+        "description": "",
+        "publishDate": "2026-11-30",
+        "duration": 1342,
+        "audioUrl": "https://podcasts.captivate.fm/media/5c79cf7d-43cd-46c6-a167-ab9190ff96a6/02-CW-89-converted.mp3",
+        "topics": [
+          "Semiconductors & AI",
+          "Feminism & Arts",
+          "Culture & Society"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-ljg107",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "Chapter 107 Three Vigilante Heroes in Action",
+        "description": "",
+        "publishDate": "2026-11-30",
+        "duration": 2721,
+        "audioUrl": "https://d11uxv8pa79pab.cloudfront.net/ljg107.mp3",
+        "topics": [
+          "Culture & Society"
+        ]
+      },
       {
         "id": "china-in-depth-ep-1129ca",
         "podcastId": "china-in-depth",
