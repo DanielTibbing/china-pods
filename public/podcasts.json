@@ -6313,6 +6313,25 @@
     ],
     "episodes": [
       {
+        "id": "chp-ep-cdee9378-8641-42d6-bf0b-f5cc6cd8bce5",
+        "podcastId": "chp",
+        "podcastTitle": "The China History Podcast",
+        "title": "A Concise History of China-Pangu to Puyi - Part 15",
+        "description": "More Ming Dynasty this time. We begin with the life and philosophy of Wang Yangming and his unity of knowledge and action. Then, it's on to Matteo Ricci and the Jesuits opening new channels between China and Europe. Back at court, the Ming’s troub...",
+        "publishDate": "2026-12-02",
+        "duration": 7852,
+        "audioUrl": "https://episodes.captivate.fm/episode/cdee9378-8641-42d6-bf0b-f5cc6cd8bce5.mp3",
+        "topics": [
+          "US-China Relations",
+          "Semiconductors & AI",
+          "Dynastic History",
+          "Daily Life",
+          "Feminism & Arts",
+          "History",
+          "Culture & Society"
+        ]
+      },
+      {
         "id": "chp-ep-d1b871ec-d99e-4d89-9754-28886b1ecc0c",
         "podcastId": "chp",
         "podcastTitle": "The China History Podcast",
@@ -13899,6 +13918,23 @@
       "Geopolitics & Politics"
     ],
     "episodes": [
+      {
+        "id": "chinatalk-ep-9beaddf8-e47a-11f1-ba05-0fdab8a340b8",
+        "podcastId": "chinatalk",
+        "podcastTitle": "ChinaTalk",
+        "title": "BookTalk: The Social History of the Machine Gun",
+        "description": "In 1975, John Ellis wrote The Social History of the Machine Gun. Fifty years later, it reads like a field guide to the AI age. Julian Gewirtz joins Jordan Schneider to launch Book Talk, a new series on older books that speak to today. We discuss: ...",
+        "publishDate": "2026-12-02",
+        "duration": 3690,
+        "audioUrl": "https://pscrb.fm/rss/p/traffic.megaphone.fm/CHTAL3683940937.mp3",
+        "topics": [
+          "Semiconductors & AI",
+          "Feminism & Arts",
+          "History",
+          "Tech & Business",
+          "Culture & Society"
+        ]
+      },
       {
         "id": "chinatalk-ep-6bb1bdc8-e8fd-11f1-b6a9-b31f5a2dfc7e",
         "podcastId": "chinatalk",
@@ -43901,10 +43937,28 @@
     ],
     "episodes": [
       {
+        "id": "teatime-chinese-ep-6d2f5ed3-1517-42dd-af77-ee09faa4c7df",
+        "podcastId": "teatime-chinese",
+        "podcastTitle": "TeaTime Chinese 茶歇中文",
+        "title": "第102集：孙中山的一生（中）The Life of Sun Yat-Sen (Part 2/3)",
+        "description": "This episode is sponcored by NordVPN. Go to https://nordvpn.com/teatime, or use promo code teatime at checkout. 孙中山（孙文）28岁。他放弃医学，投身政治。他辗转日本，英国，美国，欧洲，寻找国际支持，为革命做准备。他的目的，是有朝一日推翻清朝，建立新的国家。 同时，今天的我们必须注意，孙文的手段不全是正大光明的。如何评价他？你来做决定。 Sun Yat-Sen (Sun Wen)...",
+        "publishDate": "2026-12-02",
+        "duration": 1364,
+        "audioUrl": "https://traffic.libsyn.com/secure/teatimechinese/TTCN_102.mp3?dest-id=2693480",
+        "topics": [
+          "Semiconductors & AI",
+          "Dynastic History",
+          "Feminism & Arts",
+          "History",
+          "Geopolitics & Politics",
+          "Culture & Society"
+        ]
+      },
+      {
         "id": "teatime-chinese-ep-35181baa-042a-4f02-a5b6-436cec8c2ff1",
         "podcastId": "teatime-chinese",
         "podcastTitle": "TeaTime Chinese 茶歇中文",
-        "title": "第101集：孙中山的一生（上）The Life of Sun Yat-Sen (Part 1)",
+        "title": "第101集：孙中山的一生（上）The Life of Sun Yat-Sen (Part 1/3)",
         "description": "This episode is sponcored by NordVPN. Go to https://nordvpn.com/teatime, or use promo code TEATIME at checkout. 在中国大陆和台湾，人们都说，孙中山是国父。这是为什么？今天，我们走进孙中山的一生。他小时候被 \"太平天国\" （1851 – 1864）的历史吸引，立志成为洪秀全那样改变中国的人。 In Mainland China and Taiwan, people all say ...",
         "publishDate": "2026-11-26",
         "duration": 1205,
@@ -93790,6 +93844,21 @@
     ],
     "episodes": [
       {
+        "id": "made-in-china-de-ep-buzzsprout-20209515",
+        "podcastId": "made-in-china-de",
+        "podcastTitle": "Made in China (German)",
+        "title": "#238 – Schrauben für NIO, Li Auto & Xpeng: Was ein deutscher Zulieferer im Nordosten Chinas erlebt – mit Reiner Haberstock (Arnold Fasteners Shenyang)",
+        "description": "2010 hatte das Werk von Arnold Fasteners in Shenyang zehn Kunden, heute sind es rund 700. Und das Wachstum kommt inzwischen fast nur noch von chinesischen Kunden.In dieser Folge sprechen Thomas Derksen und Damian Maib mit Reiner Haberstock, der da...",
+        "publishDate": "2026-12-01",
+        "duration": 2241,
+        "audioUrl": "https://www.buzzsprout.com/1869386/episodes/20209515-238-schrauben-fur-nio-li-auto-xpeng-was-ein-deutscher-zulieferer-im-nordosten-chinas-erlebt-mit-reiner-haberstock-arnold-fasteners-shenyang.mp3",
+        "topics": [
+          "Semiconductors & AI",
+          "Dynastic History",
+          "Tech & Business"
+        ]
+      },
+      {
         "id": "made-in-china-de-ep-buzzsprout-20168052",
         "podcastId": "made-in-china-de",
         "podcastTitle": "Made in China (German)",
@@ -104179,6 +104248,37 @@
     ],
     "episodes": [
       {
+        "id": "roundtable-china-ep-1-02766580",
+        "podcastId": "roundtable-china",
+        "podcastTitle": "Roundtable China",
+        "title": "IN VIDEO:​ Do strict candy rules backfire on kids?",
+        "description": "From bargaining over broccoli to locking away the cookie jar, every family knows the dinner-table tug-of-war over sweets. Does putting treats strictly off-limits teach children self-control, or can harsh restrictions backfire into unhealthy cravin...",
+        "publishDate": "2026-12-02",
+        "duration": 1837,
+        "audioUrl": "https://dts.podtrac.com/redirect.mp4/radio-res.cgtn.com/ueditor/audio/2612/1096193643202.mp4",
+        "topics": [
+          "Semiconductors & AI",
+          "Dynastic History",
+          "Culture & Society"
+        ]
+      },
+      {
+        "id": "roundtable-china-ep-1-02766579",
+        "podcastId": "roundtable-china",
+        "podcastTitle": "Roundtable China",
+        "title": "IN VIDEO: When corporate cubicles become cozy living rooms",
+        "description": "Across many major Chinese cities, underused office towers are getting a bold second life as budget-friendly apartments. The trend promises to ease steep urban rents and fill empty commercial floors at the same time, though re-engineering workspace...",
+        "publishDate": "2026-12-02",
+        "duration": 2128,
+        "audioUrl": "https://dts.podtrac.com/redirect.mp4/radio-res.cgtn.com/ueditor/audio/2612/1096194044830.mp4",
+        "topics": [
+          "Dynastic History",
+          "Feminism & Arts",
+          "Tech & Business",
+          "Culture & Society"
+        ]
+      },
+      {
         "id": "roundtable-china-ep-1-2766567",
         "podcastId": "roundtable-china",
         "podcastTitle": "Roundtable China",
@@ -114193,6 +114293,24 @@
     ],
     "episodes": [
       {
+        "id": "wire-china-ep-buzzsprout-20209339",
+        "podcastId": "wire-china",
+        "podcastTitle": "The Wire China Podcast",
+        "title": "Chinese Companies Face Their Judgement Day",
+        "description": "While the Nvidia saga continues to dominate headlines, two legal cases in the U.S. involving Chinese companies the Wire has been following have also concluded last week: In an NYC courtroom, a jury ruled against tech champion Huawei. And Jupiter S...",
+        "publishDate": "2026-12-02",
+        "duration": 1129,
+        "audioUrl": "https://www.buzzsprout.com/2591600/episodes/20209339-chinese-companies-face-their-judgement-day.mp3",
+        "topics": [
+          "US-China Relations",
+          "Semiconductors & AI",
+          "Feminism & Arts",
+          "Economic Reform",
+          "Tech & Business",
+          "Culture & Society"
+        ]
+      },
+      {
         "id": "wire-china-ep-buzzsprout-20158151",
         "podcastId": "wire-china",
         "podcastTitle": "The Wire China Podcast",
@@ -114956,6 +115074,168 @@
         "audioUrl": "https://d11uxv8pa79pab.cloudfront.net/ljg107.mp3",
         "topics": [
           "Culture & Society"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-1201ene",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "Energy Minister Says Beijing Wants Canadian Energy to Help China ‘Win’ AI Race",
+        "description": "",
+        "publishDate": "2026-11-30",
+        "duration": 340,
+        "audioUrl": "https://vod.brightchat.com/assets/2026/1201/520250ac-a8b4-4fe9-8809-dca5b508b6f4/audio.mp3?length=4109653&duration=340",
+        "topics": [
+          "Semiconductors & AI",
+          "Daily Life"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-1201dem",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "Democrats Weigh Tariff Rollbacks While Keeping Pressure on China",
+        "description": "",
+        "publishDate": "2026-11-30",
+        "duration": 296,
+        "audioUrl": "https://vod.brightchat.com/assets/2026/1201/fe4dc0ad-9e5a-40bb-85ad-a2640509bae5/audio.mp3?length=3581173&duration=296",
+        "topics": [
+          "US-China Relations"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-1201too",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "China: Too Many Old, Too Few Young",
+        "description": "",
+        "publishDate": "2026-11-30",
+        "duration": 272,
+        "audioUrl": "https://vod.brightchat.com/assets/2026/1201/059d475e-432e-49de-8d24-5f8eb6a1e520/audio.mp3?length=3287125&duration=272",
+        "topics": [
+          "Culture & Society"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-1201rem",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "Quad Democracies Will Break Beijing’s Rare-Earth Grip",
+        "description": "",
+        "publishDate": "2026-11-30",
+        "duration": 427,
+        "audioUrl": "https://vod.brightchat.com/assets/2026/1201/42e21527-4357-45f2-b3a7-64ea6b174a3d/audio.mp3?length=5149909&duration=427",
+        "topics": [
+          "Daily Life",
+          "Feminism & Arts",
+          "Culture & Society"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-1201xi",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "Chinese Leader Xi Jinping’s Biggest Worry: An Economy That Can’t Carry Him Through 2027",
+        "description": "",
+        "publishDate": "2026-11-30",
+        "duration": 367,
+        "audioUrl": "https://vod.brightchat.com/assets/2026/1201/58c112d3-ab4d-440b-8288-30c2b585d8ce/audio.mp3?length=4432213&duration=367",
+        "topics": [
+          "Economic Reform",
+          "Geopolitics & Politics"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-1201con",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "China Expands Exit Bans and Tightens Controls on Speech and Religion",
+        "description": "",
+        "publishDate": "2026-11-30",
+        "duration": 413,
+        "audioUrl": "https://vod.brightchat.com/assets/2026/0917/99ee86c0-c69a-444d-ac66-a748e3728112/audio.mp3?length=4981150&duration=413",
+        "topics": [
+          "Culture & Society"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-1201exi",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "China’s Exit Bans Worsen",
+        "description": "",
+        "publishDate": "2026-11-30",
+        "duration": 330,
+        "audioUrl": "https://vod.brightchat.com/assets/2026/1201/910cdd8f-a4d7-4bc4-a77c-019681cfa020/audio.mp3?length=3982645&duration=330",
+        "topics": [
+          "Culture & Society"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-1201trp",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "Trump Admin Warns US Businesses of Growing Risks in China",
+        "description": "",
+        "publishDate": "2026-11-30",
+        "duration": 218,
+        "audioUrl": "https://vod.brightchat.com/assets/2026/1201/29294998-75f7-4a54-adfa-d8e7265c2752/audio.mp3?length=2640853&duration=218",
+        "topics": [
+          "US-China Relations",
+          "Economic Reform",
+          "Tech & Business"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-1201vp",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "Family of China’s Former Vice Premier Targeted in Corruption Probe: Regime Insider",
+        "description": "",
+        "publishDate": "2026-11-30",
+        "duration": 393,
+        "audioUrl": "https://vod.brightchat.com/assets/2026/1201/c110ce6c-d4fc-4a93-81a8-b247c051dd92/audio.mp3?length=4739221&duration=393",
+        "topics": [
+          "Culture & Society"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-1201nk",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "China’s Xi Calls for Deepened Cooperation With North Korea",
+        "description": "",
+        "publishDate": "2026-11-30",
+        "duration": 301,
+        "audioUrl": "https://vod.brightchat.com/assets/2026/1201/9eb1ae6f-0842-4377-bfa0-1fef3d59b88b/audio.mp3?length=3634452&duration=301",
+        "topics": [
+          "Culture & Society"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-1201jen",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "Jensen Huang Says He Didn’t Disclose Sensitive Nvidia Information to Alice Huang",
+        "description": "",
+        "publishDate": "2026-11-30",
+        "duration": 360,
+        "audioUrl": "https://vod.brightchat.com/assets/2026/1201/be38e7e8-78cf-4438-836a-70c68b2f54ab/audio.mp3?length=4346101&duration=360",
+        "topics": [
+          "Semiconductors & AI"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-ljg108",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "Chapter 108 Upon Seeing Roadside Injustice Again Lei and Chen Launch into Action Mode Again",
+        "description": "",
+        "publishDate": "2026-11-30",
+        "duration": 2701,
+        "audioUrl": "https://d11uxv8pa79pab.cloudfront.net/ljg108.mp3",
+        "topics": [
+          "Semiconductors & AI"
         ]
       },
       {
@@ -149768,6 +150048,25 @@
       "Geopolitics & Politics"
     ],
     "episodes": [
+      {
+        "id": "dumbrill-podcast-ep-2a2ad318-50c6-4f2b-9e06-43a3220e650b",
+        "podcastId": "dumbrill-podcast",
+        "podcastTitle": "The Dumbrill Podcast",
+        "title": "The Real Price of Saving Nvidia’s CEO (And Why Israel Just Won Big)",
+        "description": "For fifteen years, Washington warned the world that any tech company answering to its government and intelligence services was a threat to global security. Over eighteen days in November 2026, Nvidia showed what Washington actually meant.After Jen...",
+        "publishDate": "2026-12-01",
+        "duration": 1140,
+        "audioUrl": "https://episodes.captivate.fm/episode/2a2ad318-50c6-4f2b-9e06-43a3220e650b.mp3",
+        "topics": [
+          "US-China Relations",
+          "Semiconductors & AI",
+          "Dynastic History",
+          "Feminism & Arts",
+          "Economic Reform",
+          "Tech & Business",
+          "Culture & Society"
+        ]
+      },
       {
         "id": "dumbrill-podcast-ep-5c216f4f-4dad-412c-9ee3-1769ace13eb9",
         "podcastId": "dumbrill-podcast",
