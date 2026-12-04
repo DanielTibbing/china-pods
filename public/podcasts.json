@@ -16,6 +16,50 @@
     ],
     "episodes": [
       {
+        "id": "sinica-ep-https---www-sinicapodcast-com-p-the-us-wants-to-reduce-china",
+        "podcastId": "sinica",
+        "podcastTitle": "The Sinica Podcast",
+        "title": "The U.S. Wants to Reduce China's Influence in Latin America. Here's the Challenge",
+        "description": "China&#8217;s economic influence in Latin America continues to deepen despite mounting pressure from Washington for regional governments to distance themselves from Beijing.",
+        "publishDate": "2026-12-03",
+        "duration": 1800,
+        "audioUrl": "https://api.substack.com/feed/podcast/227641179/0a087a5f55ecb56cee6e477b5dcabb0a.mp3",
+        "topics": [
+          "US-China Relations",
+          "Daily Life",
+          "Economic Reform",
+          "Tech & Business"
+        ]
+      },
+      {
+        "id": "sinica-ep-https---www-sinicapodcast-com-p-a-language-built-by-committe",
+        "podcastId": "sinica",
+        "podcastTitle": "The Sinica Podcast",
+        "title": "A Language Built by Committee: Jeffrey Weng on How Mandarin Conquered China",
+        "description": "This week on Sinica, I speak with Jeffrey Weng, a sociologist at National Taiwan University, about his new book, With One Voice: Mandarin&#8217;s Conquest of China, just out from Stanford University Press.",
+        "publishDate": "2026-12-02",
+        "duration": 1800,
+        "audioUrl": "https://api.substack.com/feed/podcast/227460181/f7f8971ce43cf0e0b9fd124fc7eecf47.mp3",
+        "topics": [
+          "US-China Relations",
+          "Semiconductors & AI",
+          "Culture & Society"
+        ]
+      },
+      {
+        "id": "sinica-ep-https---www-sinicapodcast-com-p-transcript-a-language-built-",
+        "podcastId": "sinica",
+        "podcastTitle": "The Sinica Podcast",
+        "title": "Transcript | A Language Built by Committee: Jeffrey Weng on How Mandarin Conquered China",
+        "description": "Transcript (courtesy of the fantastic CadreScripts) further down the page.",
+        "publishDate": "2026-12-02",
+        "duration": 1800,
+        "audioUrl": "https://substackcdn.com/image/fetch/$s_!twuC!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1371fde2-c2d5-4bbc-8e30-8bb7159d19e2_1120x800.png",
+        "topics": [
+          "Culture & Society"
+        ]
+      },
+      {
         "id": "sinica-ep-https---www-sinicapodcast-com-p-trivium-china-weekly-recap-t",
         "podcastId": "sinica",
         "podcastTitle": "The Sinica Podcast",
@@ -32231,6 +32275,27 @@
     ],
     "episodes": [
       {
+        "id": "china-global-south-ep-7adbc092-386c-4491-bfd4-05e122cded0a",
+        "podcastId": "china-global-south",
+        "podcastTitle": "The China-Global South Podcast",
+        "title": "The U.S. Wants to Reduce China's Influence in Latin America. Here's the Challenge",
+        "description": "China's economic influence in Latin America continues to deepen despite mounting pressure from Washington for regional governments to distance themselves from Beijing. With China now a leading trade partner across much of the region, governments f...",
+        "publishDate": "2026-12-03",
+        "duration": 2359,
+        "audioUrl": "https://traffic.libsyn.com/secure/ea0f0fdd-2944-4ff3-8a00-704e8c67d58b/CGSP_-_Leland_Lazarus_1.mp3?dest-id=4287628",
+        "topics": [
+          "US-China Relations",
+          "Semiconductors & AI",
+          "Dynastic History",
+          "Daily Life",
+          "Feminism & Arts",
+          "Economic Reform",
+          "Geopolitics & Politics",
+          "Tech & Business",
+          "Culture & Society"
+        ]
+      },
+      {
         "id": "china-global-south-ep-79f6daf7-bfc5-4652-a1dc-503c4e432130",
         "podcastId": "china-global-south",
         "podcastTitle": "The China-Global South Podcast",
@@ -35802,6 +35867,22 @@
       "Geopolitics & Politics"
     ],
     "episodes": [
+      {
+        "id": "china-power-ep-9a1cc74a-ef4a-11f1-9c2c-8f1d7cc25dfe",
+        "podcastId": "china-power",
+        "podcastTitle": "China Power",
+        "title": "Taiwan’s 2026 Local Election Dynamics: A Conversation with Chris Buckley and Shelley Rigger ",
+        "description": "In this episode of the ChinaPower Podcast, Chris Buckley and Dr. Shelley Rigger join us to unpack the results of Taiwan's recent local elections and what they mean for Taiwan's domestic politics, cross-Strait relations, and U.S.-Taiwan ties. They ...",
+        "publishDate": "2026-12-03",
+        "duration": 3005,
+        "audioUrl": "https://traffic.megaphone.fm/CSIS7220659999.mp3",
+        "topics": [
+          "US-China Relations",
+          "Semiconductors & AI",
+          "Daily Life",
+          "Geopolitics & Politics"
+        ]
+      },
       {
         "id": "china-power-ep-1c30aec2-e451-11f1-9026-f75dfb4e9f59",
         "podcastId": "china-power",
@@ -88218,6 +88299,28 @@
     ],
     "episodes": [
       {
+        "id": "sharp-china-ep-https---sharpchina-fm-member-episode-purges-unseen-in-a-half",
+        "podcastId": "sharp-china",
+        "podcastTitle": "Sharp China with Bill Bishop",
+        "title": "Purges Unseen in a Half-Century; Stock Market Rescue; Jensen Goes to Washington; US Warns Companies Doing Business in China",
+        "description": "On today’s show Andrew and Bill begin with last week’s shocking news that Shanghai Party Secretary Chen Jining is under investigation for “suspected serious violations of discipline and law,” which marks the fourth member of the Politburo to face ...",
+        "publishDate": "2026-12-03",
+        "duration": 4027,
+        "audioUrl": "https://sharpchina.fm/assets/sharpchina176-final-9944.mp3?access_token=MSorAZNuXsdNR1taQBKjcF",
+        "topics": [
+          "US-China Relations",
+          "Semiconductors & AI",
+          "Dynastic History",
+          "Daily Life",
+          "Feminism & Arts",
+          "Economic Reform",
+          "History",
+          "Geopolitics & Politics",
+          "Tech & Business",
+          "Culture & Society"
+        ]
+      },
+      {
         "id": "sharp-china-ep-https---sharpchina-fm-member-episode-preview-trump-and-xi-in",
         "podcastId": "sharp-china",
         "podcastTitle": "Sharp China with Bill Bishop",
@@ -100793,6 +100896,22 @@
     ],
     "episodes": [
       {
+        "id": "trivium-china-ep-buzzsprout-20222189",
+        "podcastId": "trivium-china",
+        "podcastTitle": "The Trivium China Podcast",
+        "title": "Ep 98 - Podcast | Beijing&#39;s stock rescue risks underdelivering",
+        "description": "Chinese stocks peaked in late June at their highest level since 2021, and have slid ever since. Beijing spent November trying to stop the fall.The PBoC reactivated its two stock-support tools, cut the margin lending ratio, and promised more buybac...",
+        "publishDate": "2026-12-03",
+        "duration": 2042,
+        "audioUrl": "https://www.buzzsprout.com/2408047/episodes/20222189-ep-98-podcast-beijing-s-stock-rescue-risks-underdelivering.mp3",
+        "topics": [
+          "Dynastic History",
+          "Daily Life",
+          "Economic Reform",
+          "Tech & Business"
+        ]
+      },
+      {
         "id": "trivium-china-ep-buzzsprout-20155208",
         "podcastId": "trivium-china",
         "podcastTitle": "The Trivium China Podcast",
@@ -104247,6 +104366,34 @@
       "Culture & Society"
     ],
     "episodes": [
+      {
+        "id": "roundtable-china-ep-1-2766593",
+        "podcastId": "roundtable-china",
+        "podcastTitle": "Roundtable China",
+        "title": "China's cuisine joins UNESCO list",
+        "description": "Chinese cuisine has just joined UNESCO's Intangible Cultural Heritage list, but it's about more than recipes. It's the knowledge, traditions, and shared meals behind every dish. So what makes Chinese food culture so diverse, and what does it revea...",
+        "publishDate": "2026-12-03",
+        "duration": 2010,
+        "audioUrl": "https://dts.podtrac.com/redirect.mp3/radio-res.cgtn.com/ueditor/audio/2612/1096288987021.mp3",
+        "topics": [
+          "Dynastic History",
+          "Daily Life",
+          "Culture & Society"
+        ]
+      },
+      {
+        "id": "roundtable-china-ep-1-2766596",
+        "podcastId": "roundtable-china",
+        "podcastTitle": "Roundtable China",
+        "title": "Here comes 6G",
+        "description": "The race for 6G is underway. China has launched new pilot projects across eight provinces and municipalities, with the first global standards due in 2029 and commercial rollout around 2030. But what does another G mean for us? On the show: Steve, ...",
+        "publishDate": "2026-12-03",
+        "duration": 1136,
+        "audioUrl": "https://dts.podtrac.com/redirect.mp3/radio-res.cgtn.com/ueditor/audio/2612/1096288915185.mp3",
+        "topics": [
+          "Dynastic History"
+        ]
+      },
       {
         "id": "roundtable-china-ep-1-02766580",
         "podcastId": "roundtable-china",
@@ -115008,6 +115155,45 @@
       "Culture & Society"
     ],
     "episodes": [
+      {
+        "id": "china-in-depth-ep-1202mh",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "Falun Dafa News from Around the World – December 2, 2026",
+        "description": "",
+        "publishDate": "2026-12-02",
+        "duration": 1349,
+        "audioUrl": "https://en.minghui.org/u/files/podcasts/emh-podcast/EMHPodcast_2242-News.mp3",
+        "topics": [
+          "Culture & Society"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-1202hac",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "A Chinese AI Program Is Supercharging Cyberattacks Around the World",
+        "description": "",
+        "publishDate": "2026-12-02",
+        "duration": 716,
+        "audioUrl": "https://vod.brightchat.com/assets/2026/1201/45ffe7f2-ae35-4468-bde4-b1ec2aa09a6f/audio.mp3?length=8620021&duration=716",
+        "topics": [
+          "Semiconductors & AI"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-ljg109",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "Chapter 109 For the First Time,Lei and Chen Managed to Have Their Trigger-Happy Impulse in Check ",
+        "description": "",
+        "publishDate": "2026-12-02",
+        "duration": 2295,
+        "audioUrl": "https://d11uxv8pa79pab.cloudfront.net/ljg109.mp3",
+        "topics": [
+          "Culture & Society"
+        ]
+      },
       {
         "id": "china-in-depth-ep-1130chn",
         "podcastId": "china-in-depth",
