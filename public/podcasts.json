@@ -16,6 +16,19 @@
     ],
     "episodes": [
       {
+        "id": "sinica-ep-https---www-sinicapodcast-com-p-trivium-china-podcast-beijin",
+        "podcastId": "sinica",
+        "podcastTitle": "The Sinica Podcast",
+        "title": "Trivium China Podcast | Beijing’s Stock Rescue Risks Underdelivering",
+        "description": "Listen now (34 mins) | Chinese stocks peaked in late June at their highest level since 2021, and have slid ever since.",
+        "publishDate": "2026-12-05",
+        "duration": 1800,
+        "audioUrl": "https://api.substack.com/feed/podcast/227923304/3a50aae32e4bd922ece1d9bcf6241c20.mp3",
+        "topics": [
+          "Daily Life"
+        ]
+      },
+      {
         "id": "sinica-ep-https---www-sinicapodcast-com-p-the-us-wants-to-reduce-china",
         "podcastId": "sinica",
         "podcastTitle": "The Sinica Podcast",
@@ -952,21 +965,6 @@
         "topics": [
           "US-China Relations",
           "Dynastic History"
-        ]
-      },
-      {
-        "id": "sinica-ep-https---www-sinicapodcast-com-p-trivium-china-podcast-beijin",
-        "podcastId": "sinica",
-        "podcastTitle": "The Sinica Podcast",
-        "title": "Trivium China Podcast | Beijing’s New Directive to its Tech Firms: Behave Abroad",
-        "description": "Listen now | Chinese tech companies keep getting fined and blocked overseas &#8211; sometimes unfairly, and sometimes because they&#8217;re behaving exactly like they do at home.",
-        "publishDate": "2026-08-29",
-        "duration": 1800,
-        "audioUrl": "https://api.substack.com/feed/podcast/212943050/0b05b7362a999dc3b511819ea55d5291.mp3",
-        "topics": [
-          "Semiconductors & AI",
-          "Daily Life",
-          "Tech & Business"
         ]
       },
       {
@@ -13962,6 +13960,23 @@
       "Geopolitics & Politics"
     ],
     "episodes": [
+      {
+        "id": "chinatalk-ep-f67086fa-f033-11f1-b324-1bbe2fd77eb3",
+        "podcastId": "chinatalk",
+        "podcastTitle": "ChinaTalk",
+        "title": "WarTalk: Cyberpocalypse, Jensen, GTA the Great American Novel?",
+        "description": "Jensen testifies as AI comes for us all. Special Forces veteran Justin McIntosh and former House staffer/Army guy Tony Stark join me. We discuss… Why AI hacking could send the national security state on its next bender What three days without wast...",
+        "publishDate": "2026-12-04",
+        "duration": 2709,
+        "audioUrl": "https://pscrb.fm/rss/p/traffic.megaphone.fm/CHTAL8068763004.mp3",
+        "topics": [
+          "US-China Relations",
+          "Semiconductors & AI",
+          "Feminism & Arts",
+          "Geopolitics & Politics",
+          "Culture & Society"
+        ]
+      },
       {
         "id": "chinatalk-ep-9beaddf8-e47a-11f1-ba05-0fdab8a340b8",
         "podcastId": "chinatalk",
@@ -32274,6 +32289,26 @@
       "Tech & Business"
     ],
     "episodes": [
+      {
+        "id": "china-global-south-ep-e5474bba-fdea-4616-990c-7e52f2f8b3ba",
+        "podcastId": "china-global-south",
+        "podcastTitle": "The China-Global South Podcast",
+        "title": "For 25 Years, China Helped Build Africa. Now Things Are Changing.",
+        "description": "Chinese economic engagement in Sub-Saharan Africa is undergoing a fundamental shift, with foreign direct investment (FDI) overtaking construction projects for the first time in 2025. Chinese companies are increasingly acquiring long-term stakes in...",
+        "publishDate": "2026-12-04",
+        "duration": 1682,
+        "audioUrl": "https://traffic.libsyn.com/secure/ea0f0fdd-2944-4ff3-8a00-704e8c67d58b/CGSP_-_Derek_Scissors.mp3?dest-id=4287628",
+        "topics": [
+          "US-China Relations",
+          "Semiconductors & AI",
+          "Dynastic History",
+          "Daily Life",
+          "Feminism & Arts",
+          "Economic Reform",
+          "Tech & Business",
+          "Culture & Society"
+        ]
+      },
       {
         "id": "china-global-south-ep-7adbc092-386c-4491-bfd4-05e122cded0a",
         "podcastId": "china-global-south",
@@ -104367,6 +104402,33 @@
     ],
     "episodes": [
       {
+        "id": "roundtable-china-ep-1-2766590",
+        "podcastId": "roundtable-china",
+        "podcastTitle": "Roundtable China",
+        "title": "When everyone has a podcast: are we running out of things to say?",
+        "description": "Long-form interviews are saturating China's booming podcast scene, with familiar guests and recycled soundbites turning up across show after show. If everyone is explaining everything, is anything landing? On the show: Steve, Yushan & Yushun",
+        "publishDate": "2026-12-04",
+        "duration": 1659,
+        "audioUrl": "https://dts.podtrac.com/redirect.mp3/radio-res.cgtn.com/ueditor/audio/2612/1096282782813.mp3",
+        "topics": [
+          "Semiconductors & AI",
+          "Dynastic History"
+        ]
+      },
+      {
+        "id": "roundtable-china-ep-1-2766587",
+        "podcastId": "roundtable-china",
+        "podcastTitle": "Roundtable China",
+        "title": "Behind the beans: Yunnan's new coffee era",
+        "description": "Yunnan's coffee farmers once sold to the big players. Now a new wave of Chinese coffee sellers is changing the game, and prices are rising fast. With demand pushing for more, faster, and cheaper, where does quality fit in? On the show: Steve, Yush...",
+        "publishDate": "2026-12-04",
+        "duration": 2069,
+        "audioUrl": "https://dts.podtrac.com/redirect.mp3/radio-res.cgtn.com/ueditor/audio/2612/1096282732488.mp3",
+        "topics": [
+          "Dynastic History"
+        ]
+      },
+      {
         "id": "roundtable-china-ep-1-2766593",
         "podcastId": "roundtable-china",
         "podcastTitle": "Roundtable China",
@@ -115155,6 +115217,164 @@
       "Culture & Society"
     ],
     "episodes": [
+      {
+        "id": "china-in-depth-ep-1204uk",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "UK Summons China’s Ambassador After Allegations of Stun Weapon Threats by Embassy Guards",
+        "description": "",
+        "publishDate": "2026-12-04",
+        "duration": 299,
+        "audioUrl": "https://vod.brightchat.com/assets/2026/1203/41d350d0-3919-416c-9dde-d77752c69a58/audio.mp3?length=3617173&duration=299",
+        "topics": [
+          "Culture & Society"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-1204sch",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "China Moves Detained American Scholar, Raising Fears of Possible Prosecution",
+        "description": "",
+        "publishDate": "2026-12-04",
+        "duration": 212,
+        "audioUrl": "https://vod.brightchat.com/assets/2026/1204/2f0ace83-668e-489c-b149-5e6566a4610c/audio.mp3?length=2568277&duration=212",
+        "topics": [
+          "Semiconductors & AI"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-1204con",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "Congress to Subpoena Nvidia Board, Lawmakers Say",
+        "description": "",
+        "publishDate": "2026-12-04",
+        "duration": 260,
+        "audioUrl": "https://vod.brightchat.com/assets/2026/1204/d5659b5e-df14-4320-8268-2aaf3fd4d9e5/audio.mp3?length=3149173&duration=260",
+        "topics": [
+          "Semiconductors & AI"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-1204car",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "Carney Outlines How Ottawa Is Deepening Financial Ties With Beijing ",
+        "description": "",
+        "publishDate": "2026-12-04",
+        "duration": 357,
+        "audioUrl": "https://vod.brightchat.com/assets/2026/1119/3e055b64-380e-4c5c-85a1-2c7c5e8990ad/audio.mp3?length=4313557&duration=357",
+        "topics": [
+          "Daily Life"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-1204ca",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "The Risks of Canada’s Deepening Financial Ties With China",
+        "description": "",
+        "publishDate": "2026-12-04",
+        "duration": 443,
+        "audioUrl": "https://vod.brightchat.com/assets/2026/1205/1eb4e61d-dfc0-4f89-b88a-d13d10621442/audio.mp3?length=5343733&duration=443",
+        "topics": [
+          "Culture & Society"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-ljg111",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "Chapter 111 Jigong Arrested Hua Yunlong",
+        "description": "",
+        "publishDate": "2026-12-04",
+        "duration": 1871,
+        "audioUrl": "https://d11uxv8pa79pab.cloudfront.net/ljg111.mp3",
+        "topics": [
+          "Culture & Society"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-1203war",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "Why Warren Buffett Limited His Investments in China",
+        "description": "",
+        "publishDate": "2026-12-03",
+        "duration": 551,
+        "audioUrl": "https://vod.brightchat.com/assets/2026/1204/f6d04ab0-e734-4685-80de-7d83f9a14053/audio.mp3?length=6643189&duration=551",
+        "topics": [
+          "Culture & Society"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-1203jen",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "Senators From Both Parties Grill Jensen Huang on Affairs, Nvidia Chips Diverted to China",
+        "description": "",
+        "publishDate": "2026-12-03",
+        "duration": 396,
+        "audioUrl": "https://vod.brightchat.com/assets/2026/1203/a5e8543d-d161-4753-a872-07142a672303/audio.mp3?length=4780405&duration=396",
+        "topics": [
+          "Semiconductors & AI",
+          "Feminism & Arts",
+          "Culture & Society"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-1203t6",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "6 Takeaways From Jensen Huang’s Contentious Senate Hearing",
+        "description": "",
+        "publishDate": "2026-12-03",
+        "duration": 614,
+        "audioUrl": "https://vod.brightchat.com/assets/2026/1203/33370622-90d6-48c3-a374-e739e221e003/audio.mp3?length=7395732&duration=614",
+        "topics": [
+          "Culture & Society"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-1203ban",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "House to Vote on China Auto Ban Next Week",
+        "description": "",
+        "publishDate": "2026-12-03",
+        "duration": 245,
+        "audioUrl": "https://vod.brightchat.com/assets/2026/1203/66176923-f7f9-48f1-a2e8-45b9d8206d35/audio.mp3?length=2970325&duration=245",
+        "topics": [
+          "Culture & Society"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-1203how",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "How States Fought the China Threat in 2026—And What Can Be Done in 2027 ",
+        "description": "",
+        "publishDate": "2026-12-03",
+        "duration": 454,
+        "audioUrl": "https://vod.brightchat.com/assets/2026/1203/5db26531-145a-4021-989b-5ff12a7f7b95/audio.mp3?length=5468725&duration=454",
+        "topics": [
+          "Culture & Society"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-ljg110",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "Chapter 110 Jigong Is Going Undercover to Catch Hua Yunlong",
+        "description": "",
+        "publishDate": "2026-12-03",
+        "duration": 2366,
+        "audioUrl": "https://d11uxv8pa79pab.cloudfront.net/ljg110.mp3",
+        "topics": [
+          "Culture & Society"
+        ]
+      },
       {
         "id": "china-in-depth-ep-1202mh",
         "podcastId": "china-in-depth",
