@@ -16,6 +16,21 @@
     ],
     "episodes": [
       {
+        "id": "sinica-ep-https---www-sinicapodcast-com-p-does-chinas-geoeconomic-oper",
+        "podcastId": "sinica",
+        "podcastTitle": "The Sinica Podcast",
+        "title": "Does China’s Geoeconomic Operating System Give Buyers a New Option or Lock Them In?",
+        "description": "Chinese equipment is bringing software, technical standards and the renminbi into new markets. What do customers gain? And how can international companies benefit?",
+        "publishDate": "2026-12-06",
+        "duration": 1800,
+        "audioUrl": "https://substack-post-media.s3.amazonaws.com/public/images/a36f851a-1126-40ce-808d-4264c11c801e_2000x2000.png",
+        "topics": [
+          "Semiconductors & AI",
+          "Economic Reform",
+          "Tech & Business"
+        ]
+      },
+      {
         "id": "sinica-ep-https---www-sinicapodcast-com-p-trivium-china-podcast-beijin",
         "podcastId": "sinica",
         "podcastTitle": "The Sinica Podcast",
@@ -115217,6 +115232,32 @@
       "Culture & Society"
     ],
     "episodes": [
+      {
+        "id": "china-in-depth-ep-https---mp3mp4pdf-net-mgz-stcs003-mp3",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": " Story 3: The Man Who Stayed in a Mural",
+        "description": "",
+        "publishDate": "2026-12-05",
+        "duration": 1159,
+        "audioUrl": "https://mp3mp4pdf.net/mgz/stcs003.mp3",
+        "topics": [
+          "Culture & Society"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-cjb003",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "VOLUME ONE 3. Chewing a Tongue and Spitting Blood",
+        "description": "",
+        "publishDate": "2026-12-05",
+        "duration": 2224,
+        "audioUrl": "https://d11uxv8pa79pab.cloudfront.net/cjb003.mp3",
+        "topics": [
+          "Culture & Society"
+        ]
+      },
       {
         "id": "china-in-depth-ep-1204uk",
         "podcastId": "china-in-depth",
