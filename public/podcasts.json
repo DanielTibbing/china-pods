@@ -16,6 +16,34 @@
     ],
     "episodes": [
       {
+        "id": "sinica-ep-https---www-sinicapodcast-com-p-event-announcement",
+        "podcastId": "sinica",
+        "podcastTitle": "The Sinica Podcast",
+        "title": "Event Announcement!",
+        "description": "If you&#8217;re in New York next week, please consider attending an event put on by the good folks at Young China Watchers, in partnership with the Committee on Global Thought and China Institute Next Generation Serica.",
+        "publishDate": "2026-12-07",
+        "duration": 1800,
+        "audioUrl": "https://substackcdn.com/image/fetch/$s_!yEE4!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F26c7a124-b05b-4ab2-a235-1221e2d793e3_1080x1350.jpeg",
+        "topics": [
+          "Feminism & Arts",
+          "Culture & Society"
+        ]
+      },
+      {
+        "id": "sinica-ep-https---www-sinicapodcast-com-p-trivium-weekly-recap-great-s",
+        "podcastId": "sinica",
+        "podcastTitle": "The Sinica Podcast",
+        "title": "Trivium Weekly Recap | Great Stock Market Expectations ",
+        "description": "China&#8217;s stock market has been in the doldrums for months, but in late November the State Council promised more help, triggering a jump in equity prices.",
+        "publishDate": "2026-12-07",
+        "duration": 1800,
+        "audioUrl": "https://substack-post-media.s3.amazonaws.com/public/images/b99ec381-e8df-4790-bcbb-a0281df3bbbe_400x400.png",
+        "topics": [
+          "Economic Reform",
+          "Tech & Business"
+        ]
+      },
+      {
         "id": "sinica-ep-https---www-sinicapodcast-com-p-does-chinas-geoeconomic-oper",
         "podcastId": "sinica",
         "podcastTitle": "The Sinica Podcast",
@@ -28,6 +56,19 @@
           "Semiconductors & AI",
           "Economic Reform",
           "Tech & Business"
+        ]
+      },
+      {
+        "id": "sinica-ep-https---www-sinicapodcast-com-p-borrowing-to-pay-off-your-de",
+        "podcastId": "sinica",
+        "podcastTitle": "The Sinica Podcast",
+        "title": "\"Borrowing to pay off your debts\" — Phrase of the Week",
+        "description": "The debt spiral pulling in China's young borrowers",
+        "publishDate": "2026-12-06",
+        "duration": 1800,
+        "audioUrl": "https://substackcdn.com/image/fetch/$s_!bLIP!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3298e957-fb71-4681-8849-6c3a57be17bb_2000x1200.jpeg",
+        "topics": [
+          "Geopolitics & Politics"
         ]
       },
       {
@@ -46285,6 +46326,22 @@
       "Culture & Society"
     ],
     "episodes": [
+      {
+        "id": "sr-kina-ep-rss-sr-se-pod-eid-2903636",
+        "podcastId": "sr-kina",
+        "podcastTitle": "Radiokorrespondenterna Kina",
+        "title": "Så jobbar Kinas spioner",
+        "description": "Flera uppmärksammade misstänka spionfall har satt ljus på Kinas underrättelseverksamhet. Hör om metoderna och vad Kina vill komma åt i väst. Lyssna på alla avsnitt i Sveriges Radios app. Säpo och Must pekar ut Kina som ett av de främsta underrätte...",
+        "publishDate": "2026-12-07",
+        "duration": 1710,
+        "audioUrl": "https://static-cdn.sr.se/laddahem/podradio/2026/12/program_radiokorrespondenterna_kina_26_20261204_1735553254.mp3",
+        "topics": [
+          "Semiconductors & AI",
+          "Dynastic History",
+          "Feminism & Arts",
+          "Culture & Society"
+        ]
+      },
       {
         "id": "sr-kina-ep-rss-sr-se-pod-eid-2902177",
         "podcastId": "sr-kina",
@@ -104417,6 +104474,37 @@
     ],
     "episodes": [
       {
+        "id": "roundtable-china-ep-1-2766614",
+        "podcastId": "roundtable-china",
+        "podcastTitle": "Roundtable China",
+        "title": "Can language majors survive AI?",
+        "description": "What's the future of a language major when machines can talk for us? Campuses across China are reshaping foreign language departments, cutting admissions, fusing language with tech and business. Is AI making language professionals obsolete, or red...",
+        "publishDate": "2026-12-07",
+        "duration": 1110,
+        "audioUrl": "https://dts.podtrac.com/redirect.mp3/radio-res.cgtn.com/ueditor/audio/2612/1096630979059.mp3",
+        "topics": [
+          "Semiconductors & AI",
+          "Dynastic History",
+          "Feminism & Arts",
+          "Economic Reform",
+          "Tech & Business",
+          "Culture & Society"
+        ]
+      },
+      {
+        "id": "roundtable-china-ep-1-2766611",
+        "podcastId": "roundtable-china",
+        "podcastTitle": "Roundtable China",
+        "title": "Decoding China's 2026 buzzwords",
+        "description": "In 2026, buzzwords like \"Chinamaxxing\" and \"China Haul\" are everywhere, and they're more than just slang. The stories behind the buzzwords offer a window into China's growing appeal. On the show: Steve, Yushan & Yushun",
+        "publishDate": "2026-12-07",
+        "duration": 2024,
+        "audioUrl": "https://dts.podtrac.com/redirect.mp3/radio-res.cgtn.com/ueditor/audio/2612/1196630877107.mp3",
+        "topics": [
+          "Dynastic History"
+        ]
+      },
+      {
         "id": "roundtable-china-ep-1-2766590",
         "podcastId": "roundtable-china",
         "podcastTitle": "Roundtable China",
@@ -115232,6 +115320,138 @@
       "Culture & Society"
     ],
     "episodes": [
+      {
+        "id": "china-in-depth-ep-1206ca",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "Canada’s Border Agency Probes Reports of China Dumping Copper and Aluminum Cables",
+        "description": "",
+        "publishDate": "2026-12-06",
+        "duration": 274,
+        "audioUrl": "https://vod.brightchat.com/assets/2026/1205/7edd2f0c-764d-4d9a-8a3c-6dff7009c05c/audio.mp3?length=3308437&duration=274",
+        "topics": [
+          "Culture & Society"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-1206tst",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "US Admiral Calls Out China’s ‘Brazenness’ After Space-Based Weapons Test",
+        "description": "",
+        "publishDate": "2026-12-06",
+        "duration": 178,
+        "audioUrl": "https://vod.brightchat.com/assets/2026/1206/3ae9ec40-933e-441b-9e27-a8365d97a1ef/audio.mp3?length=2161909&duration=178",
+        "topics": [
+          "Culture & Society"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-1206sub",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "Brooklyn Bridge Rally Calls for Justice After Fatal Subway Beating",
+        "description": "",
+        "publishDate": "2026-12-06",
+        "duration": 207,
+        "audioUrl": "https://vod.brightchat.com/assets/2026/1206/d4445e30-961d-4c80-9cdd-36cc90be15b8/audio.mp3?length=2508373&duration=207",
+        "topics": [
+          "Culture & Society"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-1206c13",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "13 Countries Condemn Chinese Regime’s Worsening Human Rights Abuses, Transnational Repression",
+        "description": "",
+        "publishDate": "2026-12-06",
+        "duration": 293,
+        "audioUrl": "https://vod.brightchat.com/assets/2026/1206/8be096b6-d202-48cb-a147-46c2be779711/audio.mp3?length=3542292&duration=293",
+        "topics": [
+          "Culture & Society"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-1206cia",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "CIA Chief on Nvidia Scandal: Any Chinese National Must Share Intel With CCP",
+        "description": "",
+        "publishDate": "2026-12-06",
+        "duration": 219,
+        "audioUrl": "https://vod.brightchat.com/assets/2026/1207/23e42550-0851-4c52-a7b2-d22f617fa55a/audio.mp3?length=2650645&duration=219",
+        "topics": [
+          "Semiconductors & AI",
+          "Geopolitics & Politics"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-1206nav",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "The Chinese Navy Would Struggle in a Real Fight",
+        "description": "",
+        "publishDate": "2026-12-06",
+        "duration": 548,
+        "audioUrl": "https://vod.brightchat.com/assets/2026/1205/7417e0c1-9f21-44f6-a3c6-0c03144813b2/audio.mp3?length=6597397&duration=548",
+        "topics": [
+          "Culture & Society"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-1206ai",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "Beijing Influencing AI Rules to Tip the Scales",
+        "description": "",
+        "publishDate": "2026-12-06",
+        "duration": 395,
+        "audioUrl": "https://vod.brightchat.com/assets/2026/1205/2a0c2cb6-f920-4bcc-87aa-07bcb83bfdd6/audio.mp3?length=4768885&duration=395",
+        "topics": [
+          "Semiconductors & AI",
+          "Daily Life"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-1206phm",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "How China’s Grip on Drug Ingredients Complicates US Efforts to Diversify Pharma Supply Chains",
+        "description": "",
+        "publishDate": "2026-12-06",
+        "duration": 356,
+        "audioUrl": "https://vod.brightchat.com/assets/2026/1205/999a9cfb-6bcb-491a-a995-7b01918f8394/audio.mp3?length=4298293&duration=356",
+        "topics": [
+          "Semiconductors & AI"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-1206cr",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "Huang Denies Being Aware of CCP Threat; DOJ Investigates",
+        "description": "",
+        "publishDate": "2026-12-06",
+        "duration": 4021,
+        "audioUrl": "https://podcasts.captivate.fm/media/10625038-f8ca-44b7-b6bc-8c04504cfe4a/Huang-Denies-Being-Aware-of-CCP-Threat-DOJ-Investigates-esv2-50.mp3",
+        "topics": [
+          "Geopolitics & Politics"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-ljg112",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "Chapter 112 Before Settling Score with Assassins Jigong Has to Teach a Daoist a Lesson",
+        "description": "",
+        "publishDate": "2026-12-06",
+        "duration": 2305,
+        "audioUrl": "https://d11uxv8pa79pab.cloudfront.net/ljg112.mp3",
+        "topics": [
+          "Dynastic History"
+        ]
+      },
       {
         "id": "china-in-depth-ep-https---mp3mp4pdf-net-mgz-stcs003-mp3",
         "podcastId": "china-in-depth",
@@ -153209,7 +153429,7 @@
         ]
       }
     ],
-    "status": "active"
+    "status": "stale"
   },
   {
     "id": "carnegie-china-world",
