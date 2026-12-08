@@ -14017,6 +14017,21 @@
     ],
     "episodes": [
       {
+        "id": "chinatalk-ep-b279b970-f264-11f1-a934-6f1568b6c4b3",
+        "podcastId": "chinatalk",
+        "podcastTitle": "ChinaTalk",
+        "title": "Cyber Pearl Harbor + Industrial Espionage with Ex-CIA Deputy Director David Cohen",
+        "description": "Whither spying? Should the US do industrial espionage? Will AI make the security state go on a post–Pearl Harbor, post-9/11, Cold War–kicking-off-style bender?To discuss, we have on David Cohen, two-time deputy director of the CIA and now senior c...",
+        "publishDate": "2026-12-07",
+        "duration": 4204,
+        "audioUrl": "https://pscrb.fm/rss/p/traffic.megaphone.fm/CHTAL5479024768.mp3",
+        "topics": [
+          "Semiconductors & AI",
+          "Dynastic History",
+          "Tech & Business"
+        ]
+      },
+      {
         "id": "chinatalk-ep-f67086fa-f033-11f1-b324-1bbe2fd77eb3",
         "podcastId": "chinatalk",
         "podcastTitle": "ChinaTalk",
@@ -59974,6 +59989,19 @@
     ],
     "episodes": [
       {
+        "id": "china-flexpat-ep-buzzsprout-20235527",
+        "podcastId": "china-flexpat",
+        "podcastTitle": "China Flexpat",
+        "title": "S5E10 - 2026 Longines FEI Jumping World Cup Chengdu/Da Yang Shan Equestrian Sports Club/Sophie Lovers Horses",
+        "description": "Contact us for more info: contact@wonder-horse.comSupport the show",
+        "publishDate": "2026-12-07",
+        "duration": 560,
+        "audioUrl": "https://www.buzzsprout.com/479218/episodes/20235527-s5e10-2026-longines-fei-jumping-world-cup-chengdu-da-yang-shan-equestrian-sports-club-sophie-lovers-horses.mp3",
+        "topics": [
+          "Dynastic History"
+        ]
+      },
+      {
         "id": "china-flexpat-ep-buzzsprout-20200300",
         "podcastId": "china-flexpat",
         "podcastTitle": "China Flexpat",
@@ -104474,6 +104502,39 @@
     ],
     "episodes": [
       {
+        "id": "roundtable-china-ep-1-2766629",
+        "podcastId": "roundtable-china",
+        "podcastTitle": "Roundtable China",
+        "title": "Snow without the salt: Beijing's big storm test",
+        "description": "Snow is a rare guest in Beijing, which makes it all the more interesting that the city is rethinking how it handles it. This winter, planners are drawing up snow removal strategies that lean far less on salt than the usual playbook allows. So how ...",
+        "publishDate": "2026-12-08",
+        "duration": 1822,
+        "audioUrl": "https://dts.podtrac.com/redirect.mp3/radio-res.cgtn.com/ueditor/audio/2612/1096721547661.mp3",
+        "topics": [
+          "Semiconductors & AI",
+          "Dynastic History",
+          "Daily Life",
+          "Economic Reform",
+          "Tech & Business"
+        ]
+      },
+      {
+        "id": "roundtable-china-ep-1-2766626",
+        "podcastId": "roundtable-china",
+        "podcastTitle": "Roundtable China",
+        "title": "Fryer to flight: small county fueling sustainable aviation",
+        "description": "Jet fuel is one of the toughest climate puzzles out there, with researchers warning about its carbon footprint and clean alternatives still hard to come by. Yet a small county called Shenze in Hebei is quietly doing its part, turning used cooking ...",
+        "publishDate": "2026-12-08",
+        "duration": 1337,
+        "audioUrl": "https://dts.podtrac.com/redirect.mp3/radio-res.cgtn.com/ueditor/audio/2612/1196720918509.mp3",
+        "topics": [
+          "Semiconductors & AI",
+          "Dynastic History",
+          "Feminism & Arts",
+          "Culture & Society"
+        ]
+      },
+      {
         "id": "roundtable-china-ep-1-2766614",
         "podcastId": "roundtable-china",
         "podcastTitle": "Roundtable China",
@@ -115320,6 +115381,114 @@
       "Culture & Society"
     ],
     "episodes": [
+      {
+        "id": "china-in-depth-ep-1207lea",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "China Insider Says Elite CCP Families Are Leaking Party Secrets to US Contacts",
+        "description": "",
+        "publishDate": "2026-12-07",
+        "duration": 452,
+        "audioUrl": "https://vod.brightchat.com/assets/2026/1207/174d9ece-e9de-4698-ac1f-9496728b5c8f/audio.mp3?length=5453749&duration=452",
+        "topics": [
+          "Feminism & Arts",
+          "Geopolitics & Politics",
+          "Culture & Society"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-1207afr",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "Beijing Adjusts to a New Game in Africa",
+        "description": "",
+        "publishDate": "2026-12-07",
+        "duration": 222,
+        "audioUrl": "https://vod.brightchat.com/assets/2026/1207/0476734f-1cb7-45cb-b323-7b2ae16418ff/audio.mp3?length=2688661&duration=222",
+        "topics": [
+          "Daily Life"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-1207rob",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "China’s Push to Regulate Robot Romance Exposes a Deeper Demographic Crisis",
+        "description": "",
+        "publishDate": "2026-12-07",
+        "duration": 378,
+        "audioUrl": "https://vod.brightchat.com/assets/2026/1207/ffacf234-1e5c-4aa2-a19a-ac0dd3236e64/audio.mp3?length=4560661&duration=378",
+        "topics": [
+          "Semiconductors & AI"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-1207flg",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "The Falun Gong and Victims of Forced Organ Harvesting Protection Act: Who Are the Victims and Who Is Protected?",
+        "description": "",
+        "publishDate": "2026-12-07",
+        "duration": 464,
+        "audioUrl": "https://vod.brightchat.com/assets/2026/1207/b87b292a-21b4-449c-b12d-230ec73880c2/audio.mp3?length=5595733&duration=464",
+        "topics": [
+          "Culture & Society"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-1207ca",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "Canada’s China Strategy and the Growing Risks to Continental Security",
+        "description": "",
+        "publishDate": "2026-12-07",
+        "duration": 447,
+        "audioUrl": "https://vod.brightchat.com/assets/2026/1207/7b806846-1035-49fe-a248-78add549b50d/audio.mp3?length=5386932&duration=447",
+        "topics": [
+          "Culture & Society"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-1207spy",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "Former Hydro-Québec Researcher Acquitted of Spying for China",
+        "description": "",
+        "publishDate": "2026-12-07",
+        "duration": 242,
+        "audioUrl": "https://vod.brightchat.com/assets/2026/1208/91c7eef3-2335-4e12-ae7b-15ce332652cc/audio.mp3?length=2932885&duration=242",
+        "topics": [
+          "Culture & Society"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-1207cw",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "Ground Operations, Air Cover: How Beijing Blinds America in the AI Race",
+        "description": "",
+        "publishDate": "2026-12-07",
+        "duration": 1153,
+        "audioUrl": "https://podcasts.captivate.fm/media/e0d7f4e5-e688-43d7-8b08-fb781895a750/03-CW-ep90-converted.mp3",
+        "topics": [
+          "Semiconductors & AI",
+          "Daily Life"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-ljg113",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "Chapter 113 Jigong Has to Be Creative and Work Hard to Help Some Daoists Cultivating Better",
+        "description": "",
+        "publishDate": "2026-12-07",
+        "duration": 2381,
+        "audioUrl": "https://d11uxv8pa79pab.cloudfront.net/ljg113.mp3",
+        "topics": [
+          "Dynastic History",
+          "Feminism & Arts"
+        ]
+      },
       {
         "id": "china-in-depth-ep-1206ca",
         "podcastId": "china-in-depth",
@@ -150715,6 +150884,27 @@
       "Geopolitics & Politics"
     ],
     "episodes": [
+      {
+        "id": "dumbrill-podcast-ep-74632ba6-bafa-4d2e-b861-9fd81e12f0db",
+        "podcastId": "dumbrill-podcast",
+        "podcastTitle": "The Dumbrill Podcast",
+        "title": "Why China Thinks Silicon Valley Got AI Backwards",
+        "description": "Western debates around artificial intelligence usually hand us one of two scripts: Silicon Valley’s techno-utopian pitch of effortless abundance or a Terminator-style doomsday scenario. What if the real danger isn’t that AI fails us or goes rogue,...",
+        "publishDate": "2026-12-08",
+        "duration": 1173,
+        "audioUrl": "https://episodes.captivate.fm/episode/74632ba6-bafa-4d2e-b861-9fd81e12f0db.mp3",
+        "topics": [
+          "US-China Relations",
+          "Semiconductors & AI",
+          "Dynastic History",
+          "Daily Life",
+          "Feminism & Arts",
+          "Economic Reform",
+          "Geopolitics & Politics",
+          "Tech & Business",
+          "Culture & Society"
+        ]
+      },
       {
         "id": "dumbrill-podcast-ep-2a2ad318-50c6-4f2b-9e06-43a3220e650b",
         "podcastId": "dumbrill-podcast",
