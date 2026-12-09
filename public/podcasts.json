@@ -16,6 +16,47 @@
     ],
     "episodes": [
       {
+        "id": "sinica-ep-https---www-sinicapodcast-com-p-for-25-years-china-helped-bu",
+        "podcastId": "sinica",
+        "podcastTitle": "The Sinica Podcast",
+        "title": "For 25 Years, China Helped Build Africa. Now Things Are Changing.",
+        "description": "Chinese economic engagement in Sub-Saharan Africa is undergoing a fundamental shift, with foreign direct investment (FDI) overtaking construction projects for the first time in 2025.",
+        "publishDate": "2026-12-09",
+        "duration": 1800,
+        "audioUrl": "https://api.substack.com/feed/podcast/228498004/3a810aa6031ed6e08a5c963d9d5bdfb6.mp3",
+        "topics": [
+          "Dynastic History",
+          "Economic Reform",
+          "Tech & Business"
+        ]
+      },
+      {
+        "id": "sinica-ep-https---www-sinicapodcast-com-p-what-does-china-want-from-ai",
+        "podcastId": "sinica",
+        "podcastTitle": "The Sinica Podcast",
+        "title": "What Does China Want from AI? Kristy Loke on the Race That Isn't",
+        "description": "This week on Sinica, I speak with Kristy Loke, a research fellow at MATS and a doctoral candidate at the Lau China Institute at King&#8217;s College London.",
+        "publishDate": "2026-12-08",
+        "duration": 1800,
+        "audioUrl": "https://api.substack.com/feed/podcast/228190070/e03fad32ba8a0b00de24dfce3e70e170.mp3",
+        "topics": [
+          "Semiconductors & AI"
+        ]
+      },
+      {
+        "id": "sinica-ep-https---www-sinicapodcast-com-p-transcript-what-does-china-w",
+        "podcastId": "sinica",
+        "podcastTitle": "The Sinica Podcast",
+        "title": "Transcript | What Does China Want from AI? Kristy Loke on the Race That Isn't",
+        "description": "Transcript (courtesy of the fantastic CadreScripts) further down the page.",
+        "publishDate": "2026-12-08",
+        "duration": 1800,
+        "audioUrl": "https://substackcdn.com/image/fetch/$s_!w96v!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9f46d6c9-080e-4571-8ed5-59f843dc012f_1120x800.png",
+        "topics": [
+          "Semiconductors & AI"
+        ]
+      },
+      {
         "id": "sinica-ep-https---www-sinicapodcast-com-p-event-announcement",
         "podcastId": "sinica",
         "podcastTitle": "The Sinica Podcast",
@@ -6410,6 +6451,25 @@
       "History"
     ],
     "episodes": [
+      {
+        "id": "chp-ep-99a212f6-eb66-444d-866e-33a7b339ec3e",
+        "podcastId": "chp",
+        "podcastTitle": "The China History Podcast",
+        "title": "A Concise History of China-Pangu to Puyi - Part 16",
+        "description": "The young Kangxi has an empire to secure, and he wastes little time getting started. From the overthrow of Oboi to the Three Feudatories, the defeat of the Zheng regime on Taiwan, and confrontations with Russia and the Dzungars, we follow the maki...",
+        "publishDate": "2026-12-09",
+        "duration": 7499,
+        "audioUrl": "https://episodes.captivate.fm/episode/99a212f6-eb66-444d-866e-33a7b339ec3e.mp3",
+        "topics": [
+          "US-China Relations",
+          "Semiconductors & AI",
+          "Dynastic History",
+          "Feminism & Arts",
+          "Economic Reform",
+          "History",
+          "Culture & Society"
+        ]
+      },
       {
         "id": "chp-ep-cdee9378-8641-42d6-bf0b-f5cc6cd8bce5",
         "podcastId": "chp",
@@ -94082,6 +94142,23 @@
     ],
     "episodes": [
       {
+        "id": "made-in-china-de-ep-buzzsprout-20238398",
+        "podcastId": "made-in-china-de",
+        "podcastTitle": "Made in China (German)",
+        "title": "#239 – „In China ist alles erlaubt, bis es verboten ist“: Wie Volkswagen China als Innovationslabor nutzt – mit Dr. Martin Hofmann (Executive Vice President, Volkswagen Group China)",
+        "description": "„In Deutschland ist alles verboten, bis es erlaubt ist. In China ist alles erlaubt, bis es verboten ist.“ So beschreibt Dr. Martin Hofmann einen der größten Unterschiede zwischen den beiden Ländern.In dieser Folge sprechen Thomas Derksen und Damia...",
+        "publishDate": "2026-12-08",
+        "duration": 2067,
+        "audioUrl": "https://www.buzzsprout.com/1869386/episodes/20238398-239-in-china-ist-alles-erlaubt-bis-es-verboten-ist-wie-volkswagen-china-als-innovationslabor-nutzt-mit-dr-martin-hofmann-executive-vice-president-volkswagen-group-china.mp3",
+        "topics": [
+          "Semiconductors & AI",
+          "Dynastic History",
+          "Feminism & Arts",
+          "Tech & Business",
+          "Culture & Society"
+        ]
+      },
+      {
         "id": "made-in-china-de-ep-buzzsprout-20209515",
         "podcastId": "made-in-china-de",
         "podcastTitle": "Made in China (German)",
@@ -103079,6 +103156,23 @@
     ],
     "episodes": [
       {
+        "id": "asia-insight-ep-nbrpodcasts-podbean-com-48d86e01-6649-3c31-860d-6f7bc5b561b5",
+        "podcastId": "asia-insight",
+        "podcastTitle": "Asia Insight (NBR)",
+        "title": "Beyond Extraction: Southeast Asia’s Critical Minerals Ambitions",
+        "description": "Critical minerals have become an increasingly important part of the economic and strategic conversation in the Indo-Pacific. Southeast Asia sits at the center of that story, with significant mineral resources and growing ambitions to move beyond e...",
+        "publishDate": "2026-12-08",
+        "duration": 1702,
+        "audioUrl": "https://mcdn.podbean.com/mf/web/fmkt7bw2c2v7xcc9/NBR_Asia_Insight_Beyond_Extraction_Southeast_Asia_s_Critical_Minerals_Ambitions_Dec_8_20267kwkd.mp3",
+        "topics": [
+          "Semiconductors & AI",
+          "Feminism & Arts",
+          "Economic Reform",
+          "Tech & Business",
+          "Culture & Society"
+        ]
+      },
+      {
         "id": "asia-insight-ep-nbrpodcasts-podbean-com-19d15ae5-c81d-3f8c-a89f-5773871b7e40",
         "podcastId": "asia-insight",
         "podcastTitle": "Asia Insight (NBR)",
@@ -104501,6 +104595,33 @@
       "Culture & Society"
     ],
     "episodes": [
+      {
+        "id": "roundtable-china-ep-1-02766644",
+        "podcastId": "roundtable-china",
+        "podcastTitle": "Roundtable China",
+        "title": "​IN VIDEO: Are we running out of things to say?",
+        "description": "Long-form interviews are saturating China's rising podcast scene, with familiar guests and recycled soundbites turning up across show after show. If everyone is explaining everything, is anything landing? On the show: Steve, Yushan & Yushun",
+        "publishDate": "2026-12-09",
+        "duration": 1678,
+        "audioUrl": "https://dts.podtrac.com/redirect.mp4/radio-res.cgtn.com/ueditor/audio/2612/1096796581490.mp4",
+        "topics": [
+          "Semiconductors & AI",
+          "Dynastic History"
+        ]
+      },
+      {
+        "id": "roundtable-china-ep-1-02766645",
+        "podcastId": "roundtable-china",
+        "podcastTitle": "Roundtable China",
+        "title": "IN VIDEO: Yunnan's new coffee era",
+        "description": "Yunnan's coffee farmers once sold to the big players. Now a new wave of Chinese coffee sellers is changing the game, and prices are rising quick. With demand pushing for more, faster, and cheaper, where does quality fit in? On the show: Steve, Yus...",
+        "publishDate": "2026-12-09",
+        "duration": 1840,
+        "audioUrl": "https://dts.podtrac.com/redirect.mp4/radio-res.cgtn.com/ueditor/audio/2612/1096796560585.mp4",
+        "topics": [
+          "Dynastic History"
+        ]
+      },
       {
         "id": "roundtable-china-ep-1-2766629",
         "podcastId": "roundtable-china",
@@ -114666,6 +114787,25 @@
     ],
     "episodes": [
       {
+        "id": "wire-china-ep-buzzsprout-20244236",
+        "podcastId": "wire-china",
+        "podcastTitle": "The Wire China Podcast",
+        "title": "The Deal that Changed History: China&#39;s WTO Anniversary",
+        "description": "Twenty-five years ago this month, China officially joined the World Trade Organization. The accession was the fruit of years of negotiations with dozens of countries, including grueling U.S.-China trade talks. For China, the trouble was well worth...",
+        "publishDate": "2026-12-09",
+        "duration": 852,
+        "audioUrl": "https://www.buzzsprout.com/2591600/episodes/20244236-the-deal-that-changed-history-china-s-wto-anniversary.mp3",
+        "topics": [
+          "US-China Relations",
+          "Dynastic History",
+          "Feminism & Arts",
+          "Economic Reform",
+          "History",
+          "Tech & Business",
+          "Culture & Society"
+        ]
+      },
+      {
         "id": "wire-china-ep-buzzsprout-20209339",
         "podcastId": "wire-china",
         "podcastTitle": "The Wire China Podcast",
@@ -115381,6 +115521,151 @@
       "Culture & Society"
     ],
     "episodes": [
+      {
+        "id": "china-in-depth-ep-1208ai",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "Why China’s AI Problem Is Growing",
+        "description": "",
+        "publishDate": "2026-12-08",
+        "duration": 806,
+        "audioUrl": "https://vod.brightchat.com/assets/2026/1208/d0a96cc1-cb9f-4549-ab99-d6ae7c331ebc/audio.mp3?length=9703477&duration=806",
+        "topics": [
+          "Semiconductors & AI"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-1208au",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "Australian Arrested for Spying, Accused of Approaching Beijing to Offer Intelligence",
+        "description": "",
+        "publishDate": "2026-12-08",
+        "duration": 190,
+        "audioUrl": "https://vod.brightchat.com/assets/2026/1208/892d3e6d-c107-4ac0-a632-b169bc17c06f/audio.mp3?length=2304181&duration=190",
+        "topics": [
+          "Daily Life"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-1208pau",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "Anthropic CEO Says AI Pause Must Include China",
+        "description": "",
+        "publishDate": "2026-12-08",
+        "duration": 264,
+        "audioUrl": "https://vod.brightchat.com/assets/2026/1208/33d3352e-2216-4394-8cf4-e328263d58a3/audio.mp3?length=3197844&duration=264",
+        "topics": [
+          "Semiconductors & AI"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-1208t",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "Takeaways From Nvidia Lawyer’s Testimony on Jensen Huang, Chip Sales to China",
+        "description": "",
+        "publishDate": "2026-12-08",
+        "duration": 303,
+        "audioUrl": "https://vod.brightchat.com/assets/2026/1208/0ee9c91d-aecb-43df-a41f-a4dd0f468846/audio.mp3?length=3662100&duration=303",
+        "topics": [
+          "Semiconductors & AI"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-1208y13",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "Trump Demands Tougher Punishment for 13-Year-Old Suspect in Fatal New York Subway Beating",
+        "description": "",
+        "publishDate": "2026-12-08",
+        "duration": 221,
+        "audioUrl": "https://vod.brightchat.com/assets/2026/1208/3fa1e8fd-e433-43a1-9d0c-f07858f4880e/audio.mp3?length=2676852&duration=221",
+        "topics": [
+          "US-China Relations"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-1208ceo",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "Chinese CEO Charged With Smuggling Nvidia Chips for Megaspeed",
+        "description": "",
+        "publishDate": "2026-12-08",
+        "duration": 324,
+        "audioUrl": "https://vod.brightchat.com/assets/2026/1208/a23c5224-cb1d-4654-8431-a56fb54d39cb/audio.mp3?length=3908629&duration=324",
+        "topics": [
+          "Semiconductors & AI"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-1208fbi",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "China Behind Recent Cyberattacks on Canada’s Telecom Companies: Canadian Security Agency and FBI Investigation",
+        "description": "",
+        "publishDate": "2026-12-08",
+        "duration": 246,
+        "audioUrl": "https://vod.brightchat.com/assets/2025/0624/5669cd9e-d625-4652-8379-f539e8aa603e/audio.mp3?length=2959776&duration=246",
+        "topics": [
+          "Semiconductors & AI"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-1208fcc",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "The FCC Versus the CCP",
+        "description": "",
+        "publishDate": "2026-12-08",
+        "duration": 423,
+        "audioUrl": "https://vod.brightchat.com/assets/2026/1207/12c5736c-4739-4c82-8416-9a99404b4836/audio.mp3?length=5100084&duration=423",
+        "topics": [
+          "Geopolitics & Politics"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-1208pass",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "Don’t Blink on China’s Monstrous Crime. Pass This Bill Now.",
+        "description": "",
+        "publishDate": "2026-12-08",
+        "duration": 281,
+        "audioUrl": "https://vod.brightchat.com/assets/2026/1205/2e7a97e1-a16f-424a-91da-d6931fb1a587/audio.mp3?length=3395413&duration=281",
+        "topics": [
+          "Culture & Society"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-1208bill",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "Final Chance For Senate Bill To Punish CCP’s Murder-For-Organs Crimes",
+        "description": "",
+        "publishDate": "2026-12-08",
+        "duration": 330,
+        "audioUrl": "https://vod.brightchat.com/assets/2026/1208/832e05ef-4bb1-49f1-a09e-dc7670d8f7bb/audio.mp3?length=3987541&duration=330",
+        "topics": [
+          "Dynastic History",
+          "Geopolitics & Politics"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-ljg114",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "Chapter 114 After Enlightening the Daoists Jigong Guards Hua Yunlong, the Prisoner, Back to Lin'an with Chai and Du",
+        "description": "",
+        "publishDate": "2026-12-08",
+        "duration": 2300,
+        "audioUrl": "https://d11uxv8pa79pab.cloudfront.net/ljg114.mp3",
+        "topics": [
+          "Semiconductors & AI",
+          "Dynastic History"
+        ]
+      },
       {
         "id": "china-in-depth-ep-1207lea",
         "podcastId": "china-in-depth",
@@ -143328,19 +143613,6 @@
         "publishDate": "2025-12-08",
         "duration": 507,
         "audioUrl": "https://vod.brightchat.com/assets/2025/1208/2087e94e-a6b0-4dab-bdbf-7cf255ec76b4/audio.mp3?length=6088032&duration=507",
-        "topics": [
-          "Semiconductors & AI"
-        ]
-      },
-      {
-        "id": "china-in-depth-ep-1208ai",
-        "podcastId": "china-in-depth",
-        "podcastTitle": "China in Depth",
-        "title": "China Deploys AI-Powered Hacking Campaign; US Must Prepare for Post-Quantum Threats",
-        "description": "",
-        "publishDate": "2025-12-08",
-        "duration": 450,
-        "audioUrl": "https://vod.brightchat.com/assets/2025/1208/af681f01-8599-4d91-a9ac-d6f1741c589d/audio.mp3?length=5402304&duration=450",
         "topics": [
           "Semiconductors & AI"
         ]
