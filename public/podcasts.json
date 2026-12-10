@@ -16,6 +16,19 @@
     ],
     "episodes": [
       {
+        "id": "sinica-ep-https---www-sinicapodcast-com-p-trivium-china-podcast-washin",
+        "podcastId": "sinica",
+        "podcastTitle": "The Sinica Podcast",
+        "title": "Trivium China Podcast | Washington’s Glaring Export-Control Blind Spot",
+        "description": "Listen now (77 mins) | The U.S. is racing to close export-control loopholes, but in doing so, U.S. officials may be overlooking a huge strategic vulnerability.",
+        "publishDate": "2026-12-10",
+        "duration": 1800,
+        "audioUrl": "https://api.substack.com/feed/podcast/228692683/bee7f2040363d3666cb7b9fc3d9bda3a.mp3",
+        "topics": [
+          "US-China Relations"
+        ]
+      },
+      {
         "id": "sinica-ep-https---www-sinicapodcast-com-p-for-25-years-china-helped-bu",
         "podcastId": "sinica",
         "podcastTitle": "The Sinica Podcast",
@@ -3970,6 +3983,25 @@
       "Geopolitics & Politics"
     ],
     "episodes": [
+      {
+        "id": "pekingology-ep-51ce496c-f3f7-11f1-b92e-7b9b7a9cb6c6",
+        "podcastId": "pekingology",
+        "podcastTitle": "Pekingology",
+        "title": "China and India: A Conversation with Vijay Gokhale",
+        "description": "In this episode of Pekingology, Senior Fellow Henrietta Levin is joined by Vijay Gokhale, a nonresident senior fellow at Carnegie India who served as India's foreign secretary from 2018 to 2020 and previously as India's ambassador to China. Vijay ...",
+        "publishDate": "2026-12-10",
+        "duration": 2876,
+        "audioUrl": "https://www.podtrac.com/pts/redirect.mp3/cohst.app/pdcst/0C0K2I/traffic.megaphone.fm/CSIS2460484085.mp3",
+        "topics": [
+          "US-China Relations",
+          "Dynastic History",
+          "Feminism & Arts",
+          "Economic Reform",
+          "Geopolitics & Politics",
+          "Tech & Business",
+          "Culture & Society"
+        ]
+      },
       {
         "id": "pekingology-ep-aebd5e9a-e751-11f1-912d-db00db952c17",
         "podcastId": "pekingology",
@@ -14076,6 +14108,27 @@
       "Geopolitics & Politics"
     ],
     "episodes": [
+      {
+        "id": "chinatalk-ep-3c182a20-e1b4-11f1-aa94-930447ff1956",
+        "podcastId": "chinatalk",
+        "podcastTitle": "ChinaTalk",
+        "title": "Robots: China-West Competition and Taiwan's Role in the Supply Chain | DSET Sunny Cheung & Nathanael Cheng",
+        "description": "China will build more robots than anyone. The harder question is whether anyone else can build one without China. A new report from Taiwan's DSET argues that Beijing doesn't yet have a chokehold on advanced robotics the way it does on drones, and ...",
+        "publishDate": "2026-12-10",
+        "duration": 4007,
+        "audioUrl": "https://pscrb.fm/rss/p/traffic.megaphone.fm/CHTAL4268529565.mp3",
+        "topics": [
+          "US-China Relations",
+          "Semiconductors & AI",
+          "Dynastic History",
+          "Daily Life",
+          "Feminism & Arts",
+          "Economic Reform",
+          "Geopolitics & Politics",
+          "Tech & Business",
+          "Culture & Society"
+        ]
+      },
       {
         "id": "chinatalk-ep-b279b970-f264-11f1-a934-6f1568b6c4b3",
         "podcastId": "chinatalk",
@@ -28652,6 +28705,22 @@
       "Geopolitics & Politics"
     ],
     "episodes": [
+      {
+        "id": "soas-context-ep-tag-soundcloud-2010-tracks-2453486034",
+        "podcastId": "soas-context",
+        "podcastTitle": "China in Context",
+        "title": "Ep217: Reading Between the Lines — China's bookstores in an age of censorship, competition and consumerism",
+        "description": "China's recent crackdown on popular online micro-dramas is a reminder of the Communist Party's desire to control not just the internet, but the social and cultural environment in general. There's also been a reining in of media content related to ...",
+        "publishDate": "2026-12-09",
+        "duration": 2260,
+        "audioUrl": "https://feeds.soundcloud.com/stream/2453486034-soas-china-institute-ep217-reading-between-the.mp3",
+        "topics": [
+          "Semiconductors & AI",
+          "Feminism & Arts",
+          "History",
+          "Culture & Society"
+        ]
+      },
       {
         "id": "soas-context-ep-tag-soundcloud-2010-tracks-2444673588",
         "podcastId": "soas-context",
@@ -88494,6 +88563,26 @@
     ],
     "episodes": [
       {
+        "id": "sharp-china-ep-https---sharpchina-fm-member-episode-preview-politburo-meeti",
+        "podcastId": "sharp-china",
+        "podcastTitle": "Sharp China with Bill Bishop",
+        "title": "(Preview) Politburo Meeting and CEWC; Congress Cracks Down on Chips; Nvidia-Gate Continues; Questions Before the G20 Summit",
+        "description": "On today’s show Andrew and Bill begin with reactions to the readout from the December Politburo Meeting, thoughts on the way into the Central Economic Work Conference, the Party’s concerns surrounding employment, and the elevation of Zhang Guoqing...",
+        "publishDate": "2026-12-10",
+        "duration": 862,
+        "audioUrl": "https://sharpchina.fm/assets/sharpchina177-preview.mp3?access_token=MSorAZNuXsdNR1taQBKjcF",
+        "topics": [
+          "US-China Relations",
+          "Semiconductors & AI",
+          "Dynastic History",
+          "Daily Life",
+          "Feminism & Arts",
+          "Economic Reform",
+          "Tech & Business",
+          "Culture & Society"
+        ]
+      },
+      {
         "id": "sharp-china-ep-https---sharpchina-fm-member-episode-purges-unseen-in-a-half",
         "podcastId": "sharp-china",
         "podcastTitle": "Sharp China with Bill Bishop",
@@ -101108,6 +101197,23 @@
     ],
     "episodes": [
       {
+        "id": "trivium-china-ep-buzzsprout-20251921",
+        "podcastId": "trivium-china",
+        "podcastTitle": "The Trivium China Podcast",
+        "title": "Ep 99 - Washington’s glaring export-control blind spot",
+        "description": "The US is racing to close export-control loopholes, but in doing so, US officials may be overlooking a huge strategic vulnerability.The US data center buildout still runs on Chinese optical transceivers, and Beijing has its own export licensing ma...",
+        "publishDate": "2026-12-10",
+        "duration": 4622,
+        "audioUrl": "https://www.buzzsprout.com/2408047/episodes/20251921-ep-99-washington-s-glaring-export-control-blind-spot.mp3",
+        "topics": [
+          "US-China Relations",
+          "Semiconductors & AI",
+          "Dynastic History",
+          "Daily Life",
+          "Tech & Business"
+        ]
+      },
+      {
         "id": "trivium-china-ep-buzzsprout-20222189",
         "podcastId": "trivium-china",
         "podcastTitle": "The Trivium China Podcast",
@@ -102862,6 +102968,22 @@
     ],
     "episodes": [
       {
+        "id": "insight-asia-ep-5149ecc9-3eaa-4b08-81ba-a321a697a41e",
+        "podcastId": "insight-asia",
+        "podcastTitle": "Insight Asia",
+        "title": "Geopolitics, trade wars and what 2027 might bring",
+        "description": "Our head of Asia, Fredrik Hahnel, and head of asia markets, Sean Yokota, do a fast paced exposé over the geopolitical landscape and the outcomes of the trade wars during 2026. Also, what will 2027 bring for companies present in the region? And why...",
+        "publishDate": "2026-12-09",
+        "duration": 2707,
+        "audioUrl": "https://traffic.libsyn.com/secure/e7f8c428-6cd7-450b-ab6c-4e0fc1362d57/Insight_Asia_dec_2026_mixdown.mp3?dest-id=3494030",
+        "topics": [
+          "US-China Relations",
+          "Economic Reform",
+          "Geopolitics & Politics",
+          "Tech & Business"
+        ]
+      },
+      {
         "id": "insight-asia-ep-5f8b3c79-833f-4365-bae1-43c3d6a47c56",
         "podcastId": "insight-asia",
         "podcastTitle": "Insight Asia",
@@ -103140,7 +103262,7 @@
         ]
       }
     ],
-    "status": "stale"
+    "status": "active"
   },
   {
     "id": "asia-insight",
@@ -104595,6 +104717,38 @@
       "Culture & Society"
     ],
     "episodes": [
+      {
+        "id": "roundtable-china-ep-1-2766632",
+        "podcastId": "roundtable-china",
+        "podcastTitle": "Roundtable China",
+        "title": "Donghai has the world at its fingertips",
+        "description": "A whim purchase, a bit of self-expression, and suddenly you're wearing tiny hand-painted art. That habit has grown into a multibillion-yuan industry in one Chinese county. Donghai, once known for crystal, now has tens of thousands of people painti...",
+        "publishDate": "2026-12-10",
+        "duration": 1914,
+        "audioUrl": "https://dts.podtrac.com/redirect.mp3/radio-res.cgtn.com/ueditor/audio/2612/1096721676117.mp3",
+        "topics": [
+          "Semiconductors & AI",
+          "Dynastic History",
+          "Feminism & Arts",
+          "Economic Reform",
+          "Tech & Business",
+          "Culture & Society"
+        ]
+      },
+      {
+        "id": "roundtable-china-ep-1-2766635",
+        "podcastId": "roundtable-china",
+        "podcastTitle": "Roundtable China",
+        "title": "Self-care or careless spending?",
+        "description": "Would you fly across the country on a Friday night, right after work, just to feel something? Young people in China are doing exactly that, chasing concerts, blind boxes, and tiny trinkets that spark joy. They call it self-care, not frivolous spen...",
+        "publishDate": "2026-12-10",
+        "duration": 1118,
+        "audioUrl": "https://dts.podtrac.com/redirect.mp3/radio-res.cgtn.com/ueditor/audio/2612/1096721788119.mp3",
+        "topics": [
+          "Dynastic History",
+          "Culture & Society"
+        ]
+      },
       {
         "id": "roundtable-china-ep-1-02766644",
         "podcastId": "roundtable-china",
@@ -115521,6 +115675,59 @@
       "Culture & Society"
     ],
     "episodes": [
+      {
+        "id": "china-in-depth-ep-1209mex",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "US Seizes 500 Tons of Meth Precursors Sent From China to Mexican Cartels",
+        "description": "",
+        "publishDate": "2026-12-09",
+        "duration": 317,
+        "audioUrl": "https://vod.brightchat.com/assets/2026/1209/4a154d07-520a-4d9b-a1f6-b5092719a6a9/audio.mp3?length=3831733&duration=317",
+        "topics": [
+          "Feminism & Arts",
+          "Culture & Society"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-1209mh",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "Falun Dafa News from Around the World – December 9, 2026",
+        "description": "",
+        "publishDate": "2026-12-09",
+        "duration": 955,
+        "audioUrl": "https://en.minghui.org/u/files/podcasts/emh-podcast/EMHPodcast_2248-News.mp3",
+        "topics": [
+          "Culture & Society"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-1209cr",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "Huang Denies Being Aware of CCP Threat; DOJ Investigates",
+        "description": "",
+        "publishDate": "2026-12-09",
+        "duration": 4021,
+        "audioUrl": "https://podcasts.captivate.fm/media/ed09e0ac-8694-44e3-8f88-5dabe062f055/Trump-Suggests-Federal-Intervention-in-New-York-City-esv2-50p-b.mp3",
+        "topics": [
+          "Geopolitics & Politics"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-ljg115",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "Chapter 115 Jigong Reaches Lin'an Just in Time to Save an Innocent Man's Life",
+        "description": "",
+        "publishDate": "2026-12-09",
+        "duration": 1362,
+        "audioUrl": "https://d11uxv8pa79pab.cloudfront.net/ljg115.mp3",
+        "topics": [
+          "Culture & Society"
+        ]
+      },
       {
         "id": "china-in-depth-ep-1208ai",
         "podcastId": "china-in-depth",
