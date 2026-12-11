@@ -104718,14 +104718,45 @@
     ],
     "episodes": [
       {
+        "id": "roundtable-china-ep-1-2766658",
+        "podcastId": "roundtable-china",
+        "podcastTitle": "Roundtable China",
+        "title": "When knitting goes high-tech",
+        "description": "In China, the humble sweater has gone high-tech. Traditional knitting hubs are transforming into sophisticated industrial clusters, powered by AI design, computer-controlled machines, and digital trade platforms. So how is this old industry reinve...",
+        "publishDate": "2026-12-11",
+        "duration": 1914,
+        "audioUrl": "https://dts.podtrac.com/redirect.mp3/radio-res.cgtn.com/ueditor/audio/2612/1196957181658.mp3",
+        "topics": [
+          "Semiconductors & AI",
+          "Dynastic History",
+          "Economic Reform",
+          "Tech & Business"
+        ]
+      },
+      {
+        "id": "roundtable-china-ep-1-2766661",
+        "podcastId": "roundtable-china",
+        "podcastTitle": "Roundtable China",
+        "title": "Hotels bet big on experiences",
+        "description": "Booking a room may soon be the least interesting thing a hotel can offer. In China, hotels are luring younger customers with concert tickets, gaming experiences, and breakfast deals for locals, no overnight stay required. As consumer habits shift ...",
+        "publishDate": "2026-12-11",
+        "duration": 2247,
+        "audioUrl": "https://dts.podtrac.com/redirect.mp3/radio-res.cgtn.com/ueditor/audio/2612/1096957447176.mp3",
+        "topics": [
+          "Dynastic History",
+          "Economic Reform",
+          "Tech & Business"
+        ]
+      },
+      {
         "id": "roundtable-china-ep-1-2766632",
         "podcastId": "roundtable-china",
         "podcastTitle": "Roundtable China",
         "title": "Donghai has the world at its fingertips",
         "description": "A whim purchase, a bit of self-expression, and suddenly you're wearing tiny hand-painted art. That habit has grown into a multibillion-yuan industry in one Chinese county. Donghai, once known for crystal, now has tens of thousands of people painti...",
         "publishDate": "2026-12-10",
-        "duration": 1914,
-        "audioUrl": "https://dts.podtrac.com/redirect.mp3/radio-res.cgtn.com/ueditor/audio/2612/1096721676117.mp3",
+        "duration": 1908,
+        "audioUrl": "https://dts.podtrac.com/redirect.mp3/radio-res.cgtn.com/ueditor/audio/2612/1096975767446.mp3",
         "topics": [
           "Semiconductors & AI",
           "Dynastic History",
@@ -115675,6 +115706,85 @@
       "Culture & Society"
     ],
     "episodes": [
+      {
+        "id": "china-in-depth-ep-1210cit",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "US Citizen Secretly Tried in China Days Before Trump-Xi Meeting",
+        "description": "",
+        "publishDate": "2026-12-10",
+        "duration": 382,
+        "audioUrl": "https://vod.brightchat.com/assets/2026/1210/e1f15d2e-a1c0-4aa1-9ff6-19f6a39e60f0/audio.mp3?length=4614229&duration=382",
+        "topics": [
+          "US-China Relations"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-1210tru",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "US Will Extend Trade Truce With China, Trump Says",
+        "description": "",
+        "publishDate": "2026-12-10",
+        "duration": 231,
+        "audioUrl": "https://vod.brightchat.com/assets/2026/1210/5193a64e-26e0-41d4-91d0-da318e48f113/audio.mp3?length=2798677&duration=231",
+        "topics": [
+          "US-China Relations",
+          "Economic Reform"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-1210test",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "US to Test Weapon From Space Orbit Next Year, Air Force Chief Says After China Test",
+        "description": "",
+        "publishDate": "2026-12-10",
+        "duration": 336,
+        "audioUrl": "https://vod.brightchat.com/assets/2026/1210/227f93ae-6434-4ea1-8bff-d16abb2fd246/audio.mp3?length=4057813&duration=336",
+        "topics": [
+          "Semiconductors & AI"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-1210car",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "Carney Says ‘No Progress’ Made on US Trade Deal Since China Meeting",
+        "description": "",
+        "publishDate": "2026-12-10",
+        "duration": 249,
+        "audioUrl": "https://vod.brightchat.com/assets/2026/1210/2253d1fe-9a72-4394-a556-40d575fcc9da/audio.mp3?length=3012949&duration=249",
+        "topics": [
+          "Economic Reform"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-1210ott",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "Ottawa’s New Foreign Policy Underestimates the Risks of Engagement With China",
+        "description": "",
+        "publishDate": "2026-12-10",
+        "duration": 429,
+        "audioUrl": "https://vod.brightchat.com/assets/2026/1210/966f85df-7af5-4d13-9bbe-bca9e29d994c/audio.mp3?length=5171221&duration=429",
+        "topics": [
+          "Geopolitics & Politics"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-ljg116",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "Chapter 116 Two Bandits Plan to Rescue Hua Yunlong from the Excution Ground",
+        "description": "",
+        "publishDate": "2026-12-10",
+        "duration": 1530,
+        "audioUrl": "https://d11uxv8pa79pab.cloudfront.net/ljg116.mp3",
+        "topics": [
+          "Culture & Society"
+        ]
+      },
       {
         "id": "china-in-depth-ep-1209mex",
         "podcastId": "china-in-depth",
@@ -151363,6 +151473,27 @@
       "Geopolitics & Politics"
     ],
     "episodes": [
+      {
+        "id": "dumbrill-podcast-ep-231c614d-81f0-43ea-a291-80d7081e3583",
+        "podcastId": "dumbrill-podcast",
+        "podcastTitle": "The Dumbrill Podcast",
+        "title": "The US Charged China for This. Now the CIA Wants In.",
+        "description": "For more than a decade, Washington drew a bright moral line on espionage: spying for national security was normal, while stealing foreign trade secrets to help domestic corporations make money was a crime—one the Justice Department famously indict...",
+        "publishDate": "2026-12-11",
+        "duration": 913,
+        "audioUrl": "https://episodes.captivate.fm/episode/231c614d-81f0-43ea-a291-80d7081e3583.mp3",
+        "topics": [
+          "US-China Relations",
+          "Semiconductors & AI",
+          "Dynastic History",
+          "Feminism & Arts",
+          "Economic Reform",
+          "History",
+          "Geopolitics & Politics",
+          "Tech & Business",
+          "Culture & Society"
+        ]
+      },
       {
         "id": "dumbrill-podcast-ep-74632ba6-bafa-4d2e-b861-9fd81e12f0db",
         "podcastId": "dumbrill-podcast",
