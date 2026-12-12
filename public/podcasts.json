@@ -115707,6 +115707,197 @@
     ],
     "episodes": [
       {
+        "id": "china-in-depth-ep-https---mp3mp4pdf-net-mgz-stcs004-mp3",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": " Story 4: Wang Liulang",
+        "description": "",
+        "publishDate": "2026-12-12",
+        "duration": 2053,
+        "audioUrl": "https://mp3mp4pdf.net/mgz/stcs004.mp3",
+        "topics": [
+          "Culture & Society"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-cjb004",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "VOLUME ONE 4. A Bitten Tongue and a Clenched Throat",
+        "description": "",
+        "publishDate": "2026-12-12",
+        "duration": 2204,
+        "audioUrl": "https://d11uxv8pa79pab.cloudfront.net/cjb004.mp3",
+        "topics": [
+          "Culture & Society"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-1211bill",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "US Defense Bill Targets China’s Chipmaking Access as Netherlands Pushes Back",
+        "description": "",
+        "publishDate": "2026-12-11",
+        "duration": 649,
+        "audioUrl": "https://vod.brightchat.com/assets/2026/1210/67d1fff3-21e1-4913-9448-8b60fbb53d7d/audio.mp3?length=7812180&duration=649",
+        "topics": [
+          "Semiconductors & AI",
+          "Geopolitics & Politics"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-1211eu",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "EU Moves to Cut Reliance on China for Critical Supplies",
+        "description": "",
+        "publishDate": "2026-12-11",
+        "duration": 360,
+        "audioUrl": "https://vod.brightchat.com/assets/2026/1210/6ee14c06-45b8-4f6b-b679-536db10b5eb1/audio.mp3?length=4350133&duration=360",
+        "topics": [
+          "Culture & Society"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-1211exe",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "Chinese Executive Wanted by US in Nvidia Chip Case Runs Firm With Military Ties",
+        "description": "",
+        "publishDate": "2026-12-11",
+        "duration": 192,
+        "audioUrl": "https://vod.brightchat.com/assets/2026/1211/6d8ced8c-cd4b-4865-9b41-14e567176c04/audio.mp3?length=2327797&duration=192",
+        "topics": [
+          "Semiconductors & AI",
+          "Geopolitics & Politics"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-1211oxi",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "With China’s Generals Gone, Only Xi Jinping Can Answer Washington’s Call",
+        "description": "",
+        "publishDate": "2026-12-11",
+        "duration": 362,
+        "audioUrl": "https://vod.brightchat.com/assets/2026/1211/c71d3ff1-71a1-4c3d-a2b5-9b1f4a806cbe/audio.mp3?length=4373173&duration=362",
+        "topics": [
+          "US-China Relations",
+          "Geopolitics & Politics"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-1211trd",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "The Hidden Strategic Costs Behind China’s Trade Diplomacy",
+        "description": "",
+        "publishDate": "2026-12-11",
+        "duration": 495,
+        "audioUrl": "https://vod.brightchat.com/assets/2026/1211/2f608414-1cac-41ff-ac9f-79187e25b28c/audio.mp3?length=5965525&duration=495",
+        "topics": [
+          "US-China Relations",
+          "Economic Reform",
+          "Geopolitics & Politics"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-1211nuk",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "China’s Nuclear Push Could Shift the Global Balance of Power",
+        "description": "",
+        "publishDate": "2026-12-11",
+        "duration": 392,
+        "audioUrl": "https://vod.brightchat.com/assets/2026/1211/cb258d8d-6e9d-4c36-9599-468f7ac29134/audio.mp3?length=4732021&duration=392",
+        "topics": [
+          "Culture & Society"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-1211ccp",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "CCP Prioritizes Industrial Upgrading in Economic Goals for 2027 as Trade War Truce With US Expires Soon",
+        "description": "",
+        "publishDate": "2026-12-11",
+        "duration": 461,
+        "audioUrl": "https://vod.brightchat.com/assets/2026/1209/091e3783-32e2-4238-8602-d8d1cda9b164/audio.mp3?length=5558869&duration=461",
+        "topics": [
+          "US-China Relations",
+          "Economic Reform",
+          "Geopolitics & Politics",
+          "Tech & Business"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-1211trp",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "Trump and Xi Square Off for Another Round in the Trade War",
+        "description": "",
+        "publishDate": "2026-12-11",
+        "duration": 237,
+        "audioUrl": "https://vod.brightchat.com/assets/2026/1211/7b204d79-a7af-41b3-a9ce-963bb1b9ca20/audio.mp3?length=2869813&duration=237",
+        "topics": [
+          "US-China Relations",
+          "Economic Reform"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-1211ai",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "AI and the Chinese Propaganda Campaign",
+        "description": "",
+        "publishDate": "2026-12-11",
+        "duration": 357,
+        "audioUrl": "https://vod.brightchat.com/assets/2026/0806/fdd34600-db07-4ec4-9657-52eb7f76db0a/audio.mp3?length=4309877&duration=357",
+        "topics": [
+          "Semiconductors & AI"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-1211ny",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "China Propagandizes the Death of a Chinese Chef in New York City",
+        "description": "",
+        "publishDate": "2026-12-11",
+        "duration": 371,
+        "audioUrl": "https://vod.brightchat.com/assets/2026/1211/34f6180e-448a-4489-9aee-d9d1a17ed2ec/audio.mp3?length=4475989&duration=371",
+        "topics": [
+          "Daily Life"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-1211xi",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "Can China’s Xi Jinping Survive in Power? If So, for How Long, and Then What?",
+        "description": "",
+        "publishDate": "2026-12-11",
+        "duration": 321,
+        "audioUrl": "https://vod.brightchat.com/assets/2026/1211/0f3afa73-7782-4a57-b55e-8dce26c1167a/audio.mp3?length=3878389&duration=321",
+        "topics": [
+          "Geopolitics & Politics"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-ljg117",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "Chapter 117 Two Assassins Mistake a Pumpkin as Jigong's Head ",
+        "description": "",
+        "publishDate": "2026-12-11",
+        "duration": 1843,
+        "audioUrl": "https://d11uxv8pa79pab.cloudfront.net/ljg117.mp3",
+        "topics": [
+          "Culture & Society"
+        ]
+      },
+      {
         "id": "china-in-depth-ep-1210cit",
         "podcastId": "china-in-depth",
         "podcastTitle": "China in Depth",
