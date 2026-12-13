@@ -16,6 +16,19 @@
     ],
     "episodes": [
       {
+        "id": "sinica-ep-https---www-sinicapodcast-com-p-hearse-phrase-of-the-week",
+        "podcastId": "sinica",
+        "podcastTitle": "The Sinica Podcast",
+        "title": "\"Hearse\" — Phrase of the Week",
+        "description": "BYD tries to show off a nimble new saloon, and one Chinese character turned it into a hearse",
+        "publishDate": "2026-12-13",
+        "duration": 1800,
+        "audioUrl": "https://substackcdn.com/image/fetch/$s_!mJmD!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F096736bd-b416-4ad4-91f2-471bb7a36bf9_2000x1200.jpeg",
+        "topics": [
+          "Geopolitics & Politics"
+        ]
+      },
+      {
         "id": "sinica-ep-https---www-sinicapodcast-com-p-trivium-china-podcast-washin",
         "podcastId": "sinica",
         "podcastTitle": "The Sinica Podcast",
