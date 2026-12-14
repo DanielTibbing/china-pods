@@ -14122,6 +14122,24 @@
     ],
     "episodes": [
       {
+        "id": "chinatalk-ep-6a3f72fc-f756-11f1-b336-7fe41a18dbd2",
+        "podcastId": "chinatalk",
+        "podcastTitle": "ChinaTalk",
+        "title": "WarTalk: Colin Kahl on AI",
+        "description": "Drones, cheap missiles, commercial space, cyber, and AI are making it harder for any country to conquer another. That might make big wars rarer, and messy small ones more common. Colin Kahl, Director of Stanford's Freeman Spogli Institute and form...",
+        "publishDate": "2026-12-14",
+        "duration": 3807,
+        "audioUrl": "https://pscrb.fm/rss/p/traffic.megaphone.fm/CHTAL6585052248.mp3",
+        "topics": [
+          "US-China Relations",
+          "Semiconductors & AI",
+          "Feminism & Arts",
+          "Geopolitics & Politics",
+          "Tech & Business",
+          "Culture & Society"
+        ]
+      },
+      {
         "id": "chinatalk-ep-3c182a20-e1b4-11f1-aa94-930447ff1956",
         "podcastId": "chinatalk",
         "podcastTitle": "ChinaTalk",
@@ -32503,6 +32521,26 @@
     ],
     "episodes": [
       {
+        "id": "china-global-south-ep-da887b60-c12d-46ce-96ab-5d8c349e6ea8",
+        "podcastId": "china-global-south",
+        "podcastTitle": "The China-Global South Podcast",
+        "title": "A Look at US-China Roles in the Global Energy System, Eight Months Into the Iran War",
+        "description": "The Iran war exposed the vulnerability of Global South economies to disruptions in Persian Gulf energy supplies, accelerating efforts to diversify energy sources and reduce dependence on imported fossil fuels. Across Asia, demand for Chinese elect...",
+        "publishDate": "2026-12-14",
+        "duration": 2231,
+        "audioUrl": "https://traffic.libsyn.com/secure/ea0f0fdd-2944-4ff3-8a00-704e8c67d58b/CGSP_-_Karthik_Sankaran_and_Dan_Ford.mp3?dest-id=4287628",
+        "topics": [
+          "US-China Relations",
+          "Semiconductors & AI",
+          "Dynastic History",
+          "Feminism & Arts",
+          "Economic Reform",
+          "Geopolitics & Politics",
+          "Tech & Business",
+          "Culture & Society"
+        ]
+      },
+      {
         "id": "china-global-south-ep-e5474bba-fdea-4616-990c-7e52f2f8b3ba",
         "podcastId": "china-global-south",
         "podcastTitle": "The China-Global South Podcast",
@@ -46483,6 +46521,22 @@
       "Culture & Society"
     ],
     "episodes": [
+      {
+        "id": "sr-kina-ep-rss-sr-se-pod-eid-2904908",
+        "podcastId": "sr-kina",
+        "podcastTitle": "Radiokorrespondenterna Kina",
+        "title": "Kinas drag för att dominera militär AI",
+        "description": "Världens militärmakter kapprustar med AI-vapen. När global reglering av så kallade ”mördarrobotar” diskuteras vill Kina bära ledartröjan. Lyssna på alla avsnitt i Sveriges Radios app. När USA-allierade Australien skickar ut sin AI-styrda ubåt ”Gho...",
+        "publishDate": "2026-12-14",
+        "duration": 1619,
+        "audioUrl": "https://static-cdn.sr.se/laddahem/podradio/2026/12/radiokorrespondenterna_kina_kinas_drag_for_att_dominera_mi_20261211_1559580561.mp3",
+        "topics": [
+          "Semiconductors & AI",
+          "Dynastic History",
+          "Feminism & Arts",
+          "Culture & Society"
+        ]
+      },
       {
         "id": "sr-kina-ep-rss-sr-se-pod-eid-2903636",
         "podcastId": "sr-kina",
@@ -104731,6 +104785,34 @@
     ],
     "episodes": [
       {
+        "id": "roundtable-china-ep-1-2766673",
+        "podcastId": "roundtable-china",
+        "podcastTitle": "Roundtable China",
+        "title": "New rules for China's delivery riders",
+        "description": "Your dinner arrives in thirty minutes, but at what cost to the person on the bike? China's delivery giants are scrapping penalties and redrawing the rules, yet not everyone is cheering. Behind the hidden math of your takeout are the riders caught ...",
+        "publishDate": "2026-12-14",
+        "duration": 1228,
+        "audioUrl": "https://dts.podtrac.com/redirect.mp3/radio-res.cgtn.com/ueditor/audio/2612/1097233997299.mp3",
+        "topics": [
+          "Dynastic History"
+        ]
+      },
+      {
+        "id": "roundtable-china-ep-1-2766670",
+        "podcastId": "roundtable-china",
+        "podcastTitle": "Roundtable China",
+        "title": "Salmon farmers are swimming upstream",
+        "description": "Salmon went from luxury to lunchtime staple, showing up in supermarket packs and delivery bowls at prices that once seemed impossible. But warmer waters, disease, and parasites are squeezing the ocean-cage farms behind that low cost. A new report ...",
+        "publishDate": "2026-12-14",
+        "duration": 1915,
+        "audioUrl": "https://dts.podtrac.com/redirect.mp3/radio-res.cgtn.com/ueditor/audio/2612/1097233921933.mp3",
+        "topics": [
+          "Dynastic History",
+          "Economic Reform",
+          "Tech & Business"
+        ]
+      },
+      {
         "id": "roundtable-china-ep-1-2766658",
         "podcastId": "roundtable-china",
         "podcastTitle": "Roundtable China",
@@ -115719,6 +115801,112 @@
       "Culture & Society"
     ],
     "episodes": [
+      {
+        "id": "china-in-depth-ep-1213jk",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "‘We Are Jacky’: Thousands Rally Across US to Honor Slain Chinese Immigrant",
+        "description": "",
+        "publishDate": "2026-12-13",
+        "duration": 488,
+        "audioUrl": "https://vod.brightchat.com/assets/2026/1214/4c291f41-30c3-4266-9578-d4715078a738/audio.mp3?length=5876821&duration=488",
+        "topics": [
+          "Semiconductors & AI"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-1213trd",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "Trump and Xi Square Off for Another Round in the Trade War",
+        "description": "",
+        "publishDate": "2026-12-13",
+        "duration": 237,
+        "audioUrl": "https://vod.brightchat.com/assets/2026/1211/7b204d79-a7af-41b3-a9ce-963bb1b9ca20/audio.mp3?length=2869813&duration=237",
+        "topics": [
+          "US-China Relations",
+          "Economic Reform"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-1213cyb",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "China Ramps Up Cyber Offensive Against America on Multiple Fronts",
+        "description": "",
+        "publishDate": "2026-12-13",
+        "duration": 470,
+        "audioUrl": "https://vod.brightchat.com/assets/2026/1213/236e07aa-8547-4b87-b331-04a2516fbf9e/audio.mp3?length=5671765&duration=470",
+        "topics": [
+          "Semiconductors & AI"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-1213sya",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "Shen Yun Attorney Calls Federal Raid on Religious Campus ‘Highly Unusual’",
+        "description": "",
+        "publishDate": "2026-12-13",
+        "duration": 298,
+        "audioUrl": "https://vod.brightchat.com/assets/2026/1212/b8122c49-b392-4c02-beab-4ba4bb35a5d4/audio.mp3?length=3598165&duration=298",
+        "topics": [
+          "Semiconductors & AI"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-1213sy",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "A Pre-Dawn Raid on Shen Yun Betrays America’s Finest Traditions",
+        "description": "",
+        "publishDate": "2026-12-13",
+        "duration": 463,
+        "audioUrl": "https://vod.brightchat.com/assets/2026/1213/3a50b534-0402-4477-9077-64cfbffd91ad/audio.mp3?length=5575860&duration=463",
+        "topics": [
+          "Semiconductors & AI"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-1213shw",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "What the Latest Registrations of Chinese Foreign Principals in Canada Show",
+        "description": "",
+        "publishDate": "2026-12-13",
+        "duration": 705,
+        "audioUrl": "https://vod.brightchat.com/assets/2026/1212/a6d1455d-6750-42d7-8a5a-a4022515cfc5/audio.mp3?length=8491861&duration=705",
+        "topics": [
+          "Culture & Society"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-1213pil",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "US Charges Former Ecuadorian Military Pilot in Scheme to Train Chinese Fighter Pilots",
+        "description": "",
+        "publishDate": "2026-12-13",
+        "duration": 461,
+        "audioUrl": "https://vod.brightchat.com/assets/2026/1212/f99ab528-197c-4514-ba6b-71f50fccf33f/audio.mp3?length=5556565&duration=461",
+        "topics": [
+          "Semiconductors & AI",
+          "Geopolitics & Politics"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-ljg118",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "Chapter 118 Ji Gong Fooled an Assassin for Wine Money",
+        "description": "",
+        "publishDate": "2026-12-13",
+        "duration": 1122,
+        "audioUrl": "https://d11uxv8pa79pab.cloudfront.net/ljg118.mp3",
+        "topics": [
+          "Culture & Society"
+        ]
+      },
       {
         "id": "china-in-depth-ep-https---mp3mp4pdf-net-mgz-stcs004-mp3",
         "podcastId": "china-in-depth",
