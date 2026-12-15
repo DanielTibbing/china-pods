@@ -16,6 +16,19 @@
     ],
     "episodes": [
       {
+        "id": "sinica-ep-https---www-sinicapodcast-com-p-be-ready-and-diversify-how-m",
+        "podcastId": "sinica",
+        "podcastTitle": "The Sinica Podcast",
+        "title": "Be Ready and Diversify | How Many Peas Does an Electric Car Weigh?",
+        "description": "The EU wants to protect itself against Chinese supply cutoffs and be able to hit back faster.",
+        "publishDate": "2026-12-15",
+        "duration": 1800,
+        "audioUrl": "https://substack-post-media.s3.amazonaws.com/public/images/d39887be-ff13-406f-b128-b65f1ae24553_2000x2000.png",
+        "topics": [
+          "Semiconductors & AI"
+        ]
+      },
+      {
         "id": "sinica-ep-https---www-sinicapodcast-com-p-hearse-phrase-of-the-week",
         "podcastId": "sinica",
         "podcastTitle": "The Sinica Podcast",
@@ -60185,6 +60198,19 @@
     ],
     "episodes": [
       {
+        "id": "china-flexpat-ep-buzzsprout-20271397",
+        "podcastId": "china-flexpat",
+        "podcastTitle": "China Flexpat",
+        "title": "S5E11-China Equestrian Tour Wuxi/Junteng Equestrian Club/Ippia Equestrian",
+        "description": "Contact us for more info: contact@wonder-horse.comSupport the show",
+        "publishDate": "2026-12-14",
+        "duration": 529,
+        "audioUrl": "https://www.buzzsprout.com/479218/episodes/20271397-s5e11-china-equestrian-tour-wuxi-junteng-equestrian-club-ippia-equestrian.mp3",
+        "topics": [
+          "Culture & Society"
+        ]
+      },
+      {
         "id": "china-flexpat-ep-buzzsprout-20235527",
         "podcastId": "china-flexpat",
         "podcastTitle": "China Flexpat",
@@ -101264,6 +101290,22 @@
     ],
     "episodes": [
       {
+        "id": "trivium-china-ep-buzzsprout-20276719",
+        "podcastId": "trivium-china",
+        "podcastTitle": "The Trivium China Podcast",
+        "title": "Ep 100 - Beijing on 2027: stabilize, don&#39;t stimulate",
+        "description": "On December 10, China’s leaders wrapped up the Central Economic Work Conference (CEWC), an annual meeting of China’s top economic policymakers.The get-together set the direction for economic policy in 2027, but as usual, two days of talks produced...",
+        "publishDate": "2026-12-15",
+        "duration": 1723,
+        "audioUrl": "https://www.buzzsprout.com/2408047/episodes/20276719-ep-100-beijing-on-2027-stabilize-don-t-stimulate.mp3",
+        "topics": [
+          "Dynastic History",
+          "Daily Life",
+          "Economic Reform",
+          "Tech & Business"
+        ]
+      },
+      {
         "id": "trivium-china-ep-buzzsprout-20251921",
         "podcastId": "trivium-china",
         "podcastTitle": "The Trivium China Podcast",
@@ -104784,6 +104826,38 @@
       "Culture & Society"
     ],
     "episodes": [
+      {
+        "id": "roundtable-china-ep-1-2766685",
+        "podcastId": "roundtable-china",
+        "podcastTitle": "Roundtable China",
+        "title": "Chinese games shine at TGA 2026",
+        "description": "Two Chinese games just walked off with top honors at the industry's biggest awards night. Their wins say plenty about how they broke through in a crowded global market, and even more about where China's gaming industry is headed next. / Beijing's ...",
+        "publishDate": "2026-12-15",
+        "duration": 1712,
+        "audioUrl": "https://dts.podtrac.com/redirect.mp3/radio-res.cgtn.com/ueditor/audio/2612/1097321788494.mp3",
+        "topics": [
+          "Semiconductors & AI",
+          "Dynastic History",
+          "Daily Life",
+          "Economic Reform",
+          "Tech & Business"
+        ]
+      },
+      {
+        "id": "roundtable-china-ep-1-2766682",
+        "podcastId": "roundtable-china",
+        "podcastTitle": "Roundtable China",
+        "title": "Can a new football plan change the game?",
+        "description": "China's football bosses have unveiled a sweeping new roadmap for building talent from the ground up. Seven stages stretch from a kid's first kick to the senior national squad. The focus this time is on long-term player growth over quick wins, with...",
+        "publishDate": "2026-12-15",
+        "duration": 1455,
+        "audioUrl": "https://dts.podtrac.com/redirect.mp3/radio-res.cgtn.com/ueditor/audio/2612/1097321699402.mp3",
+        "topics": [
+          "Semiconductors & AI",
+          "Dynastic History",
+          "Economic Reform"
+        ]
+      },
       {
         "id": "roundtable-china-ep-1-2766673",
         "podcastId": "roundtable-china",
@@ -115067,6 +115141,25 @@
     ],
     "episodes": [
       {
+        "id": "wire-china-ep-buzzsprout-20273362",
+        "podcastId": "wire-china",
+        "podcastTitle": "The Wire China Podcast",
+        "title": "The Nvidia Reckoning Runs On",
+        "description": "In October, reporters exposed Jensen Huang's affair with Chinese chip executive Alice Huang. Since then, the scandal has morphed far beyond a CEO's dalliances. U.S. officials are prying into Alice Huang's current and former business partners, the ...",
+        "publishDate": "2026-12-15",
+        "duration": 1010,
+        "audioUrl": "https://www.buzzsprout.com/2591600/episodes/20273362-the-nvidia-reckoning-runs-on.mp3",
+        "topics": [
+          "US-China Relations",
+          "Semiconductors & AI",
+          "Dynastic History",
+          "Feminism & Arts",
+          "Economic Reform",
+          "Tech & Business",
+          "Culture & Society"
+        ]
+      },
+      {
         "id": "wire-china-ep-buzzsprout-20244236",
         "podcastId": "wire-china",
         "podcastTitle": "The Wire China Podcast",
@@ -115801,6 +115894,59 @@
       "Culture & Society"
     ],
     "episodes": [
+      {
+        "id": "china-in-depth-ep-1214atl",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "Why Nazism and Communism Were Never Opposites | Axel Kaiser",
+        "description": "",
+        "publishDate": "2026-12-14",
+        "duration": 4870,
+        "audioUrl": "https://podcasts.captivate.fm/media/21a67a1d-4929-4c80-96b4-41d5ecfccb5a/Axel-Kaiser-Final-audio-converted.mp3",
+        "topics": [
+          "Semiconductors & AI"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-1214hac",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "Chinese-Speaking Hacker Used AI to Breach 81 US Government Servers in Less Than 13 Hours: Report",
+        "description": "",
+        "publishDate": "2026-12-14",
+        "duration": 449,
+        "audioUrl": "https://vod.brightchat.com/assets/2026/1214/9a710460-85a1-40dc-9cf1-e75796390c7f/audio.mp3?length=5414293&duration=449",
+        "topics": [
+          "Semiconductors & AI",
+          "Dynastic History"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-1214cw",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "Why Beijing Won't Fix Overcapacity",
+        "description": "",
+        "publishDate": "2026-12-14",
+        "duration": 1508,
+        "audioUrl": "https://podcasts.captivate.fm/media/675627d3-fb2e-46fb-b3e4-fa12a0944aff/02-CW-ep91-converted.mp3",
+        "topics": [
+          "Daily Life"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-ljg119",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "Chapter 119 Jigong \"Steals\" from the Fraudster to Help the Needy",
+        "description": "",
+        "publishDate": "2026-12-14",
+        "duration": 1307,
+        "audioUrl": "https://d11uxv8pa79pab.cloudfront.net/ljg119.mp3",
+        "topics": [
+          "Culture & Society"
+        ]
+      },
       {
         "id": "china-in-depth-ep-1213jk",
         "podcastId": "china-in-depth",
@@ -143816,20 +143962,6 @@
         ]
       },
       {
-        "id": "china-in-depth-ep-1214atl",
-        "podcastId": "china-in-depth",
-        "podcastTitle": "China in Depth",
-        "title": "Former US Army Pacific Chief Reveals What’s Missing in US Taiwan Strategy | Gen. Charles Flynn (Ret.)",
-        "description": "",
-        "publishDate": "2025-12-14",
-        "duration": 5310,
-        "audioUrl": "https://episodes.captivate.fm/episode/8a1c403b-9bfe-4407-bbd8-bc8e9534736d.mp3",
-        "topics": [
-          "US-China Relations",
-          "Semiconductors & AI"
-        ]
-      },
-      {
         "id": "china-in-depth-ep-iog84",
         "podcastId": "china-in-depth",
         "podcastTitle": "China in Depth",
@@ -152821,6 +152953,25 @@
     ],
     "episodes": [
       {
+        "id": "environment-china-ep-db73b0c0-6afe-4998-b466-746e10a38d09",
+        "podcastId": "environment-china",
+        "podcastTitle": "Environment China (Clean Energy)",
+        "title": "After the COP-out - with Li Shuo, Anika Patel, and Lili Pike",
+        "description": "Today's podcast turns to the recent Climate COP in Antalya, widely perceived as a 'failed COP'. In this episode we discuss how China sees the future of climate diplomacy, who China blames for the result of this year's COP, and what China's interes...",
+        "publishDate": "2026-12-15",
+        "duration": 1587,
+        "audioUrl": "https://traffic.libsyn.com/secure/environmentchinapod/Ep162.mp3?dest-id=450972",
+        "topics": [
+          "US-China Relations",
+          "Semiconductors & AI",
+          "Daily Life",
+          "Feminism & Arts",
+          "Geopolitics & Politics",
+          "Tech & Business",
+          "Culture & Society"
+        ]
+      },
+      {
         "id": "environment-china-ep-3cdb0355-7c1a-4982-9abd-4555e9c0fc8d",
         "podcastId": "environment-china",
         "podcastTitle": "Environment China (Clean Energy)",
@@ -154621,7 +154772,7 @@
         ]
       }
     ],
-    "status": "stale"
+    "status": "active"
   },
   {
     "id": "carnegie-china-world",
