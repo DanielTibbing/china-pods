@@ -2226,6 +2226,24 @@
     ],
     "episodes": [
       {
+        "id": "little-red-podcast-ep-cf35f833-8503-42f3-8a76-b5220095f11e",
+        "podcastId": "little-red-podcast",
+        "podcastTitle": "The Little Red Podcast",
+        "title": "Minority report: China’s Uyghur repression goes global",
+        "description": "In the latest episode in our China Rules series, we look at how repression of Uyghurs in Xinjiang has shifted from mass detention and surveillance to subtler forms of control. The CCP&rsquo;s campaign against 12 million Muslim Uyghurs has led to c...",
+        "publishDate": "2026-12-16",
+        "duration": 2546,
+        "audioUrl": "https://traffic.omny.fm/d/clips/a7b4f8fe-59d9-4afc-a79a-a90101378abf/bf2c1d80-3656-4449-9d00-a903004e8f84/cf35f833-8503-42f3-8a76-b5220095f11e/audio.mp3?utm_source=Podcast&in_playlist=efbff746-e7c1-463a-9d80-a903004e8f8f",
+        "topics": [
+          "Semiconductors & AI",
+          "Feminism & Arts",
+          "Economic Reform",
+          "Geopolitics & Politics",
+          "Tech & Business",
+          "Culture & Society"
+        ]
+      },
+      {
         "id": "little-red-podcast-ep-83cdbcf4-8461-40e7-9844-b4f1000a89da",
         "podcastId": "little-red-podcast",
         "podcastTitle": "The Little Red Podcast",
@@ -6509,6 +6527,25 @@
       "History"
     ],
     "episodes": [
+      {
+        "id": "chp-ep-426c5b50-6b56-44d8-a31e-89bcfbc60bc6",
+        "podcastId": "chp",
+        "podcastTitle": "The China History Podcast",
+        "title": "A Concise History of China-Pangu to Puyi - Part 17",
+        "description": "Qianlong inherits a thriving empire and has every intention of making his mark. We follow his celebrated military campaigns, their devastating human costs, and the cultural ambitions that produced magnificent palaces and the vast Siku Quanshu coll...",
+        "publishDate": "2026-12-16",
+        "duration": 7624,
+        "audioUrl": "https://episodes.captivate.fm/episode/426c5b50-6b56-44d8-a31e-89bcfbc60bc6.mp3",
+        "topics": [
+          "US-China Relations",
+          "Semiconductors & AI",
+          "Dynastic History",
+          "Feminism & Arts",
+          "History",
+          "Geopolitics & Politics",
+          "Culture & Society"
+        ]
+      },
       {
         "id": "chp-ep-99a212f6-eb66-444d-866e-33a7b339ec3e",
         "podcastId": "chp",
@@ -94324,6 +94361,26 @@
     ],
     "episodes": [
       {
+        "id": "made-in-china-de-ep-buzzsprout-20277620",
+        "podcastId": "made-in-china-de",
+        "podcastTitle": "Made in China (German)",
+        "title": "#240 – “We Are in the Asian Century”: What Europe Is Missing – with Dr. Cyn-Young Park (Executive Director, The SEACEN Centre)",
+        "description": "Are we living in the Asian century? For Dr. Cyn-Young Park, the answer is clear, and she is surprised that Europe doesn’t seem to notice.In this episode, recorded at the Asia-Pacific Conference of German Business (APK) in Seoul, Thomas Derksen and...",
+        "publishDate": "2026-12-15",
+        "duration": 1731,
+        "audioUrl": "https://www.buzzsprout.com/1869386/episodes/20277620-240-we-are-in-the-asian-century-what-europe-is-missing-with-dr-cyn-young-park-executive-director-the-seacen-centre.mp3",
+        "topics": [
+          "US-China Relations",
+          "Semiconductors & AI",
+          "Dynastic History",
+          "Daily Life",
+          "Economic Reform",
+          "History",
+          "Geopolitics & Politics",
+          "Tech & Business"
+        ]
+      },
+      {
         "id": "made-in-china-de-ep-buzzsprout-20238398",
         "podcastId": "made-in-china-de",
         "podcastTitle": "Made in China (German)",
@@ -104826,6 +104883,37 @@
       "Culture & Society"
     ],
     "episodes": [
+      {
+        "id": "roundtable-china-ep-1-02766697",
+        "podcastId": "roundtable-china",
+        "podcastTitle": "Roundtable China",
+        "title": "IN VIDEO: Hotels bet big on experiences",
+        "description": "Booking a room may soon be the least interesting thing a hotel can offer. In China, hotels are luring younger customers with concert tickets, gaming experiences, and breakfast deals for locals, no overnight stay required. As consumer habits shift ...",
+        "publishDate": "2026-12-16",
+        "duration": 2296,
+        "audioUrl": "https://dts.podtrac.com/redirect.mp4/radio-res.cgtn.com/ueditor/audio/2612/1097401826704.mp4",
+        "topics": [
+          "Dynastic History",
+          "Economic Reform",
+          "Tech & Business"
+        ]
+      },
+      {
+        "id": "roundtable-china-ep-1-02766698",
+        "podcastId": "roundtable-china",
+        "podcastTitle": "Roundtable China",
+        "title": "IN VIDEO: When knitting goes high-tech",
+        "description": "The humble sweater has gone high-tech in China. Traditional knitting hubs are transforming into sophisticated industrial clusters, powered by AI design, computer-controlled machines, and digital trade platforms. So how is this old industry reinven...",
+        "publishDate": "2026-12-16",
+        "duration": 1950,
+        "audioUrl": "https://dts.podtrac.com/redirect.mp4/radio-res.cgtn.com/ueditor/audio/2612/1097401649437.mp4",
+        "topics": [
+          "Semiconductors & AI",
+          "Dynastic History",
+          "Economic Reform",
+          "Tech & Business"
+        ]
+      },
       {
         "id": "roundtable-china-ep-1-2766685",
         "podcastId": "roundtable-china",
@@ -115894,6 +115982,142 @@
       "Culture & Society"
     ],
     "episodes": [
+      {
+        "id": "china-in-depth-ep-1215jp",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "Japan’s Leader Takes Aim at China’s Trade Practices at G20 Summit",
+        "description": "",
+        "publishDate": "2026-12-15",
+        "duration": 240,
+        "audioUrl": "https://vod.brightchat.com/assets/2026/1215/5e1b70f7-326c-41e9-890a-9f45a08ec979/audio.mp3?length=2907829&duration=240",
+        "topics": [
+          "US-China Relations",
+          "Semiconductors & AI",
+          "Economic Reform"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-1215let",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "Rare Open Letter Urges Xi to Quit, Rewrite China’s Constitution",
+        "description": "",
+        "publishDate": "2026-12-15",
+        "duration": 497,
+        "audioUrl": "https://vod.brightchat.com/assets/2026/1215/79d0649e-85fa-4216-9020-58dad640bda4/audio.mp3?length=5988276&duration=497",
+        "topics": [
+          "Culture & Society"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-1215exe",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "Chinese Executive Resigns After US Charges Over Alleged Nvidia Chip Smuggling",
+        "description": "",
+        "publishDate": "2026-12-15",
+        "duration": 250,
+        "audioUrl": "https://vod.brightchat.com/assets/2026/1215/10ad2e4c-335b-4964-8225-2a35e92d6052/audio.mp3?length=3027349&duration=250",
+        "topics": [
+          "Semiconductors & AI"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-1215ai",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "Trump Warns US Won’t Accept Any Global Attempt to Overregulate AI",
+        "description": "",
+        "publishDate": "2026-12-15",
+        "duration": 188,
+        "audioUrl": "https://vod.brightchat.com/assets/2026/1215/997a173c-6a49-46a8-b39b-d62a659d0395/audio.mp3?length=2280276&duration=188",
+        "topics": [
+          "US-China Relations",
+          "Semiconductors & AI"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-1215bj",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "Why Are We Still Within Beijing’s Reach?",
+        "description": "",
+        "publishDate": "2026-12-15",
+        "duration": 404,
+        "audioUrl": "https://vod.brightchat.com/assets/2026/1215/fae36cf8-58e9-4d07-a96c-e9a7857411e7/audio.mp3?length=4877749&duration=404",
+        "topics": [
+          "Daily Life"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-1215dom",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "Will China’s New Space Weapon Spur $1.2 Trillion for the Golden Dome?",
+        "description": "",
+        "publishDate": "2026-12-15",
+        "duration": 355,
+        "audioUrl": "https://vod.brightchat.com/assets/2026/1215/87f6c92e-e302-4a1d-a415-dc011f6bf19a/audio.mp3?length=4289941&duration=355",
+        "topics": [
+          "Culture & Society"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-1215sen",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "US Senator Introduces Bill Prohibiting AI Chip Exports to China",
+        "description": "",
+        "publishDate": "2026-12-15",
+        "duration": 258,
+        "audioUrl": "https://vod.brightchat.com/assets/2026/1215/af2ad934-8930-41ea-818c-745e72c1b82e/audio.mp3?length=3118357&duration=258",
+        "topics": [
+          "Semiconductors & AI"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-1215not",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "No Time to Lose: The China Trade Truce, Rare Earths, and AI",
+        "description": "",
+        "publishDate": "2026-12-15",
+        "duration": 333,
+        "audioUrl": "https://vod.brightchat.com/assets/2026/1215/0541b067-a480-4701-b077-663eaf7edfd6/audio.mp3?length=4026709&duration=333",
+        "topics": [
+          "Semiconductors & AI",
+          "Feminism & Arts",
+          "Economic Reform",
+          "Culture & Society"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-1215rus",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "China, Russia Plan to Use Offensive Online Operations in Conflicts, Report Warns",
+        "description": "",
+        "publishDate": "2026-12-15",
+        "duration": 143,
+        "audioUrl": "https://vod.brightchat.com/assets/2026/1215/79bf54c2-1505-4e23-b5eb-fa71dd81a768/audio.mp3?length=1745172&duration=143",
+        "topics": [
+          "Culture & Society"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-ljg120",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "Chapter 120 Jigong Triggers a Chain of Bizarre Events in the Tavern",
+        "description": "",
+        "publishDate": "2026-12-15",
+        "duration": 1868,
+        "audioUrl": "https://d11uxv8pa79pab.cloudfront.net/ljg120.mp3",
+        "topics": [
+          "Semiconductors & AI"
+        ]
+      },
       {
         "id": "china-in-depth-ep-1214atl",
         "podcastId": "china-in-depth",
@@ -143865,19 +144089,6 @@
         "audioUrl": "https://vod.brightchat.com/assets/2025/1215/1948a586-70fe-41a0-ae4f-e946a47cbb54/audio.mp3?length=5329728&duration=444",
         "topics": [
           "Culture & Society"
-        ]
-      },
-      {
-        "id": "china-in-depth-ep-1215jp",
-        "podcastId": "china-in-depth",
-        "podcastTitle": "China in Depth",
-        "title": "The US and Japan Will Not Apologize to the CCP",
-        "description": "",
-        "publishDate": "2025-12-15",
-        "duration": 354,
-        "audioUrl": "https://vod.brightchat.com/assets/2025/1215/10b49f86-c0f7-40cd-89fd-21ce7694d0f0/audio.mp3?length=4256928&duration=354",
-        "topics": [
-          "Geopolitics & Politics"
         ]
       },
       {
