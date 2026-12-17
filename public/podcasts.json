@@ -39690,6 +39690,20 @@
     ],
     "episodes": [
       {
+        "id": "merics-ep-buzzsprout-20283450",
+        "podcastId": "merics",
+        "podcastTitle": "MERICS China Podcast",
+        "title": "China in 26: China beim G20-Treffen + Ausblick auf EU-China-Beziehungen und den KPC-Parteitag ",
+        "description": "Was steht an in China und in den Beziehungen zu China im kommenden Jahr 2027? In dieser Ausgabe unserer Podcast-Serie „China in 26“ sprechen Bernhard Bartsch, Mikko Huotari und Claudia Wessling über das G20 Treffen in den USA, den KI-Wettlauf zwis...",
+        "publishDate": "2026-12-16",
+        "duration": 2068,
+        "audioUrl": "https://www.buzzsprout.com/1825833/episodes/20283450-china-in-26-china-beim-g20-treffen-ausblick-auf-eu-china-beziehungen-und-den-kpc-parteitag.mp3",
+        "topics": [
+          "Feminism & Arts",
+          "Culture & Society"
+        ]
+      },
+      {
         "id": "merics-ep-buzzsprout-20156021",
         "podcastId": "merics",
         "podcastTitle": "MERICS China Podcast",
@@ -92313,6 +92327,22 @@
     ],
     "episodes": [
       {
+        "id": "asia-chessboard-ep-19dbee0c-f955-11f1-a196-23c2e4e8b440",
+        "podcastId": "asia-chessboard",
+        "podcastTitle": "The Asia Chessboard",
+        "title": "Japan's Vision for Collective Deterrence",
+        "description": "In this episode, Mike is joined by Narushige Michishita, Professor at the National Graduate Institute for Policy Studies (GRIPS) in Tokyo and Visiting Fellow at the Australian National University. They explore the evolution of Japan’s role in regi...",
+        "publishDate": "2026-12-16",
+        "duration": 2768,
+        "audioUrl": "https://traffic.megaphone.fm/CSIS9411171768.mp3",
+        "topics": [
+          "Semiconductors & AI",
+          "Feminism & Arts",
+          "Geopolitics & Politics",
+          "Culture & Society"
+        ]
+      },
+      {
         "id": "asia-chessboard-ep-6fec1d5a-bc09-11f1-9795-2ba54cdacab3",
         "podcastId": "asia-chessboard",
         "podcastTitle": "The Asia Chessboard",
@@ -115982,6 +116012,75 @@
       "Culture & Society"
     ],
     "episodes": [
+      {
+        "id": "china-in-depth-ep-1216ai",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "Lawmaker Urges Trump Admin to Restrict China’s Access to AI Chips at US Data Centers",
+        "description": "",
+        "publishDate": "2026-12-16",
+        "duration": 258,
+        "audioUrl": "https://vod.brightchat.com/assets/2026/1216/4f562cca-3ae3-419c-9d24-2b3c8ed04ce5/audio.mp3?length=3125035&duration=258",
+        "topics": [
+          "US-China Relations",
+          "Semiconductors & AI"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-1216say",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "China Says Trump Agreed to Work Together on Chips",
+        "description": "",
+        "publishDate": "2026-12-16",
+        "duration": 239,
+        "audioUrl": "https://vod.brightchat.com/assets/2026/1216/4354bd8d-8c76-4764-9d4a-7173a9ac53f9/audio.mp3?length=2897805&duration=239",
+        "topics": [
+          "US-China Relations",
+          "Semiconductors & AI"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-1216mh",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "Falun Dafa News from Around the World – December 16, 2026 ",
+        "description": "",
+        "publishDate": "2026-12-16",
+        "duration": 1343,
+        "audioUrl": "https://en.minghui.org/u/files/podcasts/emh-podcast/EMHPodcast_2255-News.mp3",
+        "topics": [
+          "Culture & Society"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-1216cr",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "Why the CCP Suddenly Fears AI",
+        "description": "",
+        "publishDate": "2026-12-16",
+        "duration": 4343,
+        "audioUrl": "https://podcasts.captivate.fm/media/cda713ce-8e38-4d1c-aa0b-a28a313bd19c/Why-the-CCP-Suddenly-Fears-AI-esv2-50p-bg-10p-music-75p.mp3",
+        "topics": [
+          "Semiconductors & AI",
+          "Geopolitics & Politics"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-ljg121",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "Chapter 121: A Kindhearted Person Receives a Good Reward; Deceivers Who Cheat Others Are Cheated Themselves",
+        "description": "",
+        "publishDate": "2026-12-16",
+        "duration": 1379,
+        "audioUrl": "https://d11uxv8pa79pab.cloudfront.net/ljg121.mp3",
+        "topics": [
+          "Feminism & Arts",
+          "Culture & Society"
+        ]
+      },
       {
         "id": "china-in-depth-ep-1215jp",
         "podcastId": "china-in-depth",
