@@ -14172,6 +14172,21 @@
     ],
     "episodes": [
       {
+        "id": "chinatalk-ep-bf960f1c-f8ce-11f1-b7e1-532c7acec546",
+        "podcastId": "chinatalk",
+        "podcastTitle": "ChinaTalk",
+        "title": "Grand Theft Auto",
+        "description": "GTA 6 took a decade of human work to build. Is it the last great game made that way, or a preview of what AI will let anyone make? Julian Lucas, staff writer at The New Yorker, and Hannah Murray, ChinaTalk's Resident Perfumer, join Jordan Schneide...",
+        "publishDate": "2026-12-17",
+        "duration": 3323,
+        "audioUrl": "https://pscrb.fm/rss/p/traffic.megaphone.fm/CHTAL9433959777.mp3",
+        "topics": [
+          "Semiconductors & AI",
+          "Dynastic History",
+          "Feminism & Arts"
+        ]
+      },
+      {
         "id": "chinatalk-ep-6a3f72fc-f756-11f1-b336-7fe41a18dbd2",
         "podcastId": "chinatalk",
         "podcastTitle": "ChinaTalk",
@@ -36203,6 +36218,20 @@
       "Geopolitics & Politics"
     ],
     "episodes": [
+      {
+        "id": "china-power-ep-c0bad110-fa5f-11f1-98d0-8bb3bb167b2a",
+        "podcastId": "china-power",
+        "podcastTitle": "China Power",
+        "title": "U.S.-China Relations After the Midterms: A Conversation with Mira Rapp-Hooper and Xin Qiang ",
+        "description": "In this episode of the ChinaPower Podcast, Dr. Mira Rapp-Hooper and Dr. Xin Qiang join us to discuss the U.S. midterm election results and their implications for U.S.-China relations. The conversation examines differences in American public opinio...",
+        "publishDate": "2026-12-17",
+        "duration": 3219,
+        "audioUrl": "https://traffic.megaphone.fm/CSIS7805729466.mp3",
+        "topics": [
+          "US-China Relations",
+          "Daily Life"
+        ]
+      },
       {
         "id": "china-power-ep-9a1cc74a-ef4a-11f1-9c2c-8f1d7cc25dfe",
         "podcastId": "china-power",
@@ -88707,6 +88736,25 @@
     ],
     "episodes": [
       {
+        "id": "sharp-china-ep-https---sharpchina-fm-member-episode-preview-trump-and-xi-at",
+        "podcastId": "sharp-china",
+        "podcastTitle": "Sharp China with Bill Bishop",
+        "title": "(Preview) Trump and Xi at the G20; CEWC and What Would Lead to an Economic Pivot; NDAA Uncertainty and Continued Nvidia Fallout",
+        "description": "On today’s show Andrew and Bill begin with the fourth and final meeting between Xi Jinping and Donald Trump in 2026, including three points of emphasis in the Chinese readout, the initial absence of messaging from the Trump administration, propaga...",
+        "publishDate": "2026-12-17",
+        "duration": 554,
+        "audioUrl": "https://sharpchina.fm/assets/sharpchina178-preview.mp3?access_token=MSorAZNuXsdNR1taQBKjcF",
+        "topics": [
+          "US-China Relations",
+          "Semiconductors & AI",
+          "Feminism & Arts",
+          "Economic Reform",
+          "Geopolitics & Politics",
+          "Tech & Business",
+          "Culture & Society"
+        ]
+      },
+      {
         "id": "sharp-china-ep-https---sharpchina-fm-member-episode-preview-politburo-meeti",
         "podcastId": "sharp-china",
         "podcastTitle": "Sharp China with Bill Bishop",
@@ -104914,6 +104962,36 @@
     ],
     "episodes": [
       {
+        "id": "roundtable-china-ep-1-2766708",
+        "podcastId": "roundtable-china",
+        "podcastTitle": "Roundtable China",
+        "title": "The subscription under the hood",
+        "description": "Automakers have found a new revenue stream, and it runs through the dashboard. Heated seats, lane assist, and other features that used to be included now require a subscription, with companies arguing the technology is too costly to give away. Dri...",
+        "publishDate": "2026-12-17",
+        "duration": 1601,
+        "audioUrl": "https://dts.podtrac.com/redirect.mp3/radio-res.cgtn.com/ueditor/audio/2612/1097498243431.mp3",
+        "topics": [
+          "Semiconductors & AI",
+          "Tech & Business"
+        ]
+      },
+      {
+        "id": "roundtable-china-ep-1-2766711",
+        "podcastId": "roundtable-china",
+        "podcastTitle": "Roundtable China",
+        "title": "Fake love targets older hearts",
+        "description": "Across China, older adults are opening their phones to messages from someone who was never born. The warmth feels real, the check-ins feel personal, and that is precisely how these AI companions are designed. The trust is engineered, the lonelines...",
+        "publishDate": "2026-12-17",
+        "duration": 1561,
+        "audioUrl": "https://dts.podtrac.com/redirect.mp3/radio-res.cgtn.com/ueditor/audio/2612/1097498307467.mp3",
+        "topics": [
+          "Semiconductors & AI",
+          "Dynastic History",
+          "Feminism & Arts",
+          "Culture & Society"
+        ]
+      },
+      {
         "id": "roundtable-china-ep-1-02766697",
         "podcastId": "roundtable-china",
         "podcastTitle": "Roundtable China",
@@ -116012,6 +116090,166 @@
       "Culture & Society"
     ],
     "episodes": [
+      {
+        "id": "china-in-depth-ep-1217lut1",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "Commerce Secretary Lutnick Set to Testify on Chip Exports Before Senate Committee",
+        "description": "",
+        "publishDate": "2026-12-17",
+        "duration": 345,
+        "audioUrl": "https://vod.brightchat.com/assets/2026/1217/27bbce13-dfaa-45eb-96e4-91386f82fe09/audio.mp3?length=4168755&duration=345",
+        "topics": [
+          "Semiconductors & AI",
+          "Tech & Business"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-1217car",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "Congress Passes Ban on Chinese-Linked Cars, Sending Bill to Trump",
+        "description": "",
+        "publishDate": "2026-12-17",
+        "duration": 153,
+        "audioUrl": "https://vod.brightchat.com/assets/2026/1217/e378e64c-b46e-4f16-b1c9-b322737b0dac/audio.mp3?length=1864179&duration=153",
+        "topics": [
+          "US-China Relations"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-1217dis",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "Lutnick Disputes Treasury Secretary on China Chip Decisions in Senate Hearing",
+        "description": "",
+        "publishDate": "2026-12-17",
+        "duration": 291,
+        "audioUrl": "https://vod.brightchat.com/assets/2026/1217/06d55df6-5497-4626-95ac-c3ae6f4087a2/audio.mp3?length=3517587&duration=291",
+        "topics": [
+          "Semiconductors & AI"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-1217bil",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "Lawmakers, Rights Advocates Welcome Passage of Forced Organ Harvesting Bill",
+        "description": "",
+        "publishDate": "2026-12-17",
+        "duration": 426,
+        "audioUrl": "https://vod.brightchat.com/assets/2026/1217/58bcb7bf-769c-49af-90aa-648504df7e16/audio.mp3?length=5143341&duration=426",
+        "topics": [
+          "Culture & Society"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-1217lut",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "Bipartisan Senators Grill Lutnick on Nvidia Chips and China: 5 Takeaways",
+        "description": "",
+        "publishDate": "2026-12-17",
+        "duration": 429,
+        "audioUrl": "https://vod.brightchat.com/assets/2026/1217/3dc872e0-cde1-4d4c-9f82-9f39b3ba89e3/audio.mp3?length=5169837&duration=429",
+        "topics": [
+          "Semiconductors & AI",
+          "Feminism & Arts",
+          "Culture & Society"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-1217g12",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "Judge Orders Release of Teen Girl Arrested After Fatal NYC Subway Beating of Chinese Chef",
+        "description": "",
+        "publishDate": "2026-12-17",
+        "duration": 183,
+        "audioUrl": "https://vod.brightchat.com/assets/2026/1218/0dd39c7b-fc6f-4433-9ae4-4e3bf6c0dc81/audio.mp3?length=2224749&duration=183",
+        "topics": [
+          "Culture & Society"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-1217alc",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "Lutnick Says He Expects Alice Huang Will Be Indicted ‘Very Soon’",
+        "description": "",
+        "publishDate": "2026-12-17",
+        "duration": 221,
+        "audioUrl": "https://vod.brightchat.com/assets/2026/1217/ddb8a719-3a4a-4961-909a-f690295b3ef5/audio.mp3?length=2679218&duration=221",
+        "topics": [
+          "Culture & Society"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-1217nvd",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "Nvidia, China, and the Cost of Broken Trust",
+        "description": "",
+        "publishDate": "2026-12-17",
+        "duration": 328,
+        "audioUrl": "https://vod.brightchat.com/assets/2026/1217/948d2fc3-73f8-4266-91fc-96b7c6979ff3/audio.mp3?length=3957357&duration=328",
+        "topics": [
+          "Semiconductors & AI"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-1217flg",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "Falun Gong and Victims of Forced Organ Harvesting Protection Act: What to Know",
+        "description": "",
+        "publishDate": "2026-12-17",
+        "duration": 395,
+        "audioUrl": "https://vod.brightchat.com/assets/2026/1217/816d7cf6-0415-476a-abde-c2e38345d007/audio.mp3?length=4768371&duration=395",
+        "topics": [
+          "Culture & Society"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-1217ev",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "US Congress Passes Bill That Could Block Chinese-Made EVs From Crossing Canada Into US",
+        "description": "",
+        "publishDate": "2026-12-17",
+        "duration": 326,
+        "audioUrl": "https://vod.brightchat.com/assets/2026/1218/5c97e8a4-4e36-4bd1-a9f8-63b77c92a1dd/audio.mp3?length=3940939&duration=326",
+        "topics": [
+          "Culture & Society"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-1217crn",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "Carney Says China Less of a Cyber Threat to Canada Than Other Regimes, While Intel Agency Says Otherwise",
+        "description": "",
+        "publishDate": "2026-12-17",
+        "duration": 223,
+        "audioUrl": "https://vod.brightchat.com/assets/2026/1218/3b3c5720-3bea-425a-bdb4-3395f19abdab/audio.mp3?length=2700237&duration=223",
+        "topics": [
+          "Semiconductors & AI",
+          "Dynastic History"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-ljg122",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "Chapter 122: Master Zhou Sends for the Holy Monk; Hu Xiuzhang Recounts Events in His Hometown",
+        "description": "",
+        "publishDate": "2026-12-17",
+        "duration": 1286,
+        "audioUrl": "https://d11uxv8pa79pab.cloudfront.net/ljg122.mp3",
+        "topics": [
+          "Dynastic History"
+        ]
+      },
       {
         "id": "china-in-depth-ep-1216ai",
         "podcastId": "china-in-depth",
