@@ -16,6 +16,45 @@
     ],
     "episodes": [
       {
+        "id": "sinica-ep-https---www-sinicapodcast-com-p-this-week-in-chinas-history-",
+        "podcastId": "sinica",
+        "podcastTitle": "The Sinica Podcast",
+        "title": "This Week in China’s History: The Magnuson Act Repeals the Chinese Exclusion Act",
+        "description": "December 17, 1943",
+        "publishDate": "2026-12-18",
+        "duration": 1800,
+        "audioUrl": "https://substackcdn.com/image/fetch/$s_!7pmd!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F150666b9-d376-425f-98b8-c7e267f97686_2164x1743.jpeg",
+        "topics": [
+          "History"
+        ]
+      },
+      {
+        "id": "sinica-ep-https---www-sinicapodcast-com-p-last-globalist-standing-in-c",
+        "podcastId": "sinica",
+        "podcastTitle": "The Sinica Podcast",
+        "title": "Last Globalist Standing? In Conversation with Adam Tooze, Live at Columbia",
+        "description": "A note before you listen: this is the unexpurgated version.",
+        "publishDate": "2026-12-18",
+        "duration": 1800,
+        "audioUrl": "https://api.substack.com/feed/podcast/229881370/0297f9082c7451a8052bfb3d5b3c47c7.mp3",
+        "topics": [
+          "Geopolitics & Politics"
+        ]
+      },
+      {
+        "id": "sinica-ep-https---www-sinicapodcast-com-p-transcript-last-globalist-st",
+        "podcastId": "sinica",
+        "podcastTitle": "The Sinica Podcast",
+        "title": "Transcript | Last Globalist Standing? In Conversation with Adam Tooze, Live at Columba",
+        "description": "A note before you listen: this is the unexpurgated version.",
+        "publishDate": "2026-12-18",
+        "duration": 1800,
+        "audioUrl": "https://substackcdn.com/image/fetch/$s_!C4fj!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F0941f56b-16f1-4d00-ac10-af13043b16bb_1120x800.png",
+        "topics": [
+          "Geopolitics & Politics"
+        ]
+      },
+      {
         "id": "sinica-ep-https---www-sinicapodcast-com-p-be-ready-and-diversify-how-m",
         "podcastId": "sinica",
         "podcastTitle": "The Sinica Podcast",
@@ -445,19 +484,6 @@
         "audioUrl": "https://substackcdn.com/image/fetch/$s_!gaeR!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F11214d67-c501-4b90-8220-0555417cf0c9_2000x1200.jpeg",
         "topics": [
           "Geopolitics & Politics"
-        ]
-      },
-      {
-        "id": "sinica-ep-https---www-sinicapodcast-com-p-this-week-in-chinas-history-",
-        "podcastId": "sinica",
-        "podcastTitle": "The Sinica Podcast",
-        "title": "This Week in China’s History: A Ball for the Empress Dowager",
-        "description": "November 4, 1897",
-        "publishDate": "2026-11-09",
-        "duration": 1800,
-        "audioUrl": "https://substackcdn.com/image/fetch/$s_!hki0!,w_256,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2502d26c-e974-417b-878d-0571b80581f6_600x600.png",
-        "topics": [
-          "History"
         ]
       },
       {
@@ -32586,6 +32612,24 @@
     ],
     "episodes": [
       {
+        "id": "china-global-south-ep-d27c8f0f-a84c-4ffe-8927-29b0214d0da2",
+        "podcastId": "china-global-south",
+        "podcastTitle": "The China-Global South Podcast",
+        "title": "Our Biggest China-Global South Stories of 2026",
+        "description": "A combined 118 episodes across the China in Africa and China Global South podcasts in 2026 marks a significant year of coverage of China's engagement with Africa and the wider Global South. As the year draws to a close, we look back at the stories...",
+        "publishDate": "2026-12-18",
+        "duration": 3850,
+        "audioUrl": "https://traffic.libsyn.com/secure/ea0f0fdd-2944-4ff3-8a00-704e8c67d58b/CGSP_-_Year_in_Review.mp3?dest-id=4287628",
+        "topics": [
+          "Semiconductors & AI",
+          "Dynastic History",
+          "Economic Reform",
+          "Geopolitics & Politics",
+          "Tech & Business",
+          "Culture & Society"
+        ]
+      },
+      {
         "id": "china-global-south-ep-da887b60-c12d-46ce-96ab-5d8c349e6ea8",
         "podcastId": "china-global-south",
         "podcastTitle": "The China-Global South Podcast",
@@ -39719,6 +39763,22 @@
     ],
     "episodes": [
       {
+        "id": "merics-ep-buzzsprout-20294039",
+        "podcastId": "merics",
+        "podcastTitle": "MERICS China Podcast",
+        "title": "Winners, losers and AI deepfakes – the Taiwan local elections, with Stephan Thome and David Demes",
+        "description": "The Taiwanese local elections, held in late November, saw roughly 11.000 positions up for election from county magistrates down to village chiefs. Stephan Thome, freelance author and advisor living in Taiwan, and David Demes, journalist, sinologis...",
+        "publishDate": "2026-12-18",
+        "duration": 2293,
+        "audioUrl": "https://www.buzzsprout.com/1825833/episodes/20294039-winners-losers-and-ai-deepfakes-the-taiwan-local-elections-with-stephan-thome-and-david-demes.mp3",
+        "topics": [
+          "US-China Relations",
+          "Semiconductors & AI",
+          "Dynastic History",
+          "Daily Life"
+        ]
+      },
+      {
         "id": "merics-ep-buzzsprout-20283450",
         "podcastId": "merics",
         "podcastTitle": "MERICS China Podcast",
@@ -44396,6 +44456,22 @@
       "Culture & Society"
     ],
     "episodes": [
+      {
+        "id": "teatime-chinese-ep-05a4c4b1-ec20-4d8f-8add-b5e75933ef32",
+        "podcastId": "teatime-chinese",
+        "podcastTitle": "TeaTime Chinese 茶歇中文",
+        "title": "第103集 ：孙中山的一生（下）The Life of Sun Yat-Sen (Part 3/3)",
+        "description": "• Become a member on Patreon and enjoy Patron-only content. • 免费阅读原文 Free transcript 孙中山建立 \"同盟会\"，继续为革命准备人力和物力。1911年，\"武昌起义\" 爆发，孙中山回国，在南京当总统，与袁世凯 （1859 – 1916）产生矛盾。袁世凯死后，孙中山继续与北洋政府（1912 – 1928）敌对。1921年，他在广州当中华民国总统。他的坚持不懈值得我们敬佩。然而，他的革命的手段不全是对中国有益处的。 ...",
+        "publishDate": "2026-12-18",
+        "duration": 1626,
+        "audioUrl": "https://traffic.libsyn.com/secure/teatimechinese/TTCN_103.mp3?dest-id=2693480",
+        "topics": [
+          "Semiconductors & AI",
+          "Dynastic History",
+          "Feminism & Arts",
+          "Culture & Society"
+        ]
+      },
       {
         "id": "teatime-chinese-ep-6d2f5ed3-1517-42dd-af77-ee09faa4c7df",
         "podcastId": "teatime-chinese",
@@ -83643,6 +83719,21 @@
     ],
     "episodes": [
       {
+        "id": "chinese-literature-podcast-ep-334dda2d-9729-4fda-a681-7b1a369273d1",
+        "podcastId": "chinese-literature-podcast",
+        "podcastTitle": "The Chinese Literature Podcast",
+        "title": "Women, Seated: Wealth, Women and Power in Contemporary China",
+        "description": "A botched kidnapping, a disgraced Communist Party official and a rather troublesome goose. In the latest episode of the Chinese Literature Podcast, I dive into Zhang Yueran's Women, Seated, a novel that explores wealth, power, corruption and gende...",
+        "publishDate": "2026-12-19",
+        "duration": 1233,
+        "audioUrl": "https://traffic.libsyn.com/secure/chineseliteraturepodcast/Chinese_Literature_Podcast_-_Women_Unseated.mp3?dest-id=368338",
+        "topics": [
+          "Dynastic History",
+          "Feminism & Arts",
+          "Culture & Society"
+        ]
+      },
+      {
         "id": "chinese-literature-podcast-ep-4ac2288b-e894-47ef-8769-0388a0a3ea86",
         "podcastId": "chinese-literature-podcast",
         "podcastTitle": "The Chinese Literature Podcast",
@@ -101425,6 +101516,25 @@
     ],
     "episodes": [
       {
+        "id": "trivium-china-ep-buzzsprout-20297704",
+        "podcastId": "trivium-china",
+        "podcastTitle": "The Trivium China Podcast",
+        "title": "Ep 101 - China’s economy has one engine left, and it’s wobbling",
+        "description": "China’s exports jumped more than 30% y/y in November, but the huge headline increase is a price story, not a demand story.Semiconductor exports, for example, doubled in value while volumes rose just 2%.Meanwhile, almost every other element of Chin...",
+        "publishDate": "2026-12-18",
+        "duration": 1600,
+        "audioUrl": "https://www.buzzsprout.com/2408047/episodes/20297704-ep-101-china-s-economy-has-one-engine-left-and-it-s-wobbling.mp3",
+        "topics": [
+          "Semiconductors & AI",
+          "Dynastic History",
+          "Daily Life",
+          "Feminism & Arts",
+          "Economic Reform",
+          "Tech & Business",
+          "Culture & Society"
+        ]
+      },
+      {
         "id": "trivium-china-ep-buzzsprout-20276719",
         "podcastId": "trivium-china",
         "podcastTitle": "The Trivium China Podcast",
@@ -104961,6 +105071,36 @@
       "Culture & Society"
     ],
     "episodes": [
+      {
+        "id": "roundtable-china-ep-1-2766720",
+        "podcastId": "roundtable-china",
+        "podcastTitle": "Roundtable China",
+        "title": "The paradox of China's aviation boom",
+        "description": "Some Chinese cities are pouring money into major airports, with some cities even planning second or third hubs. Meanwhile, smaller regional airports are cancelling routes, pausing flights for whole seasons, and surviving on subsidies. If demand do...",
+        "publishDate": "2026-12-18",
+        "duration": 2180,
+        "audioUrl": "https://dts.podtrac.com/redirect.mp3/radio-res.cgtn.com/ueditor/audio/2612/1097576174134.mp3",
+        "topics": [
+          "Semiconductors & AI",
+          "Dynastic History"
+        ]
+      },
+      {
+        "id": "roundtable-china-ep-1-2766723",
+        "podcastId": "roundtable-china",
+        "podcastTitle": "Roundtable China",
+        "title": "Will AI make interns a thing of the past?",
+        "description": "A major Chinese e-commerce platform has reportedly given AI \"workers\" their own performance ratings, and some are beating human interns. As machines absorb the routine tasks that used to train newcomers, young people face a harder path to their fi...",
+        "publishDate": "2026-12-18",
+        "duration": 1702,
+        "audioUrl": "https://dts.podtrac.com/redirect.mp3/radio-res.cgtn.com/ueditor/audio/2612/1097576389138.mp3",
+        "topics": [
+          "Semiconductors & AI",
+          "Dynastic History",
+          "Tech & Business",
+          "Culture & Society"
+        ]
+      },
       {
         "id": "roundtable-china-ep-1-2766708",
         "podcastId": "roundtable-china",
@@ -116090,6 +116230,158 @@
       "Culture & Society"
     ],
     "episodes": [
+      {
+        "id": "china-in-depth-ep-1218plt",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "Former US Marine Corps Pilot Extradited to US Over Alleged Training of Chinese Military Pilots",
+        "description": "",
+        "publishDate": "2026-12-18",
+        "duration": 293,
+        "audioUrl": "https://vod.brightchat.com/assets/2026/1218/22caaf81-0ea9-4318-9440-2a3faa987174/audio.mp3?length=3546381&duration=293",
+        "topics": [
+          "Semiconductors & AI",
+          "Geopolitics & Politics"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-1218chp",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "US Will Not Sell to China AI Chips More Advanced Than Nvidia’s H200, Bessent Says",
+        "description": "",
+        "publishDate": "2026-12-18",
+        "duration": 258,
+        "audioUrl": "https://vod.brightchat.com/assets/2026/1218/cc8143a2-dd77-404a-a4fa-51a3bc5983af/audio.mp3?length=3119563&duration=258",
+        "topics": [
+          "Semiconductors & AI",
+          "Dynastic History"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-1218hos",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "US Commission Urges Trump Admin to Treat China’s Exit Bans as Hostage Diplomacy",
+        "description": "",
+        "publishDate": "2026-12-18",
+        "duration": 338,
+        "audioUrl": "https://vod.brightchat.com/assets/2026/1218/8e2b9ecf-0c9e-4c99-86e4-ea9fed04660a/audio.mp3?length=4083213&duration=338",
+        "topics": [
+          "US-China Relations",
+          "Geopolitics & Politics"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-1218hng",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "High-IQ Naivety—Why Jensen Huang Underestimates Beijing",
+        "description": "",
+        "publishDate": "2026-12-18",
+        "duration": 488,
+        "audioUrl": "https://vod.brightchat.com/assets/2026/1218/51ef5961-6014-4c16-add5-7f2b6a8e3895/audio.mp3?length=5886963&duration=488",
+        "topics": [
+          "Semiconductors & AI",
+          "Daily Life"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-1218nk",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "Kim Jong Un’s Beijing Visit: How China Quietly Changed Its Tune",
+        "description": "",
+        "publishDate": "2026-12-18",
+        "duration": 311,
+        "audioUrl": "https://vod.brightchat.com/assets/2026/1218/920074e7-e7f6-42b8-8c9d-f6547cd82a5a/audio.mp3?length=3754891&duration=311",
+        "topics": [
+          "Dynastic History",
+          "Daily Life"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-1218a1st",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "Trump Puts America First at G20 Summit—Will It Work?",
+        "description": "",
+        "publishDate": "2026-12-18",
+        "duration": 390,
+        "audioUrl": "https://vod.brightchat.com/assets/2026/1218/40ae2a9f-00b4-4759-a408-6e47f3e9a360/audio.mp3?length=4703859&duration=390",
+        "topics": [
+          "US-China Relations"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-1218trp",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "Trump Heads to Philippines, China for Trade, Defense Talks",
+        "description": "",
+        "publishDate": "2026-12-18",
+        "duration": 330,
+        "audioUrl": "https://vod.brightchat.com/assets/2026/1116/d3c5516e-5010-4651-ae02-4d9e2e684e6c/audio.mp3?length=3987829&duration=330",
+        "topics": [
+          "US-China Relations",
+          "Economic Reform",
+          "Geopolitics & Politics"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-1218org",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "Stopping Forced Organ Harvesting Is Both a Moral Duty and an American Interest",
+        "description": "",
+        "publishDate": "2026-12-18",
+        "duration": 318,
+        "audioUrl": "https://vod.brightchat.com/assets/2026/1217/4902ed7c-2de7-4582-9703-c2fb4235459e/audio.mp3?length=3837259&duration=318",
+        "topics": [
+          "Culture & Society"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-1218sy",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "Process, Not Spectacle, Should Guide the Shen Yun Inquiry",
+        "description": "",
+        "publishDate": "2026-12-18",
+        "duration": 523,
+        "audioUrl": "https://vod.brightchat.com/assets/2026/1218/32771b26-0665-4141-a571-9d2074a1f14c/audio.mp3?length=6298509&duration=523",
+        "topics": [
+          "Culture & Society"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-1218pres",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "Mr. President, Sign S.4009 to Stop America’s Complicity in China’s Organ Abuse Industry",
+        "description": "",
+        "publishDate": "2026-12-18",
+        "duration": 379,
+        "audioUrl": "https://d11uxv8pa79pab.cloudfront.net/mrpres.mp3",
+        "topics": [
+          "Daily Life",
+          "Economic Reform",
+          "Tech & Business"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-ljg123",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "Chapter 123: Jigong Is Invited to Hunt a Demon at White Water Lake; The Arhat Works Wondrous Magic at Little Moon Village",
+        "description": "",
+        "publishDate": "2026-12-18",
+        "duration": 1626,
+        "audioUrl": "https://d11uxv8pa79pab.cloudfront.net/ljg123.mp3",
+        "topics": [
+          "Culture & Society"
+        ]
+      },
       {
         "id": "china-in-depth-ep-1217lut1",
         "podcastId": "china-in-depth",
@@ -152545,6 +152837,25 @@
       "Geopolitics & Politics"
     ],
     "episodes": [
+      {
+        "id": "dumbrill-podcast-ep-2b6da8b6-5c8d-4edb-8527-b27ce9aa9d3d",
+        "podcastId": "dumbrill-podcast",
+        "podcastTitle": "The Dumbrill Podcast",
+        "title": "Did the U.S. Arrest 2 Canadians to Protect Big Pharma?",
+        "description": "An American undergoing chemotherapy gets his blood thinner through a cross-border pharmacy for $114 a month. He was quoted $600 in the United States.The US government is very concerned about the dangers of Americans getting their medication throug...",
+        "publishDate": "2026-12-18",
+        "duration": 1230,
+        "audioUrl": "https://episodes.captivate.fm/episode/2b6da8b6-5c8d-4edb-8527-b27ce9aa9d3d.mp3",
+        "topics": [
+          "US-China Relations",
+          "Semiconductors & AI",
+          "Dynastic History",
+          "Feminism & Arts",
+          "Economic Reform",
+          "Tech & Business",
+          "Culture & Society"
+        ]
+      },
       {
         "id": "dumbrill-podcast-ep-231c614d-81f0-43ea-a291-80d7081e3583",
         "podcastId": "dumbrill-podcast",
