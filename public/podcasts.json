@@ -16,6 +16,33 @@
     ],
     "episodes": [
       {
+        "id": "sinica-ep-https---www-sinicapodcast-com-p-trivium-china-podcast-chinas",
+        "podcastId": "sinica",
+        "podcastTitle": "The Sinica Podcast",
+        "title": "Trivium China Podcast | China's Economy Has One Engine Left, and It's Wobbling\n",
+        "description": "Listen now (27 mins) | China&#8217;s exports jumped more than 30% y/y in November, but the huge headline increase is a price story, not a demand story.",
+        "publishDate": "2026-12-19",
+        "duration": 1800,
+        "audioUrl": "https://api.substack.com/feed/podcast/230034531/dd57640cce9d7b0183910c1550dc681d.mp3",
+        "topics": [
+          "Dynastic History",
+          "Economic Reform"
+        ]
+      },
+      {
+        "id": "sinica-ep-https---www-sinicapodcast-com-p-trivium-china-weekly-recap-r",
+        "podcastId": "sinica",
+        "podcastTitle": "The Sinica Podcast",
+        "title": "Trivium China Weekly Recap | Running on One Engine",
+        "description": "The weekly recap",
+        "publishDate": "2026-12-19",
+        "duration": 1800,
+        "audioUrl": "https://substack-post-media.s3.amazonaws.com/public/images/57b34a4e-8fd2-4f2a-bb86-680514d925b7_3334x3334.png",
+        "topics": [
+          "Geopolitics & Politics"
+        ]
+      },
+      {
         "id": "sinica-ep-https---www-sinicapodcast-com-p-this-week-in-chinas-history-",
         "podcastId": "sinica",
         "podcastTitle": "The Sinica Podcast",
@@ -365,19 +392,6 @@
         "audioUrl": "https://substackcdn.com/image/fetch/$s_!vxtW!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F64ff429e-93dc-4e18-a033-a93871fe7e81_2000x1200.jpeg",
         "topics": [
           "Culture & Society"
-        ]
-      },
-      {
-        "id": "sinica-ep-https---www-sinicapodcast-com-p-trivium-china-podcast-chinas",
-        "podcastId": "sinica",
-        "podcastTitle": "The Sinica Podcast",
-        "title": "Trivium China Podcast | China’s One-trick Pony Economy ",
-        "description": "Listen now (30 mins) | China&#8217;s October data was grim across the board.",
-        "publishDate": "2026-11-22",
-        "duration": 1800,
-        "audioUrl": "https://api.substack.com/feed/podcast/226050633/0d45734bd471c391cf54b1c12610dd1a.mp3",
-        "topics": [
-          "Economic Reform"
         ]
       },
       {
@@ -1362,22 +1376,6 @@
         "duration": 1800,
         "audioUrl": "https://api.substack.com/feed/podcast/208520495/814695efc36fd5522ba924fbe21e6133.mp3",
         "topics": [
-          "Geopolitics & Politics"
-        ]
-      },
-      {
-        "id": "sinica-ep-https---www-sinicapodcast-com-p-trivium-china-weekly-recap-r",
-        "podcastId": "sinica",
-        "podcastTitle": "The Sinica Podcast",
-        "title": "Trivium China Weekly Recap | Regulating Open Source",
-        "description": "Xi Jinping&#8217;s speech at last week&#8217;s World AI Conference in Shanghai was an exercise in &#8220;balancing development and security.&#8221;",
-        "publishDate": "2026-07-26",
-        "duration": 1800,
-        "audioUrl": "https://substack-post-media.s3.amazonaws.com/public/images/5e9ef642-191b-49b5-9b7a-928471e8381c_400x400.png",
-        "topics": [
-          "Semiconductors & AI",
-          "Dynastic History",
-          "Daily Life",
           "Geopolitics & Politics"
         ]
       },
@@ -56472,6 +56470,34 @@
     ],
     "episodes": [
       {
+        "id": "china-tech-talk-ep-substack-post-228591578",
+        "podcastId": "china-tech-talk",
+        "podcastTitle": "China Tech Talk (TP Huang)",
+        "title": "Episode with Paul Triolo on Nvidia/Jensanity &amp; more on AI",
+        "description": "This week, I invited my friend Paul on the show to talk about the craziness of the entire Nvidia & Jensen Huang affair. He is currently away in Beijing so really had a lot of interactions with the AI sector there. He talked a little bit about how ...",
+        "publishDate": "2026-12-12",
+        "duration": 4554,
+        "audioUrl": "https://api.substack.com/feed/podcast/228591578/68e3fad9089de1fb48a3875ddd4f804f.mp3",
+        "topics": [
+          "Semiconductors & AI",
+          "Dynastic History",
+          "Daily Life"
+        ]
+      },
+      {
+        "id": "china-tech-talk-ep-substack-post-228299998",
+        "podcastId": "china-tech-talk",
+        "podcastTitle": "China Tech Talk (TP Huang)",
+        "title": "Quick Take 5: My latest thoughts on Nvidia, Ascend &amp; AI",
+        "description": "I’ve been wanting to do a quick take sooner, but was waiting for next DeepSeek update. That still hasn’t happened, so I decided to just record the latest on everything that has happened. We have real world data now on Ascend-950DT performance and ...",
+        "publishDate": "2026-12-07",
+        "duration": 1689,
+        "audioUrl": "https://api.substack.com/feed/podcast/228299998/064da3ba1b8ecc1be6f60bdf1b3acc8f.mp3",
+        "topics": [
+          "Semiconductors & AI"
+        ]
+      },
+      {
         "id": "china-tech-talk-ep-substack-post-225795404",
         "podcastId": "china-tech-talk",
         "podcastTitle": "China Tech Talk (TP Huang)",
@@ -91937,6 +91963,22 @@
       "Geopolitics & Politics"
     ],
     "episodes": [
+      {
+        "id": "sinocism-live-ep-substack-post-228268973",
+        "podcastId": "sinocism-live",
+        "podcastTitle": "Sinocism Live",
+        "title": "Chris Johnson on Sinocism Live discussing PRC politics, the PLA, US-China, and Nvidia-gate",
+        "description": "This is a recording of a fascinating conversation I had with Christopher Johnson on December 8, 2026. Chris had a lot to say about the fall of Chen Jining, why Zhang Guoqing replaced him, the state of the PLA amidst all its purges, and where US-Ch...",
+        "publishDate": "2026-12-08",
+        "duration": 4101,
+        "audioUrl": "https://api.substack.com/feed/podcast/228268973/59c191a12e0c3d70e8ace00f384ad6dd.mp3",
+        "topics": [
+          "US-China Relations",
+          "Semiconductors & AI",
+          "Dynastic History",
+          "Geopolitics & Politics"
+        ]
+      },
       {
         "id": "sinocism-live-ep-substack-post-224687181",
         "podcastId": "sinocism-live",
@@ -152837,6 +152879,24 @@
       "Geopolitics & Politics"
     ],
     "episodes": [
+      {
+        "id": "dumbrill-podcast-ep-734576c8-bf68-4d8d-8bf4-0616bc66698a",
+        "podcastId": "dumbrill-podcast",
+        "podcastTitle": "The Dumbrill Podcast",
+        "title": "America Just Admitted It Wants an AI Chip Kill Switch",
+        "description": "The US spent years warning other countries not to rely on technology that a foreign government could interfere with after it was sold. Now Commerce Secretary Howard Lutnick says his department is working on a rule that would require chip companies...",
+        "publishDate": "2026-12-20",
+        "duration": 834,
+        "audioUrl": "https://episodes.captivate.fm/episode/734576c8-bf68-4d8d-8bf4-0616bc66698a.mp3",
+        "topics": [
+          "US-China Relations",
+          "Semiconductors & AI",
+          "Dynastic History",
+          "Feminism & Arts",
+          "Tech & Business",
+          "Culture & Society"
+        ]
+      },
       {
         "id": "dumbrill-podcast-ep-2b6da8b6-5c8d-4edb-8527-b27ce9aa9d3d",
         "podcastId": "dumbrill-podcast",
