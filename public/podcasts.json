@@ -16,6 +16,34 @@
     ],
     "episodes": [
       {
+        "id": "sinica-ep-https---www-sinicapodcast-com-p-china-in-2027-the-more-inter",
+        "podcastId": "sinica",
+        "podcastTitle": "The Sinica Podcast",
+        "title": "China in 2027: The More Interesting 4.3%",
+        "description": "Our economic outlook for China in 2027 raises a curious question.",
+        "publishDate": "2026-12-20",
+        "duration": 1800,
+        "audioUrl": "https://substackcdn.com/image/fetch/$s_!CthZ!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F0b00f022-b4a1-4539-89fe-c28334ecd36e_1536x1024.png",
+        "topics": [
+          "Semiconductors & AI",
+          "Economic Reform",
+          "Tech & Business"
+        ]
+      },
+      {
+        "id": "sinica-ep-https---www-sinicapodcast-com-p-next-level-phrase-of-the-wee",
+        "podcastId": "sinica",
+        "podcastTitle": "The Sinica Podcast",
+        "title": "\"Next-level\" — Phrase of the Week",
+        "description": "The buzzword everyone agrees on in 2026",
+        "publishDate": "2026-12-20",
+        "duration": 1800,
+        "audioUrl": "https://substackcdn.com/image/fetch/$s_!8Ih1!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fdb93b5f5-78f3-473a-a02f-11a4988e0a11_2000x1200.jpeg",
+        "topics": [
+          "Geopolitics & Politics"
+        ]
+      },
+      {
         "id": "sinica-ep-https---www-sinicapodcast-com-p-trivium-china-podcast-chinas",
         "podcastId": "sinica",
         "podcastTitle": "The Sinica Podcast",
@@ -46688,6 +46716,22 @@
       "Culture & Society"
     ],
     "episodes": [
+      {
+        "id": "sr-kina-ep-rss-sr-se-pod-eid-100000394",
+        "podcastId": "sr-kina",
+        "podcastTitle": "Radiokorrespondenterna Kina",
+        "title": "Så leder Kina bilindustrins dödsdans",
+        "description": "Kina glufsar i sig alltmer av Europas paradindustri. Kommer vi se tillbaka på 2026 som året då Kina knäckte all konkurrens på världens bilmarknad? Lyssna på alla avsnitt i Sveriges Radios app. De kinesiska elbilarna fortsätter gasa på, trots bubbl...",
+        "publishDate": "2026-12-21",
+        "duration": 1620,
+        "audioUrl": "https://audio-proxy.sr.se/episode/listen/01a27e9c-5921-73c2-9a0e-6bb68edec284/01a2899b-f846-79ce-becf-381acd2cb95d.mp3?version=1",
+        "topics": [
+          "Semiconductors & AI",
+          "Dynastic History",
+          "Feminism & Arts",
+          "Culture & Society"
+        ]
+      },
       {
         "id": "sr-kina-ep-rss-sr-se-pod-eid-2904908",
         "podcastId": "sr-kina",
@@ -116272,6 +116316,85 @@
       "Culture & Society"
     ],
     "episodes": [
+      {
+        "id": "china-in-depth-ep-1220atl",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "How China’s Low-Earth Satellites Could Trigger a Years-Long US Blackout | Tommy Waller",
+        "description": "",
+        "publishDate": "2026-12-20",
+        "duration": 2718,
+        "audioUrl": "https://podcasts.captivate.fm/media/4b3e8377-c30b-417e-9e81-16b46326d8dd/Tommy-Waller-FINAL-audio.mp3",
+        "topics": [
+          "Feminism & Arts",
+          "Culture & Society"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-1220un",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "China Challenges US on Iran, Cuba in UN Speech After Trump–Xi Summit, Analysts Say Confrontation Will Continue",
+        "description": "",
+        "publishDate": "2026-12-20",
+        "duration": 401,
+        "audioUrl": "https://vod.brightchat.com/assets/2026/0930/ee4b4b2a-cf5d-47e3-89fa-9ea946aa4ef7/audio.mp3?length=4832830&duration=401",
+        "topics": [
+          "US-China Relations"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-1220hac",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "China-Aligned Hackers Target Entity in Panama Canal Port Dispute, ESET Says",
+        "description": "",
+        "publishDate": "2026-12-20",
+        "duration": 385,
+        "audioUrl": "https://vod.brightchat.com/assets/2026/0918/53c94876-512d-45d0-90e5-b47ee6f0b8f6/audio.mp3?length=4645054&duration=385",
+        "topics": [
+          "Culture & Society"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-ljg124",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "Chapter 124: At His Father’s Command, a Young Master Leaves Home with His Servant; Cousins Meet without Recognizing Each Other",
+        "description": "",
+        "publishDate": "2026-12-20",
+        "duration": 1984,
+        "audioUrl": "https://d11uxv8pa79pab.cloudfront.net/ljg124.mp3",
+        "topics": [
+          "Culture & Society"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-cjb005",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "VOLUME ONE 5. The Key\n",
+        "description": "",
+        "publishDate": "2026-12-19",
+        "duration": 3124,
+        "audioUrl": "https://d11uxv8pa79pab.cloudfront.net/cjb005.mp3",
+        "topics": [
+          "Culture & Society"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-https---mp3mp4pdf-net-mgz-stcs005-mp3",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": " Story 5: Consequence of Hubris",
+        "description": "",
+        "publishDate": "2026-12-19",
+        "duration": 840,
+        "audioUrl": "https://mp3mp4pdf.net/mgz/stcs005.mp3",
+        "topics": [
+          "Culture & Society"
+        ]
+      },
       {
         "id": "china-in-depth-ep-1218plt",
         "podcastId": "china-in-depth",
