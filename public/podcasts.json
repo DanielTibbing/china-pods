@@ -60424,6 +60424,19 @@
     ],
     "episodes": [
       {
+        "id": "china-flexpat-ep-buzzsprout-20305323",
+        "podcastId": "china-flexpat",
+        "podcastTitle": "China Flexpat",
+        "title": "S5E12-The 27th Guangdong International Sporting Goods Expo/J.EquiClub/Shile Equestrian",
+        "description": "Contact us for more info: contact@wonder-horse.comSupport the show",
+        "publishDate": "2026-12-21",
+        "duration": 495,
+        "audioUrl": "https://www.buzzsprout.com/479218/episodes/20305323-s5e12-the-27th-guangdong-international-sporting-goods-expo-j-equiclub-shile-equestrian.mp3",
+        "topics": [
+          "Culture & Society"
+        ]
+      },
+      {
         "id": "china-flexpat-ep-buzzsprout-20271397",
         "podcastId": "china-flexpat",
         "podcastTitle": "China Flexpat",
@@ -101602,6 +101615,27 @@
     ],
     "episodes": [
       {
+        "id": "trivium-china-ep-buzzsprout-20303892",
+        "podcastId": "trivium-china",
+        "podcastTitle": "The Trivium China Podcast",
+        "title": "Ep 102 - Xi Jinping won the G20 by staying quiet",
+        "description": "Xi Jinping spent the G20 in Miami keeping his head down, steering clear of sensitive issues, and letting others take the spotlight.Eric Olander’s hottest takes on all the latest:Xi got everything he wanted from Miami.And if Washington keeps tighte...",
+        "publishDate": "2026-12-21",
+        "duration": 3553,
+        "audioUrl": "https://www.buzzsprout.com/2408047/episodes/20303892-ep-102-xi-jinping-won-the-g20-by-staying-quiet.mp3",
+        "topics": [
+          "US-China Relations",
+          "Semiconductors & AI",
+          "Dynastic History",
+          "Daily Life",
+          "Feminism & Arts",
+          "Economic Reform",
+          "Geopolitics & Politics",
+          "Tech & Business",
+          "Culture & Society"
+        ]
+      },
+      {
         "id": "trivium-china-ep-buzzsprout-20297704",
         "podcastId": "trivium-china",
         "podcastTitle": "The Trivium China Podcast",
@@ -105158,6 +105192,36 @@
     ],
     "episodes": [
       {
+        "id": "roundtable-china-ep-1-2766735",
+        "podcastId": "roundtable-china",
+        "podcastTitle": "Roundtable China",
+        "title": "Can your power bank fly?",
+        "description": "Power banks are fetching eye-watering prices, and even a valid 3C mark might not get you through airport security much longer. A new draft regulation is now open for public comment, leaving anyone who replaced their power bank last year to wonder ...",
+        "publishDate": "2026-12-21",
+        "duration": 1675,
+        "audioUrl": "https://dts.podtrac.com/redirect.mp3/radio-res.cgtn.com/ueditor/audio/2612/1097842049899.mp3",
+        "topics": [
+          "Semiconductors & AI",
+          "Tech & Business"
+        ]
+      },
+      {
+        "id": "roundtable-china-ep-1-2766732",
+        "podcastId": "roundtable-china",
+        "podcastTitle": "Roundtable China",
+        "title": "China's stacked ocean economy",
+        "description": "China is drafting rules that would let wind farms, fish pens, and power lines share the same stretch of ocean, layered like floors in a building. The goal is to end turf wars between industries that currently compete for sea space. Whether this ap...",
+        "publishDate": "2026-12-21",
+        "duration": 1472,
+        "audioUrl": "https://dts.podtrac.com/redirect.mp3/radio-res.cgtn.com/ueditor/audio/2612/1097841998706.mp3",
+        "topics": [
+          "Semiconductors & AI",
+          "Economic Reform",
+          "Tech & Business",
+          "Culture & Society"
+        ]
+      },
+      {
         "id": "roundtable-china-ep-1-2766720",
         "podcastId": "roundtable-china",
         "podcastTitle": "Roundtable China",
@@ -105617,7 +105681,7 @@
         "description": "Across major Chinese cities, underused office towers are getting a bold second life as budget-friendly apartments. The trend promises to ease steep urban rents and fill empty commercial floors at the same time, though re-engineering workspaces int...",
         "publishDate": "2026-11-27",
         "duration": 2035,
-        "audioUrl": "https://dts.podtrac.com/redirect.mp3/radio-res.cgtn.com/ueditor/audio/2611/1095682360867.mp3",
+        "audioUrl": "https://dts.podtrac.com/redirect.mp3/radio-res.cgtn.com/ueditor/audio/2612/1097921109750.mp3",
         "topics": [
           "Dynastic History",
           "Feminism & Arts",
@@ -116316,6 +116380,71 @@
       "Culture & Society"
     ],
     "episodes": [
+      {
+        "id": "china-in-depth-ep-1021cr",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "Could the US Export More Chips to China?",
+        "description": "",
+        "publishDate": "2026-12-21",
+        "duration": 3819,
+        "audioUrl": "https://podcasts.captivate.fm/media/5f0c344f-5543-4e43-8ada-c6ecbec3549c/Could-the-US-Export-More-Chips-to-China-esv2-50p-bg-10p-music-7.mp3",
+        "topics": [
+          "Semiconductors & AI"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-1021s4009",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "S.4009 Puts America—and Its Values—First",
+        "description": "",
+        "publishDate": "2026-12-21",
+        "duration": 271,
+        "audioUrl": "https://mp3mp4pdf.net/mgz/s.4009.mp3",
+        "topics": [
+          "Culture & Society"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-1021sign",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "Signing Organ Harvesting Bill Would Prove America’s Hero Status",
+        "description": "",
+        "publishDate": "2026-12-21",
+        "duration": 271,
+        "audioUrl": "https://mp3mp4pdf.net/mgz/signing.mp3",
+        "topics": [
+          "Culture & Society"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-1021cw",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "Christmas With Chinese Characteristics: Crying in a BMW, and What It Means to Be Rich",
+        "description": "",
+        "publishDate": "2026-12-21",
+        "duration": 821,
+        "audioUrl": "https://podcasts.captivate.fm/media/053b3b84-8fce-47c2-b960-a7c6e4e72b6a/04-CW-ep92-converted.mp3",
+        "topics": [
+          "Culture & Society"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-ljg125",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "Chapter 125: A Severed Head Entangles Master and Servant in a Lawsuit; A Dream Encounter with the Magistrate Helps Save a Cousin",
+        "description": "",
+        "publishDate": "2026-12-21",
+        "duration": 1622,
+        "audioUrl": "https://d11uxv8pa79pab.cloudfront.net/ljg125.mp3",
+        "topics": [
+          "Dynastic History"
+        ]
+      },
       {
         "id": "china-in-depth-ep-1220atl",
         "podcastId": "china-in-depth",
@@ -150287,21 +150416,6 @@
         "audioUrl": "https://vod.brightchat.com/assets/2025/1022/6ad629c8-4547-4faa-bf8b-152b40a4d363/audio.mp3?length=4815648&duration=401",
         "topics": [
           "Geopolitics & Politics"
-        ]
-      },
-      {
-        "id": "china-in-depth-ep-1021cr",
-        "podcastId": "china-in-depth",
-        "podcastTitle": "China in Depth",
-        "title": "Xi Jinping Is Losing Power Over the Chinese Communist Party",
-        "description": "",
-        "publishDate": "2025-10-21",
-        "duration": 3177,
-        "audioUrl": "https://podcasts.captivate.fm/media/b6ca7bbe-a704-4830-976c-62897ec38998/Xi-Jinping-Is-Losing-Power-Over-the-Chinese-Communist-Party.mp3",
-        "topics": [
-          "Feminism & Arts",
-          "Geopolitics & Politics",
-          "Culture & Society"
         ]
       },
       {
