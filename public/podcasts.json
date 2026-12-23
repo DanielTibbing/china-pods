@@ -16,6 +16,19 @@
     ],
     "episodes": [
       {
+        "id": "sinica-ep-https---www-sinicapodcast-com-p-trivium-china-podcast-xi-jin",
+        "podcastId": "sinica",
+        "podcastTitle": "The Sinica Podcast",
+        "title": "Trivium China Podcast | Xi Jinping Won the G20 by Staying Quiet\n",
+        "description": "Listen now (59 mins) | Xi Jinping spent the G20 in Miami keeping his head down, steering clear of sensitive issues, and letting others take the spotlight.",
+        "publishDate": "2026-12-22",
+        "duration": 1800,
+        "audioUrl": "https://api.substack.com/feed/podcast/230528133/99133d9175924f4f15a276a38f8a5f7e.mp3",
+        "topics": [
+          "Geopolitics & Politics"
+        ]
+      },
+      {
         "id": "sinica-ep-https---www-sinicapodcast-com-p-china-in-2027-the-more-inter",
         "podcastId": "sinica",
         "podcastTitle": "The Sinica Podcast",
@@ -14223,6 +14236,23 @@
       "Geopolitics & Politics"
     ],
     "episodes": [
+      {
+        "id": "chinatalk-ep-c62d424c-fbde-11f1-9e63-4f305782d224",
+        "podcastId": "chinatalk",
+        "podcastTitle": "ChinaTalk",
+        "title": "WarTalk: Russia's Stalled War and the Year Ahead with Michael Kofman",
+        "description": "Ukraine just had its best year on the battlefield since 2023. So why is the situation behind the front getting worse? Michael Kofman, back from his latest trip to Ukraine, joins WarTalk regulars Jordan Schneider, Justin McIntosh, Bryan Clark, and ...",
+        "publishDate": "2026-12-22",
+        "duration": 5374,
+        "audioUrl": "https://pscrb.fm/rss/p/traffic.megaphone.fm/CHTAL2998838657.mp3",
+        "topics": [
+          "Semiconductors & AI",
+          "Feminism & Arts",
+          "Geopolitics & Politics",
+          "Tech & Business",
+          "Culture & Society"
+        ]
+      },
       {
         "id": "chinatalk-ep-bf960f1c-f8ce-11f1-b7e1-532c7acec546",
         "podcastId": "chinatalk",
@@ -39788,6 +39818,24 @@
       "Geopolitics & Politics"
     ],
     "episodes": [
+      {
+        "id": "merics-ep-buzzsprout-20305959",
+        "podcastId": "merics",
+        "podcastTitle": "MERICS China Podcast",
+        "title": " China&#39;s clean-tech ambitions, with Johanna Krebs",
+        "description": "China is occupying an ever-bigger role in clean technologies like electric vehicles, solar and wind energy and green-fuels thanks to policies that were implemented in the last two to three decades. In this episode, Johannes Heller-John is joined b...",
+        "publishDate": "2026-12-22",
+        "duration": 1493,
+        "audioUrl": "https://www.buzzsprout.com/1825833/episodes/20305959-china-s-clean-tech-ambitions-with-johanna-krebs.mp3",
+        "topics": [
+          "Semiconductors & AI",
+          "Dynastic History",
+          "Daily Life",
+          "Feminism & Arts",
+          "Tech & Business",
+          "Culture & Society"
+        ]
+      },
       {
         "id": "merics-ep-buzzsprout-20294039",
         "podcastId": "merics",
@@ -94629,6 +94677,23 @@
     ],
     "episodes": [
       {
+        "id": "made-in-china-de-ep-buzzsprout-20303346",
+        "podcastId": "made-in-china-de",
+        "podcastTitle": "Made in China (German)",
+        "title": "#241 – 80% of the World’s Batteries Come From China: The Race to Recycle Them – with Leon Vin Sen (Managing Director, Equalithium Holdings)",
+        "description": "Around 80% of the world’s batteries come from China. But what happens to them at the end of their life, and who will recover the lithium, nickel and cobalt inside?In this episode, recorded at the Asia-Pacific Conference of German Business (APK) in...",
+        "publishDate": "2026-12-22",
+        "duration": 1820,
+        "audioUrl": "https://www.buzzsprout.com/1869386/episodes/20303346-241-80-of-the-world-s-batteries-come-from-china-the-race-to-recycle-them-with-leon-vin-sen-managing-director-equalithium-holdings.mp3",
+        "topics": [
+          "Semiconductors & AI",
+          "Feminism & Arts",
+          "Economic Reform",
+          "Tech & Business",
+          "Culture & Society"
+        ]
+      },
+      {
         "id": "made-in-china-de-ep-buzzsprout-20277620",
         "podcastId": "made-in-china-de",
         "podcastTitle": "Made in China (German)",
@@ -105192,6 +105257,36 @@
     ],
     "episodes": [
       {
+        "id": "roundtable-china-ep-1-2766747",
+        "podcastId": "roundtable-china",
+        "podcastTitle": "Roundtable China",
+        "title": "Birdwatching's young wave",
+        "description": "Winter is a prime season for birdwatching in China, as migratory birds flock to lakes, wetlands, rivers and urban parks across the country. Once seen as a pastime for older people and professional photographers, the hobby is now drawing in a young...",
+        "publishDate": "2026-12-22",
+        "duration": 1655,
+        "audioUrl": "https://dts.podtrac.com/redirect.mp3/radio-res.cgtn.com/ueditor/audio/2612/1097994095454.mp3",
+        "topics": [
+          "Dynastic History",
+          "Culture & Society"
+        ]
+      },
+      {
+        "id": "roundtable-china-ep-1-2766744",
+        "podcastId": "roundtable-china",
+        "podcastTitle": "Roundtable China",
+        "title": "The world's biggest ice park just got bigger and smarter",
+        "description": "Harbin Ice-Snow World returns bigger than ever, with a record-breaking wonderland of more than 1,000 ice and snow sculptures. Beyond the ice, Harbin is upgrading transport, payment options and multilingual services for international visitors. What...",
+        "publishDate": "2026-12-22",
+        "duration": 1506,
+        "audioUrl": "https://dts.podtrac.com/redirect.mp3/radio-res.cgtn.com/ueditor/audio/2612/1097929453909.mp3",
+        "topics": [
+          "Dynastic History",
+          "Daily Life",
+          "Feminism & Arts",
+          "Culture & Society"
+        ]
+      },
+      {
         "id": "roundtable-china-ep-1-2766735",
         "podcastId": "roundtable-china",
         "podcastTitle": "Roundtable China",
@@ -115626,6 +115721,24 @@
       "Geopolitics & Politics"
     ],
     "episodes": [
+      {
+        "id": "wire-china-ep-buzzsprout-20308483",
+        "podcastId": "wire-china",
+        "podcastTitle": "The Wire China Podcast",
+        "title": "The Middleman and the Lutnick Hearing",
+        "description": "As Commerce Secretary Howard Lutnick defended his department's enforcement of chip control policies before the Senate last week, he did not mention how the U.S. subsidiary of a sanctioned Chinese company was able to buy billions of dollars worth o...",
+        "publishDate": "2026-12-22",
+        "duration": 800,
+        "audioUrl": "https://www.buzzsprout.com/2591600/episodes/20308483-the-middleman-and-the-lutnick-hearing.mp3",
+        "topics": [
+          "US-China Relations",
+          "Semiconductors & AI",
+          "Feminism & Arts",
+          "Economic Reform",
+          "Tech & Business",
+          "Culture & Society"
+        ]
+      },
       {
         "id": "wire-china-ep-buzzsprout-20273362",
         "podcastId": "wire-china",
