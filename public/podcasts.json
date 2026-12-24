@@ -6593,6 +6593,24 @@
     ],
     "episodes": [
       {
+        "id": "chp-ep-b59e456c-e3b9-4eac-9b40-153c19e5006e",
+        "podcastId": "chp",
+        "podcastTitle": "The China History Podcast",
+        "title": "A Concise History of China-Pangu to Puyi - Part 18",
+        "description": "The Qing’s cultural achievements remain dazzling, but Jiaqing and Daoguang have a growing list of troubles. We meet the formidable pirate queen Zheng Yi Sao, follow an uprising into the Forbidden City, and watch another British embassy leave empty...",
+        "publishDate": "2026-12-23",
+        "duration": 7176,
+        "audioUrl": "https://episodes.captivate.fm/episode/b59e456c-e3b9-4eac-9b40-153c19e5006e.mp3",
+        "topics": [
+          "Semiconductors & AI",
+          "Dynastic History",
+          "Daily Life",
+          "Feminism & Arts",
+          "History",
+          "Culture & Society"
+        ]
+      },
+      {
         "id": "chp-ep-426c5b50-6b56-44d8-a31e-89bcfbc60bc6",
         "podcastId": "chp",
         "podcastTitle": "The China History Podcast",
@@ -105257,6 +105275,50 @@
     ],
     "episodes": [
       {
+        "id": "roundtable-china-ep-1-2766720",
+        "podcastId": "roundtable-china",
+        "podcastTitle": "Roundtable China",
+        "title": "The paradox of China's aviation boom",
+        "description": "Some Chinese cities are pouring money into major airports, with some cities even planning second or third hubs. Meanwhile, smaller regional airports are cancelling routes, pausing flights for whole seasons, and surviving on subsidies. If demand do...",
+        "publishDate": "2026-12-23",
+        "duration": 2180,
+        "audioUrl": "https://dts.podtrac.com/redirect.mp3/radio-res.cgtn.com/ueditor/audio/2612/1097576174134.mp3",
+        "topics": [
+          "Semiconductors & AI",
+          "Dynastic History"
+        ]
+      },
+      {
+        "id": "roundtable-china-ep-1-02766757",
+        "podcastId": "roundtable-china",
+        "podcastTitle": "Roundtable China",
+        "title": "IN VIDEO: The paradox of China's aviation boom",
+        "description": "China is pouring money into enormous airports, with some cities even planning second or third hubs. At the same time, smaller regional airports are cancelling routes, pausing flights for whole seasons, and surviving on subsidies. If demand doesn't...",
+        "publishDate": "2026-12-23",
+        "duration": 2223,
+        "audioUrl": "https://dts.podtrac.com/redirect.mp4/radio-res.cgtn.com/ueditor/audio/2612/1098023445892.mp4",
+        "topics": [
+          "Semiconductors & AI",
+          "Dynastic History"
+        ]
+      },
+      {
+        "id": "roundtable-china-ep-1-02766756",
+        "podcastId": "roundtable-china",
+        "podcastTitle": "Roundtable China",
+        "title": "IN VIDEO: Will AI make interns a thing of the past? ",
+        "description": "A major Chinese e-commerce platform has reportedly given AI \"workers\" their own performance ratings, and some are beating human interns. As machines absorb the routine tasks that used to train newcomers, young people face a more difficult path to ...",
+        "publishDate": "2026-12-23",
+        "duration": 1744,
+        "audioUrl": "https://dts.podtrac.com/redirect.mp4/radio-res.cgtn.com/ueditor/audio/2612/1098018835072.mp4",
+        "topics": [
+          "Semiconductors & AI",
+          "Dynastic History",
+          "Tech & Business",
+          "Culture & Society"
+        ]
+      },
+      {
         "id": "roundtable-china-ep-1-2766747",
         "podcastId": "roundtable-china",
         "podcastTitle": "Roundtable China",
@@ -105314,20 +105376,6 @@
           "Economic Reform",
           "Tech & Business",
           "Culture & Society"
-        ]
-      },
-      {
-        "id": "roundtable-china-ep-1-2766720",
-        "podcastId": "roundtable-china",
-        "podcastTitle": "Roundtable China",
-        "title": "The paradox of China's aviation boom",
-        "description": "Some Chinese cities are pouring money into major airports, with some cities even planning second or third hubs. Meanwhile, smaller regional airports are cancelling routes, pausing flights for whole seasons, and surviving on subsidies. If demand do...",
-        "publishDate": "2026-12-18",
-        "duration": 2180,
-        "audioUrl": "https://dts.podtrac.com/redirect.mp3/radio-res.cgtn.com/ueditor/audio/2612/1097576174134.mp3",
-        "topics": [
-          "Semiconductors & AI",
-          "Dynastic History"
         ]
       },
       {
