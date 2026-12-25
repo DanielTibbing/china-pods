@@ -105275,17 +105275,31 @@
     ],
     "episodes": [
       {
-        "id": "roundtable-china-ep-1-2766720",
+        "id": "roundtable-china-ep-1-2766773",
         "podcastId": "roundtable-china",
         "podcastTitle": "Roundtable China",
-        "title": "The paradox of China's aviation boom",
-        "description": "Some Chinese cities are pouring money into major airports, with some cities even planning second or third hubs. Meanwhile, smaller regional airports are cancelling routes, pausing flights for whole seasons, and surviving on subsidies. If demand do...",
-        "publishDate": "2026-12-23",
-        "duration": 2180,
-        "audioUrl": "https://dts.podtrac.com/redirect.mp3/radio-res.cgtn.com/ueditor/audio/2612/1097576174134.mp3",
+        "title": "Are you obsessed with your blood sugar?",
+        "description": "A milk tea. A bowl of rice. A sleepless night. What if each one left a clue about your health? Young people are now wearing tiny arm sensors that read blood sugar all day and night, turning everyday habits into data. Some find freedom in the numbe...",
+        "publishDate": "2026-12-24",
+        "duration": 1377,
+        "audioUrl": "https://dts.podtrac.com/redirect.mp3/radio-res.cgtn.com/ueditor/audio/2612/1098104096078.mp3",
+        "topics": [
+          "Culture & Society"
+        ]
+      },
+      {
+        "id": "roundtable-china-ep-1-2766770",
+        "podcastId": "roundtable-china",
+        "podcastTitle": "Roundtable China",
+        "title": "Turning down the city's noise",
+        "description": "City life has a soundtrack: traffic, construction, people going about their day. But when sounds land in the wrong place or at the wrong time, they become noise. In China, complaints are climbing. Late-night construction and noisy neighbors are fa...",
+        "publishDate": "2026-12-24",
+        "duration": 1778,
+        "audioUrl": "https://dts.podtrac.com/redirect.mp3/radio-res.cgtn.com/ueditor/audio/2612/1098104031200.mp3",
         "topics": [
           "Semiconductors & AI",
-          "Dynastic History"
+          "Daily Life",
+          "Culture & Society"
         ]
       },
       {
@@ -105376,6 +105390,20 @@
           "Economic Reform",
           "Tech & Business",
           "Culture & Society"
+        ]
+      },
+      {
+        "id": "roundtable-china-ep-1-2766720",
+        "podcastId": "roundtable-china",
+        "podcastTitle": "Roundtable China",
+        "title": "The paradox of China's aviation boom",
+        "description": "Some Chinese cities are pouring money into major airports, with some cities even planning second or third hubs. Meanwhile, smaller regional airports are cancelling routes, pausing flights for whole seasons, and surviving on subsidies. If demand do...",
+        "publishDate": "2026-12-18",
+        "duration": 2180,
+        "audioUrl": "https://dts.podtrac.com/redirect.mp3/radio-res.cgtn.com/ueditor/audio/2612/1097576174134.mp3",
+        "topics": [
+          "Semiconductors & AI",
+          "Dynastic History"
         ]
       },
       {
@@ -116541,6 +116569,260 @@
       "Culture & Society"
     ],
     "episodes": [
+      {
+        "id": "china-in-depth-ep-1224bj1",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "Beijing Seems to Have Overplayed Its Hand",
+        "description": "",
+        "publishDate": "2026-12-24",
+        "duration": 231,
+        "audioUrl": "https://vod.brightchat.com/assets/2026/1223/589a94e8-1fd5-44b8-999e-902132dad413/audio.mp3?length=2799019&duration=231",
+        "topics": [
+          "Dynastic History",
+          "Daily Life"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-1224bj",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "Green Rhetoric, Black Coal: What Beijing’s Climate Complaint Leaves Out",
+        "description": "",
+        "publishDate": "2026-12-24",
+        "duration": 535,
+        "audioUrl": "https://vod.brightchat.com/assets/2026/1223/e5270402-866e-4e5e-918f-ae88d49401e5/audio.mp3?length=6444813&duration=535",
+        "topics": [
+          "Semiconductors & AI",
+          "Daily Life"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-1224jp",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "Fallout–Japan Going Nuclear to Counter China’s Military Build Up?",
+        "description": "",
+        "publishDate": "2026-12-24",
+        "duration": 386,
+        "audioUrl": "https://vod.brightchat.com/assets/2026/1223/172f42e6-2ac0-4a83-ae87-b30fb916458f/audio.mp3?length=4655757&duration=386",
+        "topics": [
+          "Geopolitics & Politics"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-1224trn",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "China Behind ‘Great Transshipment Scam’ Costing Billions of Dollars, White House Says",
+        "description": "",
+        "publishDate": "2026-12-24",
+        "duration": 267,
+        "audioUrl": "https://vod.brightchat.com/assets/2026/0813/c604c1ab-5262-4a0e-a9e7-eedeece4a9c6/audio.mp3?length=3223829&duration=267",
+        "topics": [
+          "Culture & Society"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-1224scm",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "How China-Linked Scam Marketplaces Became a Global Security Risk",
+        "description": "",
+        "publishDate": "2026-12-24",
+        "duration": 415,
+        "audioUrl": "https://vod.brightchat.com/assets/2026/1223/f30ab5f0-614e-41c1-8794-be60350f3d68/audio.mp3?length=5010285&duration=415",
+        "topics": [
+          "Economic Reform",
+          "Tech & Business"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-1224ccp",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "What 9 Days in December Revealed About America’s CCP Problem",
+        "description": "",
+        "publishDate": "2026-12-24",
+        "duration": 590,
+        "audioUrl": "https://vod.brightchat.com/assets/2026/1223/f7873b8c-8bc7-4fd5-b7c4-b2a1812c294f/audio.mp3?length=7103469&duration=590",
+        "topics": [
+          "Geopolitics & Politics"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-1224gam",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "China’s Latest Space Breakthroughs: Game Changers?",
+        "description": "",
+        "publishDate": "2026-12-24",
+        "duration": 453,
+        "audioUrl": "https://vod.brightchat.com/assets/2026/1223/03bf4260-060a-4798-b97d-5f102cd690ca/audio.mp3?length=5467923&duration=453",
+        "topics": [
+          "Dynastic History"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-ljg128",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "Chapter 128: Constables Courageously Pursue Criminals; Li Wenlong Innocently Falls into a Trap",
+        "description": "",
+        "publishDate": "2026-12-24",
+        "duration": 2029,
+        "audioUrl": "https://d11uxv8pa79pab.cloudfront.net/ljg128.mp3",
+        "topics": [
+          "Culture & Society"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-1223mh",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "Falun Dafa News from Around the World – December 23, 2026 ",
+        "description": "",
+        "publishDate": "2026-12-23",
+        "duration": 1300,
+        "audioUrl": "https://en.minghui.org/u/files/podcasts/emh-podcast/EMHPodcast_2262-News.mp3",
+        "topics": [
+          "Culture & Society"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-1223mers",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "China Reports 3 MERS Cases, 1 Death to WHO, but Key Info Missing",
+        "description": "",
+        "publishDate": "2026-12-23",
+        "duration": 450,
+        "audioUrl": "https://vod.brightchat.com/assets/2026/1223/9eea8723-a2b0-421f-a9d1-d8570d9656d3/audio.mp3?length=5424715&duration=450",
+        "topics": [
+          "Culture & Society"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-12234009",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "Evangelicals Applaud Anti-Organ Harvesting Act, Urge Trump to Sign It Into Law",
+        "description": "",
+        "publishDate": "2026-12-23",
+        "duration": 463,
+        "audioUrl": "https://vod.brightchat.com/assets/2026/1223/c1046dba-1ff0-4757-b5f4-fb038c469cb2/audio.mp3?length=5579660&duration=463",
+        "topics": [
+          "US-China Relations"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-1223chp",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "Trump Undecided on AI Chip Export Control Bill Passed by Congress",
+        "description": "",
+        "publishDate": "2026-12-23",
+        "duration": 252,
+        "audioUrl": "https://vod.brightchat.com/assets/2026/1223/ef1d4a23-a3e7-4546-b3b0-8d572e173823/audio.mp3?length=3047859&duration=252",
+        "topics": [
+          "US-China Relations",
+          "Semiconductors & AI"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-ljg127",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "Chapter 127: Wondrous Magic Playfully Assists Righteous Men; Chilling Words Alarm a Criminal during a Private Conversation",
+        "description": "",
+        "publishDate": "2026-12-23",
+        "duration": 2312,
+        "audioUrl": "https://d11uxv8pa79pab.cloudfront.net/ljg127.mp3",
+        "topics": [
+          "Culture & Society"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-1222nsd",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "A New ‘Silk Road’ Could Extend Beijing’s Influence",
+        "description": "",
+        "publishDate": "2026-12-22",
+        "duration": 286,
+        "audioUrl": "https://vod.brightchat.com/assets/2026/1222/ddb4271e-36e6-4dbb-bfdf-42d5c0e59e85/audio.mp3?length=3453939&duration=286",
+        "topics": [
+          "Daily Life",
+          "Ancient Trade Routes"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-1222book",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "New Book Shines a Spotlight on Foreign Citizens Targeted by China’s Feared RSDL Disappearance System",
+        "description": "",
+        "publishDate": "2026-12-22",
+        "duration": 388,
+        "audioUrl": "https://vod.brightchat.com/assets/2026/1222/892747f2-74b8-4b45-9621-7315adbe323c/audio.mp3?length=4680813&duration=388",
+        "topics": [
+          "Culture & Society"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-1222rem",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "Viridis Shuns China, Targets US and Europe for Brazil Rare Earth Project",
+        "description": "",
+        "publishDate": "2026-12-22",
+        "duration": 202,
+        "audioUrl": "https://vod.brightchat.com/assets/2026/0530/2ffb2a44-b919-4ffa-a191-cb71bd9444cd/audio.mp3?length=2433600&duration=202",
+        "topics": [
+          "Feminism & Arts",
+          "Culture & Society"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-1222bzl",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "Brazil Borrows $674 Million in China as Trump Moves to Curb Beijing’s Influence in the Americas",
+        "description": "",
+        "publishDate": "2026-12-22",
+        "duration": 333,
+        "audioUrl": "https://vod.brightchat.com/assets/2026/1222/6cf74de1-0671-4604-b842-22a237b3ccf3/audio.mp3?length=4018988&duration=333",
+        "topics": [
+          "US-China Relations",
+          "Daily Life"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-1222bll",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "New Bill Seeks to Restrict China’s Access to Advanced US Chips: What to Know",
+        "description": "",
+        "publishDate": "2026-12-22",
+        "duration": 271,
+        "audioUrl": "https://vod.brightchat.com/assets/2026/1221/0c86cc5c-d631-4bef-a361-ddacd24ecd2a/audio.mp3?length=3276812&duration=271",
+        "topics": [
+          "Semiconductors & AI"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-ljg126",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "Chapter 126: Official Orders Call for Duan Shanfeng’s Arrest; Friends Gather to Devise a Plan at Qingfeng Tower",
+        "description": "",
+        "publishDate": "2026-12-22",
+        "duration": 2922,
+        "audioUrl": "https://d11uxv8pa79pab.cloudfront.net/ljg126.mp3",
+        "topics": [
+          "Dynastic History"
+        ]
+      },
       {
         "id": "china-in-depth-ep-1021cr",
         "podcastId": "china-in-depth",
