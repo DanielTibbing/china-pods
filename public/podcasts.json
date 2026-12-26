@@ -14255,6 +14255,25 @@
     ],
     "episodes": [
       {
+        "id": "chinatalk-ep-5706a436-dd9c-11f1-b762-8bcc0a94bb68",
+        "podcastId": "chinatalk",
+        "podcastTitle": "ChinaTalk",
+        "title": "Tibet",
+        "description": "Tibet. What is it, why should you care, and what has happened there over the past 125 years? To discuss, we have the legendary Robbie Barnett, currently at SOAS in London, who founded the Modern Tibetan Studies Program at Columbia. Before that, he...",
+        "publishDate": "2026-12-26",
+        "duration": 3899,
+        "audioUrl": "https://pscrb.fm/rss/p/traffic.megaphone.fm/CHTAL9331258965.mp3",
+        "topics": [
+          "Semiconductors & AI",
+          "Dynastic History",
+          "Daily Life",
+          "Feminism & Arts",
+          "History",
+          "Geopolitics & Politics",
+          "Culture & Society"
+        ]
+      },
+      {
         "id": "chinatalk-ep-c62d424c-fbde-11f1-9e63-4f305782d224",
         "podcastId": "chinatalk",
         "podcastTitle": "ChinaTalk",
@@ -105275,6 +105294,36 @@
     ],
     "episodes": [
       {
+        "id": "roundtable-china-ep-1-02766782",
+        "podcastId": "roundtable-china",
+        "podcastTitle": "Roundtable China",
+        "title": "IN VIDEO: Smart homes, smarter settings",
+        "description": "A house that dims the lights, warms the room and cleans the floor before you ask sounds like the future we were promised. Instead, smart homes have left many of us juggling glitchy gadgets and settings nobody understands. So where does genuinely c...",
+        "publishDate": "2026-12-25",
+        "duration": 2111,
+        "audioUrl": "https://dts.podtrac.com/redirect.mp4/radio-res.cgtn.com/ueditor/audio/2612/1098189443816.mp4",
+        "topics": [
+          "Dynastic History",
+          "Feminism & Arts",
+          "Culture & Society"
+        ]
+      },
+      {
+        "id": "roundtable-china-ep-1-2766764",
+        "podcastId": "roundtable-china",
+        "podcastTitle": "Roundtable China",
+        "title": "Smart homes, smarter settings",
+        "description": "A house that dims the lights, warms the room and cleans the floor before you ask sounds like the future we were promised. Instead, smart homes have left many of us juggling glitchy gadgets and settings nobody understands. So where does genuinely c...",
+        "publishDate": "2026-12-25",
+        "duration": 1932,
+        "audioUrl": "https://dts.podtrac.com/redirect.mp3/radio-res.cgtn.com/ueditor/audio/2612/1098099812083.mp3",
+        "topics": [
+          "Dynastic History",
+          "Feminism & Arts",
+          "Culture & Society"
+        ]
+      },
+      {
         "id": "roundtable-china-ep-1-2766773",
         "podcastId": "roundtable-china",
         "podcastTitle": "Roundtable China",
@@ -116569,6 +116618,99 @@
       "Culture & Society"
     ],
     "episodes": [
+      {
+        "id": "china-in-depth-ep-1225cr",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "Intelligence on Foreign Interference Covered Up?",
+        "description": "",
+        "publishDate": "2026-12-25",
+        "duration": 4303,
+        "audioUrl": "https://podcasts.captivate.fm/media/01140ab2-4701-4b73-ad41-0f6100b02191/Intelligence-on-Foreign-Interference-Covered-Up-esv2-50p-bg-10p.mp3",
+        "topics": [
+          "Culture & Society"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-1225atl",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "Eric Metaxas on Truth, Faith, and the Fight Against Totalitarianism",
+        "description": "",
+        "publishDate": "2026-12-25",
+        "duration": 1993,
+        "audioUrl": "https://podcasts.captivate.fm/media/f0176473-9ba6-4878-b416-d0718ef9532b/Jace-Yarbrough-full-podcast-converted.mp3",
+        "topics": [
+          "Semiconductors & AI"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-1225grd",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "Trump Admin Moves to Shield US Power Grid From Foreign Sabotage, Cyberattacks",
+        "description": "",
+        "publishDate": "2026-12-25",
+        "duration": 293,
+        "audioUrl": "https://vod.brightchat.com/assets/2026/1224/185da212-b3d3-4e9f-a95f-9bdd5442d9c3/audio.mp3?length=3548115&duration=293",
+        "topics": [
+          "US-China Relations",
+          "Semiconductors & AI"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-1225bll",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "Trump Says He'll Sign Bill Restricting Export of Advanced Chips to China",
+        "description": "",
+        "publishDate": "2026-12-25",
+        "duration": 246,
+        "audioUrl": "https://vod.brightchat.com/assets/2026/1224/18d87f3f-9074-43db-98e0-31e82207d7ec/audio.mp3?length=2973261&duration=246",
+        "topics": [
+          "US-China Relations",
+          "Semiconductors & AI"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-1225d3",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "Lawmaker Urges Ban on China-Made 3D Printers at US Labs Left Out of Pentagon Restrictions",
+        "description": "",
+        "publishDate": "2026-12-25",
+        "duration": 311,
+        "audioUrl": "https://vod.brightchat.com/assets/2026/1224/fea17f90-b0fa-41f7-a24f-06a1d985ee4e/audio.mp3?length=3753451&duration=311",
+        "topics": [
+          "Culture & Society"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-1225gar",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "China Names New Beijing Garrison Commander, Renewing Questions About Missing General",
+        "description": "",
+        "publishDate": "2026-12-25",
+        "duration": 403,
+        "audioUrl": "https://vod.brightchat.com/assets/2026/1225/369fb4e3-6d47-47f4-8cdf-e0a2b37a6ab9/audio.mp3?length=4864274&duration=403",
+        "topics": [
+          "Daily Life"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-ljg129",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "Chapter 129: A Written Note Prompts a Resolve to Repudiate a Wife; Jigong Saves a Virtuous Woman",
+        "description": "",
+        "publishDate": "2026-12-25",
+        "duration": 3091,
+        "audioUrl": "https://d11uxv8pa79pab.cloudfront.net/ljg129.mp3",
+        "topics": [
+          "Culture & Society"
+        ]
+      },
       {
         "id": "china-in-depth-ep-1224bj1",
         "podcastId": "china-in-depth",
