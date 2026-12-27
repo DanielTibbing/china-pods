@@ -116619,6 +116619,32 @@
     ],
     "episodes": [
       {
+        "id": "china-in-depth-ep-https---mp3mp4pdf-net-mgz-stcs006-mp3",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": " Story 6: Growing a Pear Tree",
+        "description": "Masterpiece Podcasts: Collection of Chinese Classic Novels",
+        "publishDate": "2026-12-26",
+        "duration": 1033,
+        "audioUrl": "https://mp3mp4pdf.net/mgz/stcs006.mp3",
+        "topics": [
+          "Feminism & Arts"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-cjb006",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "VOLUME ONE 6. The Bundle\n",
+        "description": "",
+        "publishDate": "2026-12-26",
+        "duration": 3019,
+        "audioUrl": "https://d11uxv8pa79pab.cloudfront.net/cjb006.mp3",
+        "topics": [
+          "Culture & Society"
+        ]
+      },
+      {
         "id": "china-in-depth-ep-1225cr",
         "podcastId": "china-in-depth",
         "podcastTitle": "China in Depth",
