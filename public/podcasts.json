@@ -16,6 +16,33 @@
     ],
     "episodes": [
       {
+        "id": "sinica-ep-https---www-sinicapodcast-com-p-china-2026-how-far-chinas-ec",
+        "podcastId": "sinica",
+        "podcastTitle": "The Sinica Podcast",
+        "title": "China 2026: How Far China’s Economic Policy Really Reached",
+        "description": "From a South African customer&#8217;s purchasing decisions to Germany&#8217;s Allg&#228;u region. Six observations from 2026 and seven questions that belong on the agenda in early 2027.",
+        "publishDate": "2026-12-27",
+        "duration": 1800,
+        "audioUrl": "https://substack-post-media.s3.amazonaws.com/public/images/971ba888-6ea7-4f76-9fe8-87ad27633f1c_1200x1200.jpeg",
+        "topics": [
+          "Economic Reform",
+          "Tech & Business"
+        ]
+      },
+      {
+        "id": "sinica-ep-https---www-sinicapodcast-com-p-kill-line-phrase-of-the-year",
+        "podcastId": "sinica",
+        "podcastTitle": "The Sinica Podcast",
+        "title": "\"Kill line\" — Phrase of the Year",
+        "description": "Our top phrase of 2026!",
+        "publishDate": "2026-12-27",
+        "duration": 1800,
+        "audioUrl": "https://substackcdn.com/image/fetch/$s_!k78c!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fca35cf92-bbf8-4af3-825a-33eb4ae33944_2000x1200.jpeg",
+        "topics": [
+          "Geopolitics & Politics"
+        ]
+      },
+      {
         "id": "sinica-ep-https---www-sinicapodcast-com-p-trivium-china-podcast-xi-jin",
         "podcastId": "sinica",
         "podcastTitle": "The Sinica Podcast",
@@ -133,6 +160,21 @@
         "audioUrl": "https://substack-post-media.s3.amazonaws.com/public/images/d39887be-ff13-406f-b128-b65f1ae24553_2000x2000.png",
         "topics": [
           "Semiconductors & AI"
+        ]
+      },
+      {
+        "id": "sinica-ep-https---www-sinicapodcast-com-p-trivium-china-podcast-beijin",
+        "podcastId": "sinica",
+        "podcastTitle": "The Sinica Podcast",
+        "title": "Trivium China Podcast | Beijing on 2027: Stabilize, Don’t Stimulate\n ",
+        "description": "Listen now (29 mins) | On December 10, China&#8217;s leaders wrapped up the Central Economic Work Conference (CEWC), an annual meeting of China&#8217;s top economic policymakers.",
+        "publishDate": "2026-12-15",
+        "duration": 1800,
+        "audioUrl": "https://api.substack.com/feed/podcast/229467360/50968d5a8fc3cb20b5cfd85641dd082f.mp3",
+        "topics": [
+          "Daily Life",
+          "Economic Reform",
+          "Tech & Business"
         ]
       },
       {
@@ -256,19 +298,6 @@
         "audioUrl": "https://substackcdn.com/image/fetch/$s_!bLIP!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3298e957-fb71-4681-8849-6c3a57be17bb_2000x1200.jpeg",
         "topics": [
           "Geopolitics & Politics"
-        ]
-      },
-      {
-        "id": "sinica-ep-https---www-sinicapodcast-com-p-trivium-china-podcast-beijin",
-        "podcastId": "sinica",
-        "podcastTitle": "The Sinica Podcast",
-        "title": "Trivium China Podcast | Beijing’s Stock Rescue Risks Underdelivering",
-        "description": "Listen now (34 mins) | Chinese stocks peaked in late June at their highest level since 2021, and have slid ever since.",
-        "publishDate": "2026-12-05",
-        "duration": 1800,
-        "audioUrl": "https://api.substack.com/feed/podcast/227923304/3a50aae32e4bd922ece1d9bcf6241c20.mp3",
-        "topics": [
-          "Daily Life"
         ]
       },
       {
@@ -46801,6 +46830,22 @@
       "Culture & Society"
     ],
     "episodes": [
+      {
+        "id": "sr-kina-ep-rss-sr-se-pod-eid-2898610",
+        "podcastId": "sr-kina",
+        "podcastTitle": "Radiokorrespondenterna Kina",
+        "title": "Kraschen som blottade Kinas säkerhetshål",
+        "description": "Ett mindre flygplan kraschar in i Pekings högsta skyskrapa. Händelsen i somras väcker frågor om statens säkerhetssystem och vad som rör sig under ytan i Kina. Lyssna på alla avsnitt i Sveriges Radios app. Moa Kärnstrand är på plats i Peking sommar...",
+        "publishDate": "2026-12-28",
+        "duration": 1620,
+        "audioUrl": "https://static-cdn.sr.se/laddahem/podradio/2026/11/program_radiokorrespondenterna_kina_26_20261117_1624291861.mp3",
+        "topics": [
+          "Semiconductors & AI",
+          "Dynastic History",
+          "Feminism & Arts",
+          "Culture & Society"
+        ]
+      },
       {
         "id": "sr-kina-ep-rss-sr-se-pod-eid-100000394",
         "podcastId": "sr-kina",
@@ -116618,6 +116663,73 @@
       "Culture & Society"
     ],
     "episodes": [
+      {
+        "id": "china-in-depth-ep-1227dod",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "New Pentagon Cyber Strategy Emphasizes Digital Warfare, Private-Sector Partnerships",
+        "description": "",
+        "publishDate": "2026-12-27",
+        "duration": 383,
+        "audioUrl": "https://vod.brightchat.com/assets/2026/1226/b96b9748-e3ac-4252-8dd9-2d40834a688a/audio.mp3?length=4625517&duration=383",
+        "topics": [
+          "Semiconductors & AI",
+          "Feminism & Arts",
+          "Culture & Society"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-1227ew",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "The US Must Stay Ahead of China’s Electronic Warfare",
+        "description": "",
+        "publishDate": "2026-12-27",
+        "duration": 323,
+        "audioUrl": "https://vod.brightchat.com/assets/2026/1225/17c89057-36ca-4f10-a0ae-c52bd4faf9d5/audio.mp3?length=3898605&duration=323",
+        "topics": [
+          "Culture & Society"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-1227eu1",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "EU Moves to Cut Reliance on China for Critical Supplies",
+        "description": "",
+        "publishDate": "2026-12-27",
+        "duration": 360,
+        "audioUrl": "https://vod.brightchat.com/assets/2026/1210/6ee14c06-45b8-4f6b-b679-536db10b5eb1/audio.mp3?length=4350133&duration=360",
+        "topics": [
+          "Culture & Society"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-1227eu",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "Europe’s New China Strategy Borrows From Trump’s Playbook",
+        "description": "",
+        "publishDate": "2026-12-27",
+        "duration": 225,
+        "audioUrl": "https://vod.brightchat.com/assets/2026/1225/778066de-8979-41c6-ae01-e881ff859e36/audio.mp3?length=2729037&duration=225",
+        "topics": [
+          "US-China Relations"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-ljg130",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "Chapter 130: A Magistrate Questions Witnesses in Court; Jigong Cleverly Settles the Case of the Gold-Tasseled Fan",
+        "description": "",
+        "publishDate": "2026-12-27",
+        "duration": 2254,
+        "audioUrl": "https://d11uxv8pa79pab.cloudfront.net/ljg130.mp3",
+        "topics": [
+          "Culture & Society"
+        ]
+      },
       {
         "id": "china-in-depth-ep-https---mp3mp4pdf-net-mgz-stcs006-mp3",
         "podcastId": "china-in-depth",
