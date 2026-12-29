@@ -14284,6 +14284,22 @@
     ],
     "episodes": [
       {
+        "id": "chinatalk-ep-1fc27bb8-dfe9-11f1-9959-ff8e70347b71",
+        "podcastId": "chinatalk",
+        "podcastTitle": "ChinaTalk",
+        "title": "Tibet, 1976-Present",
+        "description": "Robbie Barnett is back for part two of our Tibet series. He founded the Modern Tibetan Studies program at Columbia, is now at SOAS University of London, and wrote The Quiet State (a free download). We discuss: Hu Yaobang’s 1980 apology for Maoist ...",
+        "publishDate": "2026-12-28",
+        "duration": 5440,
+        "audioUrl": "https://pscrb.fm/rss/p/traffic.megaphone.fm/CHTAL8235928308.mp3",
+        "topics": [
+          "Semiconductors & AI",
+          "Daily Life",
+          "Feminism & Arts",
+          "Culture & Society"
+        ]
+      },
+      {
         "id": "chinatalk-ep-5706a436-dd9c-11f1-b762-8bcc0a94bb68",
         "podcastId": "chinatalk",
         "podcastTitle": "ChinaTalk",
@@ -56644,6 +56660,19 @@
     ],
     "episodes": [
       {
+        "id": "china-tech-talk-ep-substack-post-230692837",
+        "podcastId": "china-tech-talk",
+        "podcastTitle": "China Tech Talk (TP Huang)",
+        "title": "Christmas short take episode",
+        "description": "Hi, as we have almost reached Christmas, I wanted to wish everyone on Merry Christmas and Happy Holiday Season.I did a short recording today. Doing something different. I wanted to try out AI powered stt (speech to text), some cleanup and tts (tex...",
+        "publishDate": "2026-12-24",
+        "duration": 768,
+        "audioUrl": "https://api.substack.com/feed/podcast/230692837/e2bcbb340b5ebd9ac154d6d581a34419.mp3",
+        "topics": [
+          "Semiconductors & AI"
+        ]
+      },
+      {
         "id": "china-tech-talk-ep-substack-post-228591578",
         "podcastId": "china-tech-talk",
         "podcastTitle": "China Tech Talk (TP Huang)",
@@ -60553,6 +60582,19 @@
       "Tech & Business"
     ],
     "episodes": [
+      {
+        "id": "china-flexpat-ep-buzzsprout-20331728",
+        "podcastId": "china-flexpat",
+        "podcastTitle": "China Flexpat",
+        "title": "S5E13--2026 LONGINES Hong Kong International Races/Guangming International Equestrian Center/Princess Carrot",
+        "description": "Contact us for more info: contact@wonder-horse.comSupport the show",
+        "publishDate": "2026-12-28",
+        "duration": 573,
+        "audioUrl": "https://www.buzzsprout.com/479218/episodes/20331728-s5e13-2026-longines-hong-kong-international-races-guangming-international-equestrian-center-princess-carrot.mp3",
+        "topics": [
+          "Dynastic History"
+        ]
+      },
       {
         "id": "china-flexpat-ep-buzzsprout-20305323",
         "podcastId": "china-flexpat",
@@ -105338,6 +105380,39 @@
       "Culture & Society"
     ],
     "episodes": [
+      {
+        "id": "roundtable-china-ep-1-2766795",
+        "podcastId": "roundtable-china",
+        "podcastTitle": "Roundtable China",
+        "title": "The Soapbox: can ancient history be funny?",
+        "description": "AI is resurrecting ancient China on short-video platforms, and it's equal parts hilarious and unsettling. Historical figures rap about rent and exile. Famous scenes play out like grainy security footage. But when fake starts looking found, who dra...",
+        "publishDate": "2026-12-28",
+        "duration": 1029,
+        "audioUrl": "https://dts.podtrac.com/redirect.mp3/radio-res.cgtn.com/ueditor/audio/2612/1098450319307.mp3",
+        "topics": [
+          "Semiconductors & AI",
+          "Dynastic History",
+          "Feminism & Arts",
+          "History",
+          "Culture & Society"
+        ]
+      },
+      {
+        "id": "roundtable-china-ep-1-2766792",
+        "podcastId": "roundtable-china",
+        "podcastTitle": "Roundtable China",
+        "title": "Micro-drama's macro ambitions",
+        "description": "Chinese short dramas are taking the world by storm. Millions of people are downloading Chinese-backed platforms and getting hooked on bite-sized stories. But how are Chinese companies winning over overseas audiences, and can they turn this fast-gr...",
+        "publishDate": "2026-12-28",
+        "duration": 2114,
+        "audioUrl": "https://dts.podtrac.com/redirect.mp3/radio-res.cgtn.com/ueditor/audio/2612/1098450249440.mp3",
+        "topics": [
+          "Dynastic History",
+          "Economic Reform",
+          "Tech & Business",
+          "Culture & Society"
+        ]
+      },
       {
         "id": "roundtable-china-ep-1-02766782",
         "podcastId": "roundtable-china",
