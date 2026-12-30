@@ -16,6 +16,33 @@
     ],
     "episodes": [
       {
+        "id": "sinica-ep-https---www-sinicapodcast-com-p-documentarian-hao-wu-on-tikt",
+        "podcastId": "sinica",
+        "podcastTitle": "The Sinica Podcast",
+        "title": "Documentarian Hao Wu on “TikTok Never Dies”: The Ban, the Court, and America’s China Panic",
+        "description": "This week on Sinica, I sat down in Kingston, New York, with my old friend Hao Wu, the documentary filmmaker behind People&#8217;s Republic of Desire and 76 Days. His new film, TikTok Never Dies, follows three of the eight creators who sued the fed...",
+        "publishDate": "2026-12-30",
+        "duration": 1800,
+        "audioUrl": "https://api.substack.com/feed/podcast/231547638/3eb8450a6ecdd2edf018fe86d7624eff.mp3",
+        "topics": [
+          "Feminism & Arts",
+          "Culture & Society"
+        ]
+      },
+      {
+        "id": "sinica-ep-https---www-sinicapodcast-com-p-transcript-documentarian-hao",
+        "podcastId": "sinica",
+        "podcastTitle": "The Sinica Podcast",
+        "title": "Transcript | Documentarian Hao Wu on “TikTok Never Dies”: The Ban, the Court, and America’s China Panic",
+        "description": "Transcript (courtesy of the fantastic CadreScripts) further down the page.",
+        "publishDate": "2026-12-30",
+        "duration": 1800,
+        "audioUrl": "https://substackcdn.com/image/fetch/$s_!umMl!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3ccb14f7-bb4c-4489-9e5b-302be53b587f_1120x800.png",
+        "topics": [
+          "Geopolitics & Politics"
+        ]
+      },
+      {
         "id": "sinica-ep-https---www-sinicapodcast-com-p-china-2026-how-far-chinas-ec",
         "podcastId": "sinica",
         "podcastTitle": "The Sinica Podcast",
@@ -94801,6 +94828,26 @@
     ],
     "episodes": [
       {
+        "id": "made-in-china-de-ep-buzzsprout-20335518",
+        "podcastId": "made-in-china-de",
+        "podcastTitle": "Made in China (German)",
+        "title": "#242 – Plans Without Teeth: Why Europe Is More Dependent on China Than Ever – with Dr. Agatha Kratz (Partner, Rhodium Group)",
+        "description": "After years of panels, strategies and blueprints on de-risking, has Europe become less dependent on China? According to Dr. Agatha Kratz, the answer is no. Rhodium Group’s current research shows that Europe is more dependent on China today, even i...",
+        "publishDate": "2026-12-29",
+        "duration": 1798,
+        "audioUrl": "https://www.buzzsprout.com/1869386/episodes/20335518-242-plans-without-teeth-why-europe-is-more-dependent-on-china-than-ever-with-dr-agatha-kratz-partner-rhodium-group.mp3",
+        "topics": [
+          "US-China Relations",
+          "Semiconductors & AI",
+          "Dynastic History",
+          "Feminism & Arts",
+          "Economic Reform",
+          "Geopolitics & Politics",
+          "Tech & Business",
+          "Culture & Society"
+        ]
+      },
+      {
         "id": "made-in-china-de-ep-buzzsprout-20303346",
         "podcastId": "made-in-china-de",
         "podcastTitle": "Made in China (German)",
@@ -105380,6 +105427,70 @@
       "Culture & Society"
     ],
     "episodes": [
+      {
+        "id": "roundtable-china-ep-1-02766816",
+        "podcastId": "roundtable-china",
+        "podcastTitle": "Roundtable China",
+        "title": "IN VIDEO: Can a near-free breakfast get students out of bed?",
+        "description": "Across China, universities are rolling out ultra-cheap morning meals, but some campuses tie the deal to morning runs, exam prep, and reading challenges, turning a cheap bite into a nudge toward better habits. Can a near-free breakfast actually cha...",
+        "publishDate": "2026-12-30",
+        "duration": 1270,
+        "audioUrl": "https://dts.podtrac.com/redirect.mp4/radio-res.cgtn.com/ueditor/audio/2612/1098602855132.mp4",
+        "topics": [
+          "Dynastic History",
+          "Feminism & Arts",
+          "Culture & Society"
+        ]
+      },
+      {
+        "id": "roundtable-china-ep-1-2766767",
+        "podcastId": "roundtable-china",
+        "podcastTitle": "Roundtable China",
+        "title": "Can a near-free breakfast get students out of bed?",
+        "description": "Across China, universities are rolling out ultra-cheap morning meals, but some campuses tie the deal to morning runs, exam prep, and reading challenges, turning a cheap bite into a nudge toward better habits. So can a near-free breakfast actually ...",
+        "publishDate": "2026-12-30",
+        "duration": 1271,
+        "audioUrl": "https://dts.podtrac.com/redirect.mp3/radio-res.cgtn.com/ueditor/audio/2612/1098099954213.mp3",
+        "topics": [
+          "Dynastic History",
+          "Feminism & Arts",
+          "Culture & Society"
+        ]
+      },
+      {
+        "id": "roundtable-china-ep-1-2766807",
+        "podcastId": "roundtable-china",
+        "podcastTitle": "Roundtable China",
+        "title": "The father of the year!",
+        "description": "When a little girl in Shanghai asked her father to bring her some snow, he didn't forget. Months later, he travelled from Beijing to Shanghai with a thermos packed with snow, determined to make her wish come true. It's a heartwarming reminder that...",
+        "publishDate": "2026-12-29",
+        "duration": 1212,
+        "audioUrl": "https://dts.podtrac.com/redirect.mp3/radio-res.cgtn.com/ueditor/audio/2612/1098531582896.mp3",
+        "topics": [
+          "Semiconductors & AI",
+          "Dynastic History",
+          "Daily Life",
+          "Feminism & Arts",
+          "Culture & Society"
+        ]
+      },
+      {
+        "id": "roundtable-china-ep-1-2766804",
+        "podcastId": "roundtable-china",
+        "podcastTitle": "Roundtable China",
+        "title": "Aging EVs, uncovered batteries",
+        "description": "China's first mass-market EVs are hitting the end of their battery warranties, and for some owners, the surprise isn't pretty. The car runs fine, but its priciest part is no longer covered. With millions of aging EVs on the road, can the industry ...",
+        "publishDate": "2026-12-29",
+        "duration": 1952,
+        "audioUrl": "https://dts.podtrac.com/redirect.mp3/radio-res.cgtn.com/ueditor/audio/2612/1098531355379.mp3",
+        "topics": [
+          "Dynastic History",
+          "Feminism & Arts",
+          "Economic Reform",
+          "Tech & Business",
+          "Culture & Society"
+        ]
+      },
       {
         "id": "roundtable-china-ep-1-2766795",
         "podcastId": "roundtable-china",
@@ -116738,6 +116849,152 @@
       "Culture & Society"
     ],
     "episodes": [
+      {
+        "id": "china-in-depth-ep-1229d10",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "10 Major Developments That Shaped US–China Relations in 2026",
+        "description": "",
+        "publishDate": "2026-12-29",
+        "duration": 1195,
+        "audioUrl": "https://vod.brightchat.com/assets/2026/1225/fbc20452-558d-4654-81f8-3f5b906ebff3/audio.mp3?length=14364529&duration=1195",
+        "topics": [
+          "Culture & Society"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-1229ind",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "How Beijing Is Targeting Canada’s Indigenous Leadership",
+        "description": "",
+        "publishDate": "2026-12-29",
+        "duration": 351,
+        "audioUrl": "https://vod.brightchat.com/assets/2026/1227/bef6308f-654a-4cc7-852f-63a47906e284/audio.mp3?length=4232973&duration=351",
+        "topics": [
+          "Daily Life"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-1229can",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "Ottawa’s New Foreign Policy Underestimates the Risks of Engagement With China",
+        "description": "",
+        "publishDate": "2026-12-29",
+        "duration": 429,
+        "audioUrl": "https://vod.brightchat.com/assets/2026/1210/966f85df-7af5-4d13-9bbe-bca9e29d994c/audio.mp3?length=5171221&duration=429",
+        "topics": [
+          "Geopolitics & Politics"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-1229ott",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "When Beijing Praises Ottawa’s Foreign Policy, We Should Be Wary",
+        "description": "",
+        "publishDate": "2026-12-29",
+        "duration": 422,
+        "audioUrl": "https://vod.brightchat.com/assets/2026/1228/e49eb636-56e9-4178-bd7e-eb25913000e4/audio.mp3?length=5094963&duration=422",
+        "topics": [
+          "Semiconductors & AI",
+          "Daily Life",
+          "Geopolitics & Politics"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-1229west",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "Cuba Strikes Tell Russia and China to Get out of Our Hemisphere",
+        "description": "",
+        "publishDate": "2026-12-29",
+        "duration": 319,
+        "audioUrl": "https://vod.brightchat.com/assets/2026/1229/a3ee5add-8178-4708-9382-7694fe043716/audio.mp3?length=3854829&duration=319",
+        "topics": [
+          "Culture & Society"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-1229bj",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "Beijing Has Found a Way to Make Americans Pay for Its Attacks",
+        "description": "",
+        "publishDate": "2026-12-29",
+        "duration": 431,
+        "audioUrl": "https://vod.brightchat.com/assets/2026/1229/11aac137-e760-4a41-a07b-b229256e165d/audio.mp3?length=5197485&duration=431",
+        "topics": [
+          "Daily Life"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-1229cw",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "The US–China Race Gets a Mini Restart",
+        "description": "",
+        "publishDate": "2026-12-29",
+        "duration": 2111,
+        "audioUrl": "https://podcasts.captivate.fm/media/ba8c2c44-2ed8-4a94-8711-e4ba13240059/cw-93-v3.mp3",
+        "topics": [
+          "Feminism & Arts",
+          "Culture & Society"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-ljg132",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "Chapter 132: The Holy Monk Is Escorted to White Water Lake to Hunt a Demon; A False Jigong Presents His Card at Shaoxing Prefecture",
+        "description": "",
+        "publishDate": "2026-12-29",
+        "duration": 2050,
+        "audioUrl": "https://d11uxv8pa79pab.cloudfront.net/ljg132.mp3",
+        "topics": [
+          "Culture & Society"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-1228oho",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "Footage Shows Units at Ohio AI Test Site Bearing Codes Tied to Pentagon-Listed Chinese Firm",
+        "description": "",
+        "publishDate": "2026-12-28",
+        "duration": 407,
+        "audioUrl": "https://vod.brightchat.com/assets/2026/1228/b461ae4c-9589-4749-a33c-5519ecc8a611/audio.mp3?length=4912371&duration=407",
+        "topics": [
+          "Semiconductors & AI"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-1228atl",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "I’ve Trained Over 1000 Counterintelligence Agents. This Is What America Still Gets Wrong | Nicholas Eftimiades",
+        "description": "",
+        "publishDate": "2026-12-28",
+        "duration": 3091,
+        "audioUrl": "https://podcasts.captivate.fm/media/410bc703-0d48-49fd-b525-c438bbfc2ee8/Nick-Eftimiades-MB-Final-1-converted.mp3",
+        "topics": [
+          "Semiconductors & AI"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-ljg131",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "Chapter 131: Lady Ma Tells the Truth and Implicates Bian Hu; An Ingenious Plan Uses Buddhist Magic to Capture Criminals",
+        "description": "",
+        "publishDate": "2026-12-28",
+        "duration": 2745,
+        "audioUrl": "https://d11uxv8pa79pab.cloudfront.net/ljg131.mp3",
+        "topics": [
+          "Dynastic History"
+        ]
+      },
       {
         "id": "china-in-depth-ep-1227dod",
         "podcastId": "china-in-depth",
@@ -154625,6 +154882,19 @@
     ],
     "episodes": [
       {
+        "id": "drum-tower-ep-6b22749d91450651df4d177b",
+        "podcastId": "drum-tower",
+        "podcastTitle": "Drum Tower (The Economist)",
+        "title": "Drum Tower is taking a break ",
+        "description": "Drum Tower is taking a break while we work on something new for later in 2027. Keep an eye on this feed for news of what's coming next. Hosted on Acast. See acast.com/privacy for more information.",
+        "publishDate": "2026-12-29",
+        "duration": 50,
+        "audioUrl": "https://sphinx.acast.com/p/open/s/633ebf6dfc7f5a0012acdc97/e/6b22749d91450651df4d177b/media.mp3?tk=eyJ0ayI6ImRlZmF1bHQiLCJhZHMiOnRydWUsInNwb25zIjp0cnVlLCJzdGF0dXMiOiJwdWJsaWMifQ==&sig=f5JT-2f9FZl8aBRiX4r296bCH77zyt4tG3KnwqeteKc",
+        "topics": [
+          "Dynastic History"
+        ]
+      },
+      {
         "id": "drum-tower-ep-6a31522c9b6fd8dcaba7b494",
         "podcastId": "drum-tower",
         "podcastTitle": "Drum Tower (The Economist)",
@@ -154890,7 +155160,7 @@
         ]
       }
     ],
-    "status": "stale"
+    "status": "active"
   },
   {
     "id": "environment-china",
