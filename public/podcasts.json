@@ -6649,6 +6649,24 @@
     ],
     "episodes": [
       {
+        "id": "chp-ep-b4a34fe3-16c0-4bc8-9534-976a8ba6c50d",
+        "podcastId": "chp",
+        "podcastTitle": "The China History Podcast",
+        "title": "A Concise History of China-Pangu to Puyi - Part 19",
+        "description": "A failed examination candidate concludes that he is the younger brother of Jesus, and a movement in the hills of Guangxi grows into a civil war. We follow Hong Xiuquan’s God Worshippers to Nanjing, where their Heavenly Kingdom is soon torn by dead...",
+        "publishDate": "2026-12-30",
+        "duration": 7472,
+        "audioUrl": "https://episodes.captivate.fm/episode/b4a34fe3-16c0-4bc8-9534-976a8ba6c50d.mp3",
+        "topics": [
+          "Semiconductors & AI",
+          "Dynastic History",
+          "Daily Life",
+          "Feminism & Arts",
+          "History",
+          "Culture & Society"
+        ]
+      },
+      {
         "id": "chp-ep-b59e456c-e3b9-4eac-9b40-153c19e5006e",
         "podcastId": "chp",
         "podcastTitle": "The China History Podcast",
@@ -14310,6 +14328,22 @@
       "Geopolitics & Politics"
     ],
     "episodes": [
+      {
+        "id": "chinatalk-ep-84062d9a-fdd0-11f1-b5b7-a7fa68f176a9",
+        "podcastId": "chinatalk",
+        "podcastTitle": "ChinaTalk",
+        "title": "AI in 2027: ModelTalk with Jasmine and Nathan",
+        "description": "AI had a huge 2026. Will 2027 be the year Americans try to slow it down? Jasmine Sun, now an opinion writer at the New York Times, and Nathan Lambert, author of Interconnects and founder of Trillium, join Jordan Schneider for the end-of-year editi...",
+        "publishDate": "2026-12-31",
+        "duration": 3014,
+        "audioUrl": "https://pscrb.fm/rss/p/traffic.megaphone.fm/CHTAL3429729886.mp3",
+        "topics": [
+          "Semiconductors & AI",
+          "Dynastic History",
+          "Feminism & Arts",
+          "Culture & Society"
+        ]
+      },
       {
         "id": "chinatalk-ep-1fc27bb8-dfe9-11f1-9959-ff8e70347b71",
         "podcastId": "chinatalk",
@@ -116849,6 +116883,115 @@
       "Culture & Society"
     ],
     "episodes": [
+      {
+        "id": "china-in-depth-ep-1230say",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "Inside Beijing’s Decade-Long Effort to Turn US Laws Against Its Critics",
+        "description": "",
+        "publishDate": "2026-12-30",
+        "duration": 1534,
+        "audioUrl": "https://vod.brightchat.com/assets/2026/1229/b85df539-18b1-4055-8aaa-c4b2a9aaaf5a/audio.mp3?length=18430507&duration=1534",
+        "topics": [
+          "Semiconductors & AI",
+          "Daily Life"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-1230cba",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "US Strike on Cuba Threatens China’s Strategic Foothold in Western Hemisphere, Analysts Say",
+        "description": "",
+        "publishDate": "2026-12-30",
+        "duration": 407,
+        "audioUrl": "https://vod.brightchat.com/assets/2026/1230/2145e547-7553-4baf-9de4-bf0044214052/audio.mp3?length=4910636&duration=407",
+        "topics": [
+          "Culture & Society"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-1230wsh",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "China-Wash Your Shipping? How Chinese Affiliation Can Change Who Bears the Risk",
+        "description": "",
+        "publishDate": "2026-12-30",
+        "duration": 409,
+        "audioUrl": "https://vod.brightchat.com/assets/2026/1230/646050a0-57d4-48e1-bfcf-a774daa8f586/audio.mp3?length=4931091&duration=409",
+        "topics": [
+          "Dynastic History"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-1230ctrl",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "US Expands Export Controls on Quantum Computing, Advanced Chip Technology",
+        "description": "",
+        "publishDate": "2026-12-30",
+        "duration": 344,
+        "audioUrl": "https://vod.brightchat.com/assets/2026/1214/5afae608-90ec-4582-8f6a-5927322d3c98/audio.mp3?length=4152853&duration=344",
+        "topics": [
+          "Semiconductors & AI",
+          "Tech & Business"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-1230lp",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "Get Tough on China’s Coming Quantum Leap",
+        "description": "",
+        "publishDate": "2026-12-30",
+        "duration": 342,
+        "audioUrl": "https://vod.brightchat.com/assets/2026/1230/35b419fa-bced-4b56-bd10-0de23301665f/audio.mp3?length=4126130&duration=342",
+        "topics": [
+          "Semiconductors & AI",
+          "Dynastic History"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-1230rfk",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "RFK Jr. Calls CCP’s Killing of Prisoners of Conscience for Organs an Atrocity as Falun Gong Bill Advances",
+        "description": "",
+        "publishDate": "2026-12-30",
+        "duration": 481,
+        "audioUrl": "https://vod.brightchat.com/assets/2026/1125/0be1b84c-a21d-45f6-a1ce-39823be4d526/audio.mp3?length=5798773&duration=481",
+        "topics": [
+          "Daily Life",
+          "Geopolitics & Politics"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-1230dr",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "Beijing Prefers Closed Doors. President Trump Should Open This One.",
+        "description": "",
+        "publishDate": "2026-12-30",
+        "duration": 366,
+        "audioUrl": "https://vod.brightchat.com/assets/2026/1230/562efbdf-47b9-497b-a40b-64cf1d21e9aa/audio.mp3?length=4421331&duration=366",
+        "topics": [
+          "US-China Relations",
+          "Daily Life"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-ljg133",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "Chapter 133: The True and False Monks Meet at the Horse God’s Temple; Daoist Allies Bring Treasures to Avenge an Old Grudge",
+        "description": "",
+        "publishDate": "2026-12-30",
+        "duration": 1986,
+        "audioUrl": "https://d11uxv8pa79pab.cloudfront.net/ljg133.mp3",
+        "topics": [
+          "Dynastic History"
+        ]
+      },
       {
         "id": "china-in-depth-ep-1229d10",
         "podcastId": "china-in-depth",
