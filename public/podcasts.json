@@ -14329,6 +14329,20 @@
     ],
     "episodes": [
       {
+        "id": "chinatalk-ep-2c834dac-fe46-11f1-894b-4fe5487ff12d",
+        "podcastId": "chinatalk",
+        "podcastTitle": "ChinaTalk",
+        "title": "The Outtro Song Mixtape, 2026",
+        "description": "All year, we've been closing out ChinaTalk episodes with songs about whatever we'd just spent an hour talking about. Here's a mixtape of my favorite outro songs from 2026. Thanks for listening this year, and let me know which one is your favorite....",
+        "publishDate": "2027-01-01",
+        "duration": 2851,
+        "audioUrl": "https://pscrb.fm/rss/p/traffic.megaphone.fm/CHTAL9910542100.mp3",
+        "topics": [
+          "US-China Relations",
+          "Dynastic History"
+        ]
+      },
+      {
         "id": "chinatalk-ep-84062d9a-fdd0-11f1-b5b7-a7fa68f176a9",
         "podcastId": "chinatalk",
         "podcastTitle": "ChinaTalk",
@@ -105462,6 +105476,70 @@
     ],
     "episodes": [
       {
+        "id": "roundtable-china-ep-1-2766817",
+        "podcastId": "roundtable-china",
+        "podcastTitle": "Roundtable China",
+        "title": "New year messages from you!!!",
+        "description": "We asked you one question: what's your mission for 2027? You answered by email, by voice note, and across social media. We share what you sent us as we step into the new year together! On the show: Steve, Yushan & Yushun",
+        "publishDate": "2027-01-01",
+        "duration": 2399,
+        "audioUrl": "https://dts.podtrac.com/redirect.mp3/radio-res.cgtn.com/ueditor/audio/2612/1098603924814.mp3",
+        "topics": [
+          "Semiconductors & AI",
+          "Dynastic History",
+          "Culture & Society"
+        ]
+      },
+      {
+        "id": "roundtable-china-ep-1-02766835",
+        "podcastId": "roundtable-china",
+        "podcastTitle": "Roundtable China",
+        "title": "IN VIDEO: New year messages from you!!!",
+        "description": "We asked you a question: what's your mission for 2027? You answered by email, by voice note, and across social media. We share what you sent us as we step into the new year together! On the show: Steve, Yushan & Yushun",
+        "publishDate": "2027-01-01",
+        "duration": 2451,
+        "audioUrl": "https://dts.podtrac.com/redirect.mp4/radio-res.cgtn.com/ueditor/audio/2612/1098708536165.mp4",
+        "topics": [
+          "Semiconductors & AI",
+          "Dynastic History",
+          "Culture & Society"
+        ]
+      },
+      {
+        "id": "roundtable-china-ep-1-2766832",
+        "podcastId": "roundtable-china",
+        "podcastTitle": "Roundtable China",
+        "title": "The power of starting from zero",
+        "description": "2026 was the year people stopped waiting and just started. Comedians, runners, career-changers and beginners everywhere ran on nothing but nerve. Survey data says most tried something brand new in 2026, and most think that first leap tips the odds...",
+        "publishDate": "2026-12-31",
+        "duration": 1646,
+        "audioUrl": "https://dts.podtrac.com/redirect.mp3/radio-res.cgtn.com/ueditor/audio/2612/1098703602662.mp3",
+        "topics": [
+          "Semiconductors & AI",
+          "Dynastic History",
+          "Feminism & Arts",
+          "Culture & Society"
+        ]
+      },
+      {
+        "id": "roundtable-china-ep-1-2766829",
+        "podcastId": "roundtable-china",
+        "podcastTitle": "Roundtable China",
+        "title": "Everyone's booking China",
+        "description": "Shanghai is now the first mainland city to top 10 million international visitors in a year. Visa-free entry, retail buzz, social media and expanded flights are pulling travelers from many markets. What's fueling the surge, and can better connectiv...",
+        "publishDate": "2026-12-31",
+        "duration": 1519,
+        "audioUrl": "https://dts.podtrac.com/redirect.mp3/radio-res.cgtn.com/ueditor/audio/2612/1098703559267.mp3",
+        "topics": [
+          "Semiconductors & AI",
+          "Dynastic History",
+          "Daily Life",
+          "Economic Reform",
+          "Tech & Business",
+          "Culture & Society"
+        ]
+      },
+      {
         "id": "roundtable-china-ep-1-02766816",
         "podcastId": "roundtable-china",
         "podcastTitle": "Roundtable China",
@@ -116883,6 +116961,139 @@
       "Culture & Society"
     ],
     "episodes": [
+      {
+        "id": "china-in-depth-ep-1231tw",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "China Ratcheting Up Military Threat to Taiwan: Pentagon Report",
+        "description": "",
+        "publishDate": "2026-12-31",
+        "duration": 293,
+        "audioUrl": "https://vod.brightchat.com/assets/2026/1231/1a937d60-bfb6-4905-91c7-5fc096b91645/audio.mp3?length=3540915&duration=293",
+        "topics": [
+          "US-China Relations",
+          "Semiconductors & AI",
+          "Geopolitics & Politics"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-1231cba",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "Pentagon Report Details China’s Efforts to Expand Spying Capabilities in Cuba in 2025",
+        "description": "",
+        "publishDate": "2026-12-31",
+        "duration": 211,
+        "audioUrl": "https://vod.brightchat.com/assets/2026/1231/a1d758e4-f2b0-49d9-adb7-f2a11ae21148/audio.mp3?length=2563149&duration=211",
+        "topics": [
+          "Semiconductors & AI"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-1231spy",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "Ex-Attorney at Top US Firm Allegedly Worked as Chinese Spy",
+        "description": "",
+        "publishDate": "2026-12-31",
+        "duration": 233,
+        "audioUrl": "https://vod.brightchat.com/assets/2026/1230/119b36bf-2bd5-4664-86e6-2c80bb177ab4/audio.mp3?length=2817453&duration=233",
+        "topics": [
+          "Culture & Society"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-1231y20",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "20 Years in the Making: The Landmark US Bill Against Organ Harvesting",
+        "description": "",
+        "publishDate": "2026-12-31",
+        "duration": 676,
+        "audioUrl": "https://vod.brightchat.com/assets/2026/1231/0f3cc0a0-6a9f-41b4-a2a7-faf874c7f07b/audio.mp3?length=8142571&duration=677",
+        "topics": [
+          "Semiconductors & AI"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-1231wh",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "A New Year’s Gift to Conscience",
+        "description": "",
+        "publishDate": "2026-12-31",
+        "duration": 243,
+        "audioUrl": "https://vod.brightchat.com/assets/2026/1230/1b9cf1ca-6ec2-43dd-8913-72254dbdc9ee/audio.mp3?length=2945613&duration=243",
+        "topics": [
+          "Culture & Society"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-1231eu",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "Beijing Not Likely to Bow to European Pressure on the Yuan",
+        "description": "",
+        "publishDate": "2026-12-31",
+        "duration": 321,
+        "audioUrl": "https://vod.brightchat.com/assets/2026/1230/69aab03e-172c-4d34-8dc2-f55748a960f1/audio.mp3?length=3875565&duration=321",
+        "topics": [
+          "Daily Life"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-1231law",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "US Law Should Stop Universities From Giving China Sensitive Technology",
+        "description": "",
+        "publishDate": "2026-12-31",
+        "duration": 381,
+        "audioUrl": "https://vod.brightchat.com/assets/2026/1230/ffd92d41-c4cc-4056-a06e-85176d139f9f/audio.mp3?length=4603052&duration=381",
+        "topics": [
+          "Semiconductors & AI",
+          "Tech & Business"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-1231lai1",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "Judges Postpone Ruling on Jimmy Lai Asset Seizure for up to 6 Months",
+        "description": "",
+        "publishDate": "2026-12-31",
+        "duration": 137,
+        "audioUrl": "https://vod.brightchat.com/assets/2026/1204/a857657b-d92d-4afb-a5f1-9e3ad8adf063/audio.mp3?length=1672597&duration=137",
+        "topics": [
+          "Semiconductors & AI"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-1231lai",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "My Last Wish for 2026: Don’t Let Jimmy Lai Become Yesterday’s News",
+        "description": "",
+        "publishDate": "2026-12-31",
+        "duration": 442,
+        "audioUrl": "https://vod.brightchat.com/assets/2026/1231/307dc57f-5de6-4d64-b02f-adf25f2cdee3/audio.mp3?length=5330253&duration=442",
+        "topics": [
+          "Semiconductors & AI"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-ljg134",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "Chapter 134: The Blazing Sword Is Lost at White Water Lake; The Bewildering Banner Is First Tried in Dense Pine Forest",
+        "description": "",
+        "publishDate": "2026-12-31",
+        "duration": 1749,
+        "audioUrl": "https://d11uxv8pa79pab.cloudfront.net/ljg134.mp3",
+        "topics": [
+          "Culture & Society"
+        ]
+      },
       {
         "id": "china-in-depth-ep-1230say",
         "podcastId": "china-in-depth",
@@ -144968,20 +145179,6 @@
         "audioUrl": "https://vod.brightchat.com/assets/2025/1231/e3cd4732-bd0e-448e-9daf-e2edacc50448/audio.mp3?length=10723968&duration=893",
         "topics": [
           "Economic Reform"
-        ]
-      },
-      {
-        "id": "china-in-depth-ep-1231tw",
-        "podcastId": "china-in-depth",
-        "podcastTitle": "China in Depth",
-        "title": "China Faces International Backlash After War Games Encircling Taiwan",
-        "description": "",
-        "publishDate": "2025-12-31",
-        "duration": 294,
-        "audioUrl": "https://vod.brightchat.com/assets/2025/1231/a70a62e0-76ab-4b4a-8978-3e5733e0ebb7/audio.mp3?length=3528288&duration=294",
-        "topics": [
-          "US-China Relations",
-          "Semiconductors & AI"
         ]
       },
       {
