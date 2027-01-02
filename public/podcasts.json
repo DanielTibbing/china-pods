@@ -14329,17 +14329,39 @@
     ],
     "episodes": [
       {
+        "id": "chinatalk-ep-b7ab28a2-0475-11f2-bf21-7bf4df2f6847",
+        "podcastId": "chinatalk",
+        "podcastTitle": "ChinaTalk",
+        "title": "China’s Best Music of 2026 (Mixtape)",
+        "description": "Jake Newby is the author of the Concrete Avalanche Substack, which covers the best music coming out of China. This mix draws on his picks for the best Chinese music of 2026. If you enjoy this playlist, check out Jake’s sets from August, 2025, 2024...",
+        "publishDate": "2027-01-02",
+        "duration": 2784,
+        "audioUrl": "https://pscrb.fm/rss/p/traffic.megaphone.fm/CHTAL5649037622.mp3",
+        "topics": [
+          "Semiconductors & AI",
+          "Dynastic History",
+          "Feminism & Arts",
+          "Culture & Society"
+        ]
+      },
+      {
         "id": "chinatalk-ep-2c834dac-fe46-11f1-894b-4fe5487ff12d",
         "podcastId": "chinatalk",
         "podcastTitle": "ChinaTalk",
         "title": "The Outtro Song Mixtape, 2026",
         "description": "All year, we've been closing out ChinaTalk episodes with songs about whatever we'd just spent an hour talking about. Here's a mixtape of my favorite outro songs from 2026. Thanks for listening this year, and let me know which one is your favorite....",
         "publishDate": "2027-01-01",
-        "duration": 2851,
+        "duration": 3001,
         "audioUrl": "https://pscrb.fm/rss/p/traffic.megaphone.fm/CHTAL9910542100.mp3",
         "topics": [
           "US-China Relations",
-          "Dynastic History"
+          "Semiconductors & AI",
+          "Dynastic History",
+          "Daily Life",
+          "Feminism & Arts",
+          "Geopolitics & Politics",
+          "Tech & Business",
+          "Culture & Society"
         ]
       },
       {
@@ -116961,6 +116983,74 @@
       "Culture & Society"
     ],
     "episodes": [
+      {
+        "id": "china-in-depth-ep-0101car",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "Trump Signs Bill to Ban Chinese Cars",
+        "description": "",
+        "publishDate": "2027-01-01",
+        "duration": 348,
+        "audioUrl": "https://vod.brightchat.com/assets/2027/0101/464e7351-2e83-460f-934f-3bb1108f770e/audio.mp3?length=4200139&duration=348",
+        "topics": [
+          "US-China Relations"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-0101bj",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "Independent Estimates Point to Much Slower Growth in China Than Beijing Projects",
+        "description": "",
+        "publishDate": "2027-01-01",
+        "duration": 394,
+        "audioUrl": "https://vod.brightchat.com/assets/2027/0101/f8bd548b-0470-4757-b856-6c225a2bc8a0/audio.mp3?length=4757997&duration=394",
+        "topics": [
+          "Dynastic History",
+          "Daily Life",
+          "Economic Reform"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-0101wh",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "Chinese Rights Advocates Praise Trump’s Signing of Forced Organ Harvesting Law",
+        "description": "",
+        "publishDate": "2027-01-01",
+        "duration": 412,
+        "audioUrl": "https://vod.brightchat.com/assets/2027/0101/47ceffaf-7510-4e14-a589-194ac08553db/audio.mp3?length=4975725&duration=412",
+        "topics": [
+          "US-China Relations",
+          "Semiconductors & AI"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-0101dro",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "Intel Agencies Tell Congress Cuba Developed Drones With China",
+        "description": "",
+        "publishDate": "2027-01-01",
+        "duration": 204,
+        "audioUrl": "https://vod.brightchat.com/assets/2027/0101/ce01b296-5eaa-40f3-a021-33a565941d6f/audio.mp3?length=2469843&duration=204",
+        "topics": [
+          "Culture & Society"
+        ]
+      },
+      {
+        "id": "china-in-depth-ep-ljg135",
+        "podcastId": "china-in-depth",
+        "podcastTitle": "China in Depth",
+        "title": "Chapter 135: Jigong Summons Thunder to Destroy a Demon; Feilong Sincerely Bows to the Holy Monk",
+        "description": "",
+        "publishDate": "2027-01-01",
+        "duration": 2110,
+        "audioUrl": "https://d11uxv8pa79pab.cloudfront.net/ljg135.mp3",
+        "topics": [
+          "Culture & Society"
+        ]
+      },
       {
         "id": "china-in-depth-ep-1231tw",
         "podcastId": "china-in-depth",
